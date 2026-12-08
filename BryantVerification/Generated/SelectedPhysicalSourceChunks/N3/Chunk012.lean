@@ -1,0 +1,354 @@
+import BryantVerification.MPFISourceParserCore
+import BryantVerification.Generated.PhysicalTubePayloadChunks.N3.Chunk012
+
+/-! Exact decompressed CSV-token attachment for the selected dimension-3
+tube payload chunk 012.  The literal records and their source indices
+are generator output.  Lean checks parsing, rendering, and payload projections;
+it does not perform file I/O, gzip decompression, CRC32, or SHA-256. -/
+
+namespace BryantVerification.Generated.SelectedPhysicalSourceChunks.N3.Chunk012
+
+open BryantVerification.MPFIKernel
+open BryantVerification.MPFIKernel.MPFISource
+
+abbrev payloadLinks : List PhysicalTubePayloadLink := BryantVerification.Generated.PhysicalTubePayloadChunks.N3.Chunk012.links
+
+private def line000 : List String :=
+  ["10216", "1", "0", "29", "38", "0x1.8p+1", "0x1.81p+1", "0x1.498c4ec4ec4ecp+3", "0x1.49d111111111p+3", "5", "-0x1.6e0b9f4f2a949p-5", "0x1.1a73ebff490e4p-7", "-0x1.ee3f1e52ee063p-14", "0x1.b4532fc3ec427p-14", "0x1.444ec700fe4cdp-3", "0x1.4826fab3d9b4bp-3", "-0x1.a05fb559f8265p-6", "-0x1.9a49ca91ee347p-6", "0x1.93e7678b0e58cp-6", "0x1.a067fe2c42eadp-6", "0x1.494c2e68bac9dp-4", "0x1.4e01976f4b39dp-4"]
+private def record000 : CSVRecord := ⟨⟨10216, 1, 5, 4613937818241073152, 4613955410427117568, 4621987089134568684, 4621991814215307536, 13809972396661320009, 4576122584335421668, 13771695338617233507, 4547304334043300903, 4594873302107808973, 4594940935950670667, 13806354184689123941, 13806247125440193351, 4582762774378112396, 4582982717138022061, 4590457485009857693, 4590540320171930525⟩, ⟨0, 29, some 38⟩⟩
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+private theorem parse000 :
+    parseRecordTokens line000 = some record000 := by
+  rfl
+
+set_option maxRecDepth 100000 in
+private theorem render000 :
+    renderRecordTokens line000 = "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.498c4ec4ec4ecp+3,0x1.49d111111111p+3,5,-0x1.6e0b9f4f2a949p-5,0x1.1a73ebff490e4p-7,-0x1.ee3f1e52ee063p-14,0x1.b4532fc3ec427p-14,0x1.444ec700fe4cdp-3,0x1.4826fab3d9b4bp-3,-0x1.a05fb559f8265p-6,-0x1.9a49ca91ee347p-6,0x1.93e7678b0e58cp-6,0x1.a067fe2c42eadp-6,0x1.494c2e68bac9dp-4,0x1.4e01976f4b39dp-4" := by
+  rfl
+private def line001 : List String :=
+  ["10216", "1", "0", "29", "38", "0x1.8p+1", "0x1.81p+1", "0x1.49d111111111p+3", "0x1.4a15d35d35d35p+3", "5", "-0x1.70d1edc93d0d6p-5", "0x1.1af6c131329f4p-7", "-0x1.ea80be58e748bp-14", "0x1.b5fa5aa894b9bp-14", "0x1.43e0ae6028c4cp-3", "0x1.47b741542c977p-3", "-0x1.9f956d92ccbbdp-6", "-0x1.9980ba624aa23p-6", "0x1.93216e32fa469p-6", "0x1.9f9db61a98197p-6", "0x1.491c99e19e459p-4", "0x1.4dd1a32a37f0dp-4"]
+private def record001 : CSVRecord := ⟨⟨10216, 1, 5, 4613937818241073152, 4613955410427117568, 4621991814215307536, 4621996539296046389, 13810021208555770070, 4576131575096486388, 13771629479594980491, 4547333413896014747, 4594865736354270284, 4594933258327869815, 13806340284087061437, 13806233308480449059, 4582749169708409961, 4582968816457843095, 4590454215324329049, 4590537024785841933⟩, ⟨0, 29, some 38⟩⟩
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+private theorem parse001 :
+    parseRecordTokens line001 = some record001 := by
+  rfl
+
+set_option maxRecDepth 100000 in
+private theorem render001 :
+    renderRecordTokens line001 = "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.49d111111111p+3,0x1.4a15d35d35d35p+3,5,-0x1.70d1edc93d0d6p-5,0x1.1af6c131329f4p-7,-0x1.ea80be58e748bp-14,0x1.b5fa5aa894b9bp-14,0x1.43e0ae6028c4cp-3,0x1.47b741542c977p-3,-0x1.9f956d92ccbbdp-6,-0x1.9980ba624aa23p-6,0x1.93216e32fa469p-6,0x1.9f9db61a98197p-6,0x1.491c99e19e459p-4,0x1.4dd1a32a37f0dp-4" := by
+  rfl
+private def line002 : List String :=
+  ["10216", "1", "0", "29", "38", "0x1.8p+1", "0x1.81p+1", "0x1.4a15d35d35d35p+3", "0x1.4a5a95a95a95ap+3", "5", "-0x1.738d0a0b4d447p-5", "0x1.1b8336c1352acp-7", "-0x1.e6b601fb7a65fp-14", "0x1.b7a06412f44cp-14", "0x1.4372cbb520eb5p-3", "0x1.4747be3c29e1dp-3", "-0x1.9ecb81aa19e73p-6", "-0x1.98b80731288a8p-6", "0x1.925bd06583c94p-6", "0x1.9ed3c9c85f847p-6", "0x1.48ed0edef3df5p-4", "0x1.4da1b858d0004p-4"]
+private def record002 : CSVRecord := ⟨⟨10216, 1, 5, 4613937818241073152, 4613955410427117568, 4621996539296046389, 4622001264376785242, 13810069251055473735, 4576141227381183148, 13771562771138717279, 4547362416042656960, 4594858185085554357, 4594925595275730461, 13806326408145903219, 13806219516483635368, 4582735589611682964, 4582954940406036551, 4590450948193598965, 4590533731936960516⟩, ⟨0, 29, some 38⟩⟩
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+private theorem parse002 :
+    parseRecordTokens line002 = some record002 := by
+  rfl
+
+set_option maxRecDepth 100000 in
+private theorem render002 :
+    renderRecordTokens line002 = "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4a15d35d35d35p+3,0x1.4a5a95a95a95ap+3,5,-0x1.738d0a0b4d447p-5,0x1.1b8336c1352acp-7,-0x1.e6b601fb7a65fp-14,0x1.b7a06412f44cp-14,0x1.4372cbb520eb5p-3,0x1.4747be3c29e1dp-3,-0x1.9ecb81aa19e73p-6,-0x1.98b80731288a8p-6,0x1.925bd06583c94p-6,0x1.9ed3c9c85f847p-6,0x1.48ed0edef3df5p-4,0x1.4da1b858d0004p-4" := by
+  rfl
+private def line003 : List String :=
+  ["10216", "1", "0", "29", "38", "0x1.8p+1", "0x1.81p+1", "0x1.4a5a95a95a95ap+3", "0x1.4a9f57f57f57fp+3", "5", "-0x1.763c8005f7fc2p-5", "0x1.1c1a79ab6e8dcp-7", "-0x1.e2df108dea212p-14", "0x1.b94534c228ff9p-14", "0x1.43051ee6f54f1p-3", "0x1.46d87153265b8p-3", "-0x1.9e01f183027cfp-6", "-0x1.97efb0e198685p-6", "0x1.91968e0611545p-6", "0x1.9e0a3918b28acp-6", "0x1.48bd8d5f8c47ep-4", "0x1.4d71d6f9f6af5p-4"]
+private def record003 : CSVRecord := ⟨⟨10216, 1, 5, 4613937818241073152, 4613955410427117568, 4622001264376785242, 4622005989457524095, 13810116493005782978, 4576151621984512220, 13771495223804731922, 4547391334241177593, 4594850648275506417, 4594917946768385464, 13806312556835383247, 13806205749419411077, 4582722034057942341, 4582941088952297644, 4590447683616425086, 4590530441624120053⟩, ⟨0, 29, some 38⟩⟩
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+private theorem parse003 :
+    parseRecordTokens line003 = some record003 := by
+  rfl
+
+set_option maxRecDepth 100000 in
+private theorem render003 :
+    renderRecordTokens line003 = "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4a5a95a95a95ap+3,0x1.4a9f57f57f57fp+3,5,-0x1.763c8005f7fc2p-5,0x1.1c1a79ab6e8dcp-7,-0x1.e2df108dea212p-14,0x1.b94534c228ff9p-14,0x1.43051ee6f54f1p-3,0x1.46d87153265b8p-3,-0x1.9e01f183027cfp-6,-0x1.97efb0e198685p-6,0x1.91968e0611545p-6,0x1.9e0a3918b28acp-6,0x1.48bd8d5f8c47ep-4,0x1.4d71d6f9f6af5p-4" := by
+  rfl
+private def line004 : List String :=
+  ["10216", "1", "0", "29", "38", "0x1.8p+1", "0x1.81p+1", "0x1.4a9f57f57f57fp+3", "0x1.4ae41a41a41a4p+3", "5", "-0x1.78dfdb3f0ade5p-5", "0x1.1cbda0f4d5d37p-7", "-0x1.defc88d7a281bp-14", "0x1.bae934c84acafp-14", "0x1.4297a7dcbc583p-3", "0x1.46695a807e929p-3", "-0x1.9d38bd0090cf8p-6", "-0x1.9727b756d314fp-6", "0x1.90d1a6f7f1ed2p-6", "0x1.9d4103ee92c5ap-6", "0x1.488e156237a94p-4", "0x1.4d41ff0c8eb56p-4"]
+private def record004 : CSVRecord := ⟨⟨10216, 1, 5, 4613937818241073152, 4613955410427117568, 4622005989457524095, 4622010714538262948, 13810162903140052453, 4576162833805172023, 13771426880214935579, 4547420196427836591, 4594843125898003843, 4594910312779999529, 13806298730125135096, 13806192007257600335, 4582708503017103058, 4582927262066224218, 4590444421591562900, 4590527153846152022⟩, ⟨0, 29, some 38⟩⟩
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+private theorem parse004 :
+    parseRecordTokens line004 = some record004 := by
+  rfl
+
+set_option maxRecDepth 100000 in
+private theorem render004 :
+    renderRecordTokens line004 = "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4a9f57f57f57fp+3,0x1.4ae41a41a41a4p+3,5,-0x1.78dfdb3f0ade5p-5,0x1.1cbda0f4d5d37p-7,-0x1.defc88d7a281bp-14,0x1.bae934c84acafp-14,0x1.4297a7dcbc583p-3,0x1.46695a807e929p-3,-0x1.9d38bd0090cf8p-6,-0x1.9727b756d314fp-6,0x1.90d1a6f7f1ed2p-6,0x1.9d4103ee92c5ap-6,0x1.488e156237a94p-4,0x1.4d41ff0c8eb56p-4" := by
+  rfl
+private def line005 : List String :=
+  ["10216", "1", "0", "29", "38", "0x1.8p+1", "0x1.81p+1", "0x1.4ae41a41a41a4p+3", "0x1.4b28dc8dc8dc8p+3", "5", "-0x1.7b76acdc9f3edp-5", "0x1.1d6de6683f991p-7", "-0x1.db1ad7e6ebd8bp-14", "0x1.bc990c244dc2ap-14", "0x1.422a667d944f1p-3", "0x1.45fa79ab96e1cp-3", "-0x1.9c6fe405b7526p-6", "-0x1.96601a736a0f3p-6", "0x1.900d1b1e5d981p-6", "0x1.9c782a2ceaaccp-6", "0x1.485ea6e5c5a6p-4", "0x1.4d12308f7a39ap-4"]
+private def record005 : CSVRecord := ⟨⟨10216, 1, 5, 4613937818241073152, 4613955410427117568, 4622010714538262948, 4622015439619001800, 13810208451701896173, 4576174947076143505, 13771358594277490059, 4547449872332413994, 4594835617926956273, 4594902693284769308, 13806284927984694566, 13806178289967341811, 4582694996458985857, 4582913459717319372, 4590441162117765728, 4590523868601885594⟩, ⟨0, 29, some 38⟩⟩
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+private theorem parse005 :
+    parseRecordTokens line005 = some record005 := by
+  rfl
+
+set_option maxRecDepth 100000 in
+private theorem render005 :
+    renderRecordTokens line005 = "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4ae41a41a41a4p+3,0x1.4b28dc8dc8dc8p+3,5,-0x1.7b76acdc9f3edp-5,0x1.1d6de6683f991p-7,-0x1.db1ad7e6ebd8bp-14,0x1.bc990c244dc2ap-14,0x1.422a667d944f1p-3,0x1.45fa79ab96e1cp-3,-0x1.9c6fe405b7526p-6,-0x1.96601a736a0f3p-6,0x1.900d1b1e5d981p-6,0x1.9c782a2ceaaccp-6,0x1.485ea6e5c5a6p-4,0x1.4d12308f7a39ap-4" := by
+  rfl
+private def line006 : List String :=
+  ["10216", "1", "0", "29", "38", "0x1.8p+1", "0x1.81p+1", "0x1.4b28dc8dc8dc8p+3", "0x1.4b6d9ed9ed9edp+3", "5", "-0x1.7e008808aba1cp-5", "0x1.1e2c7fadeaeb2p-7", "-0x1.d72d6db62530bp-14", "0x1.be473931a6ed3p-14", "0x1.41bd5ab0a361cp-3", "0x1.458bcebbdd4b1p-3", "-0x1.9ba76675557d2p-6", "-0x1.9598da19ce1d7p-6", "0x1.8f48ea5c75fe7p-6", "0x1.9bafabb69279cp-6", "0x1.482f41e905587p-4", "0x1.4ce26b819ad1dp-4"]
+private def record006 : CSVRecord := ⟨⟨10216, 1, 5, 4613937818241073152, 4613955410427117568, 4622015439619001800, 4622020164699740653, 13810253109475850780, 4576188044920401586, 13771289502698066699, 4547479433801002707, 4594828124336305692, 4594895088256930993, 13806271150383519698, 13806164597517640151, 4582681514353319911, 4582899681875011484, 4590437905193784711, 4590520585890147613⟩, ⟨0, 29, some 38⟩⟩
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+private theorem parse006 :
+    parseRecordTokens line006 = some record006 := by
+  rfl
+
+set_option maxRecDepth 100000 in
+private theorem render006 :
+    renderRecordTokens line006 = "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4b28dc8dc8dc8p+3,0x1.4b6d9ed9ed9edp+3,5,-0x1.7e008808aba1cp-5,0x1.1e2c7fadeaeb2p-7,-0x1.d72d6db62530bp-14,0x1.be473931a6ed3p-14,0x1.41bd5ab0a361cp-3,0x1.458bcebbdd4b1p-3,-0x1.9ba76675557d2p-6,-0x1.9598da19ce1d7p-6,0x1.8f48ea5c75fe7p-6,0x1.9bafabb69279cp-6,0x1.482f41e905587p-4,0x1.4ce26b819ad1dp-4" := by
+  rfl
+private def line007 : List String :=
+  ["10216", "1", "0", "29", "38", "0x1.8p+1", "0x1.81p+1", "0x1.4b6d9ed9ed9edp+3", "0x1.4bb2612612612p+3", "5", "-0x1.807d00f5f1cbcp-5", "0x1.1efa9b11210eap-7", "-0x1.d3347ddb0ee37p-14", "0x1.bff39e2a44496p-14", "0x1.4150845d17aaep-3", "0x1.451d5998c4cf9p-3", "-0x1.9adf44322d989p-6", "-0x1.94d1f62c68e71p-6", "0x1.8e851495470a1p-6", "0x1.9ae7886e45f61p-6", "0x1.47ffe66ac5526p-4", "0x1.4cb2afe1d1822p-4"]
+private def record007 : CSVRecord := ⟨⟨10216, 1, 5, 4613937818241073152, 4613955410427117568, 4622020164699740653, 4622024889780479506, 13810296847524109500, 4576202208484397290, 13771219619323899447, 4547508872841282710, 4594820645100026542, 4594887497670741241, 13806257397290949001, 13806150929877470833, 4582668056669745313, 4582885928508612449, 4590434650818368806, 4590517305709762594⟩, ⟨0, 29, some 38⟩⟩
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+private theorem parse007 :
+    parseRecordTokens line007 = some record007 := by
+  rfl
+
+set_option maxRecDepth 100000 in
+private theorem render007 :
+    renderRecordTokens line007 = "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4b6d9ed9ed9edp+3,0x1.4bb2612612612p+3,5,-0x1.807d00f5f1cbcp-5,0x1.1efa9b11210eap-7,-0x1.d3347ddb0ee37p-14,0x1.bff39e2a44496p-14,0x1.4150845d17aaep-3,0x1.451d5998c4cf9p-3,-0x1.9adf44322d989p-6,-0x1.94d1f62c68e71p-6,0x1.8e851495470a1p-6,0x1.9ae7886e45f61p-6,0x1.47ffe66ac5526p-4,0x1.4cb2afe1d1822p-4" := by
+  rfl
+private def line008 : List String :=
+  ["10216", "1", "0", "29", "38", "0x1.8p+1", "0x1.81p+1", "0x1.4bb2612612612p+3", "0x1.4bf7237237236p+3", "5", "-0x1.82ebae423d623p-5", "0x1.1fd960cd0d75ep-7", "-0x1.cf303da328ad6p-14", "0x1.c19e1c000d761p-14", "0x1.40e3e36a27372p-3", "0x1.44af1a29c840fp-3", "-0x1.9a177d1eebe8cp-6", "-0x1.940b6e8d8e664p-6", "0x1.8dc199abc7815p-6", "0x1.9a1fc036aba5ep-6", "0x1.47d09469d39c5p-4", "0x1.4c82fdaefebc4p-4"]
+private def record008 : CSVRecord := ⟨⟨10216, 1, 5, 4613937818241073152, 4613955410427117568, 4622024889780479506, 4622029614861218358, 13810339637557974563, 4576217517287069534, 13771148958463331030, 4547538181116974945, 4594813180192125810, 4594879921500488719, 13806243668676230796, 13806137287015720548, 4582654623377815573, 4582872199587347038, 4590431398990264773, 4590514028059552708⟩, ⟨0, 29, some 38⟩⟩
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+private theorem parse008 :
+    parseRecordTokens line008 = some record008 := by
+  rfl
+
+set_option maxRecDepth 100000 in
+private theorem render008 :
+    renderRecordTokens line008 = "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4bb2612612612p+3,0x1.4bf7237237236p+3,5,-0x1.82ebae423d623p-5,0x1.1fd960cd0d75ep-7,-0x1.cf303da328ad6p-14,0x1.c19e1c000d761p-14,0x1.40e3e36a27372p-3,0x1.44af1a29c840fp-3,-0x1.9a177d1eebe8cp-6,-0x1.940b6e8d8e664p-6,0x1.8dc199abc7815p-6,0x1.9a1fc036aba5ep-6,0x1.47d09469d39c5p-4,0x1.4c82fdaefebc4p-4" := by
+  rfl
+private def line009 : List String :=
+  ["10216", "1", "0", "29", "38", "0x1.8p+1", "0x1.81p+1", "0x1.4bf7237237236p+3", "0x1.4c3be5be5be5bp+3", "5", "-0x1.854c272daa362p-5", "0x1.20c9f3c75f0ccp-7", "-0x1.cb20e4dedb9bbp-14", "0x1.c346929d773c8p-14", "0x1.407777bf100a8p-3", "0x1.444110566b6a5p-3", "-0x1.9950111e29fdep-6", "-0x1.9345431f77a62p-6", "0x1.8cfe7982d9a64p-6", "0x1.995852f258197p-6", "0x1.47a14be4fdb4ep-4", "0x1.4c5354e8025eep-4"]
+private def record009 : CSVRecord := ⟨⟨10216, 1, 5, 4613937818241073152, 4613955410427117568, 4622029614861218358, 4622034339941957211, 13810381451458945890, 4576234049415540940, 13771077535098845627, 4547567350015554504, 4594805729586643112, 4594872359720498853, 13806229964508536798, 13806123668901165666, 4582641214447000164, 4582858495080366487, 4590428149708217166, 4590510752938337774⟩, ⟨0, 29, some 38⟩⟩
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+private theorem parse009 :
+    parseRecordTokens line009 = some record009 := by
+  rfl
+
+set_option maxRecDepth 100000 in
+private theorem render009 :
+    renderRecordTokens line009 = "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4bf7237237236p+3,0x1.4c3be5be5be5bp+3,5,-0x1.854c272daa362p-5,0x1.20c9f3c75f0ccp-7,-0x1.cb20e4dedb9bbp-14,0x1.c346929d773c8p-14,0x1.407777bf100a8p-3,0x1.444110566b6a5p-3,-0x1.9950111e29fdep-6,-0x1.9345431f77a62p-6,0x1.8cfe7982d9a64p-6,0x1.995852f258197p-6,0x1.47a14be4fdb4ep-4,0x1.4c5354e8025eep-4" := by
+  rfl
+private def line010 : List String :=
+  ["10216", "1", "0", "29", "38", "0x1.8p+1", "0x1.81p+1", "0x1.4c3be5be5be5bp+3", "0x1.4c80a80a80a8p+3", "5", "-0x1.879e0570acb8cp-5", "0x1.21cd7086a83e5p-7", "-0x1.c81cc2f838271p-14", "0x1.c602f6a57ef96p-14", "0x1.400b41431826bp-3", "0x1.43d33c063a012p-3", "-0x1.988900126ce2dp-6", "-0x1.927f73c4492ecp-6", "0x1.8c3bb3fd4bd93p-6", "0x1.98914083cc1c5p-6", "0x1.47720cdb10906p-4", "0x1.4c23b58bbbb53p-4"]
+private def record010 : CSVRecord := ⟨⟨10216, 1, 5, 4613937818241073152, 4613955410427117568, 4622034339941957211, 4622039065022696064, 13810422261771586444, 4576251881246589925, 13771024474562593393, 4547615480501235606, 4594798293257650795, 4594864812305129490, 13806216284756954669, 13806110075502498540, 4582627829846687123, 4582844814956741061, 4590424902970968326, 4590507480344935251⟩, ⟨0, 29, some 38⟩⟩
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+private theorem parse010 :
+    parseRecordTokens line010 = some record010 := by
+  rfl
+
+set_option maxRecDepth 100000 in
+private theorem render010 :
+    renderRecordTokens line010 = "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4c3be5be5be5bp+3,0x1.4c80a80a80a8p+3,5,-0x1.879e0570acb8cp-5,0x1.21cd7086a83e5p-7,-0x1.c81cc2f838271p-14,0x1.c602f6a57ef96p-14,0x1.400b41431826bp-3,0x1.43d33c063a012p-3,-0x1.988900126ce2dp-6,-0x1.927f73c4492ecp-6,0x1.8c3bb3fd4bd93p-6,0x1.98914083cc1c5p-6,0x1.47720cdb10906p-4,0x1.4c23b58bbbb53p-4" := by
+  rfl
+private def line011 : List String :=
+  ["10216", "1", "0", "29", "38", "0x1.8p+1", "0x1.81p+1", "0x1.4c80a80a80a8p+3", "0x1.4cc56a56a56a5p+3", "5", "-0x1.89e0e4e6de9c8p-5", "0x1.22e4ecf4ab103p-7", "-0x1.c561627ef3625p-14", "0x1.c91075120a98ep-14", "0x1.3f9f3fdd8d8fdp-3", "0x1.43659d20c7ab4p-3", "-0x1.97c249de25d2cp-6", "-0x1.91ba005e13ab9p-6", "0x1.8b7948fdd93b6p-6", "0x1.97ca88cd756cp-6", "0x1.4742d74ad8987p-4", "0x1.4bf41f9909763p-4"]
+private def record011 : CSVRecord := ⟨⟨10216, 1, 5, 4613937818241073152, 4613955410427117568, 4622039065022696064, 4622043790103434917, 13810462041614182856, 4576271087381950723, 13770976413751391781, 4547669184349251982, 4594790871179254013, 4594857279228770996, 13806202629390490924, 13806096506788330169, 4582614469546185654, 4582831159185462976, 4590421658777258375, 4590504210278160227⟩, ⟨0, 29, some 38⟩⟩
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+private theorem parse011 :
+    parseRecordTokens line011 = some record011 := by
+  rfl
+
+set_option maxRecDepth 100000 in
+private theorem render011 :
+    renderRecordTokens line011 = "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4c80a80a80a8p+3,0x1.4cc56a56a56a5p+3,5,-0x1.89e0e4e6de9c8p-5,0x1.22e4ecf4ab103p-7,-0x1.c561627ef3625p-14,0x1.c91075120a98ep-14,0x1.3f9f3fdd8d8fdp-3,0x1.43659d20c7ab4p-3,-0x1.97c249de25d2cp-6,-0x1.91ba005e13ab9p-6,0x1.8b7948fdd93b6p-6,0x1.97ca88cd756cp-6,0x1.4742d74ad8987p-4,0x1.4bf41f9909763p-4" := by
+  rfl
+private def line012 : List String :=
+  ["10216", "1", "0", "29", "38", "0x1.8p+1", "0x1.81p+1", "0x1.4cc56a56a56a5p+3", "0x1.4d0a2ca2ca2cap+3", "5", "-0x1.8c1463c18f87fp-5", "0x1.24117822575a9p-7", "-0x1.c29d606e19dc4p-14", "0x1.cc1d4a8c33b24p-14", "0x1.3f337375c651bp-3", "0x1.42f8338db0037p-3", "-0x1.96fbee63b2e99p-6", "-0x1.90f4e8ced495cp-6", "0x1.8ab738672a55ep-6", "0x1.97042bb1af689p-6", "0x1.4713ab3321ab6p-4", "0x1.4bc4930ec9c48p-4"]
+private def record012 : CSVRecord := ⟨⟨10216, 1, 5, 4613937818241073152, 4613955410427117568, 4622043790103434917, 4622048515184173770, 13810500764731766911, 4576291740585391529, 13770927759807323588, 4547722842845952804, 4594783463325590811, 4594849760465846327, 13806188998378073753, 13806082962727192924, 4582601133514728798, 4582817527735449225, 4590418417125825206, 4590500942736825416⟩, ⟨0, 29, some 38⟩⟩
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+private theorem parse012 :
+    parseRecordTokens line012 = some record012 := by
+  rfl
+
+set_option maxRecDepth 100000 in
+private theorem render012 :
+    renderRecordTokens line012 = "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4cc56a56a56a5p+3,0x1.4d0a2ca2ca2cap+3,5,-0x1.8c1463c18f87fp-5,0x1.24117822575a9p-7,-0x1.c29d606e19dc4p-14,0x1.cc1d4a8c33b24p-14,0x1.3f337375c651bp-3,0x1.42f8338db0037p-3,-0x1.96fbee63b2e99p-6,-0x1.90f4e8ced495cp-6,0x1.8ab738672a55ep-6,0x1.97042bb1af689p-6,0x1.4713ab3321ab6p-4,0x1.4bc4930ec9c48p-4" := by
+  rfl
+private def line013 : List String :=
+  ["10216", "1", "0", "29", "38", "0x1.8p+1", "0x1.81p+1", "0x1.4d0a2ca2ca2cap+3", "0x1.4d4eeeeeeeeeep+3", "5", "-0x1.8e382baf51531p-5", "0x1.25542bf34dcadp-7", "-0x1.bfd0ec7e7c1d5p-14", "0x1.cf2951a5c78fdp-14", "0x1.3ec7dbf320853p-3", "0x1.428aff34969ecp-3", "-0x1.9635ed8603d9ep-6", "-0x1.90302cf876decp-6", "0x1.89f5821bd5c03p-6", "0x1.963e291367cbdp-6", "0x1.46e48892b71c1p-4", "0x1.4b950febda2dap-4"]
+private def record013 : CSVRecord := ⟨⟨10216, 1, 5, 4613937818241073152, 4613955410427117568, 4622048515184173770, 4622053240264912622, 13810538407953503537, 4576313916525960365, 13770878525540647381, 4547776445943675133, 4594776069670832211, 4594842255990811116, 13806175391689227678, 13806069443287543276, 4582587821721476099, 4582803920576216253, 4590415178015404481, 4590497677719741146⟩, ⟨0, 29, some 38⟩⟩
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+private theorem parse013 :
+    parseRecordTokens line013 = some record013 := by
+  rfl
+
+set_option maxRecDepth 100000 in
+private theorem render013 :
+    renderRecordTokens line013 = "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4d0a2ca2ca2cap+3,0x1.4d4eeeeeeeeeep+3,5,-0x1.8e382baf51531p-5,0x1.25542bf34dcadp-7,-0x1.bfd0ec7e7c1d5p-14,0x1.cf2951a5c78fdp-14,0x1.3ec7dbf320853p-3,0x1.428aff34969ecp-3,-0x1.9635ed8603d9ep-6,-0x1.90302cf876decp-6,0x1.89f5821bd5c03p-6,0x1.963e291367cbdp-6,0x1.46e48892b71c1p-4,0x1.4b950febda2dap-4" := by
+  rfl
+private def line014 : List String :=
+  ["10216", "1", "0", "29", "38", "0x1.8p+1", "0x1.81p+1", "0x1.4d4eeeeeeeeeep+3", "0x1.4d93b13b13b13p+3", "5", "-0x1.904be4a6e732fp-5", "0x1.26ae1220befc4p-7", "-0x1.bcfc37de78058p-14", "0x1.d2345cf27fa5cp-14", "0x1.3e5c793d02545p-3", "0x1.421dfffd27114p-3", "-0x1.95704727a4f41p-6", "-0x1.8f6bccbcd39ccp-6", "0x1.893425fe60c9p-6", "0x1.957880d529b0dp-6", "0x1.46b56f6863b13p-4", "0x1.4b65962f17a9cp-4"]
+private def record014 : CSVRecord := ⟨⟨10216, 1, 5, 4613937818241073152, 4613955410427117568, 4622053240264912622, 4622057965345651475, 13810574947647386415, 4576337686533238724, 13770828724153319512, 4547829981449288284, 4594768690189182277, 4594834765778153748, 13806161809293070145, 13806055948437764556, 4582574534135516304, 4582790337676876557, 4590411941444729619, 4590494415225715356⟩, ⟨0, 29, some 38⟩⟩
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+private theorem parse014 :
+    parseRecordTokens line014 = some record014 := by
+  rfl
+
+set_option maxRecDepth 100000 in
+private theorem render014 :
+    renderRecordTokens line014 = "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4d4eeeeeeeeeep+3,0x1.4d93b13b13b13p+3,5,-0x1.904be4a6e732fp-5,0x1.26ae1220befc4p-7,-0x1.bcfc37de78058p-14,0x1.d2345cf27fa5cp-14,0x1.3e5c793d02545p-3,0x1.421dfffd27114p-3,-0x1.95704727a4f41p-6,-0x1.8f6bccbcd39ccp-6,0x1.893425fe60c9p-6,0x1.957880d529b0dp-6,0x1.46b56f6863b13p-4,0x1.4b65962f17a9cp-4" := by
+  rfl
+private def line015 : List String :=
+  ["10216", "1", "0", "29", "38", "0x1.8p+1", "0x1.81p+1", "0x1.4d93b13b13b13p+3", "0x1.4dd8738738738p+3", "5", "-0x1.924f2616304f5p-5", "0x1.2820091778a5bp-7", "-0x1.ba1f7527f2755p-14", "0x1.d53e22465af1ep-14", "0x1.3df14b3ad9ffap-3", "0x1.41b135cf14f2bp-3", "-0x1.94aafb29c9a25p-6", "-0x1.8ea7c7fdb2b9bp-6", "0x1.887323f14021ap-6", "0x1.94b332d82810bp-6", "0x1.46865fb2f1a55p-4", "0x1.4b3625d75e9b5p-4"]
+private def record015 : CSVRecord := ⟨⟨10216, 1, 5, 4613937818241073152, 4613955410427117568, 4622057965345651475, 4622062690426390328, 13810610355742901493, 4576363110313986651, 13770778369228482389, 4547883429452427038, 4594761324854878202, 4594827289802395435, 13806148251157305893, 13806042478146169755, 4582561270725870106, 4582776779005133067, 4590408707412531797, 4590491155253553589⟩, ⟨0, 29, some 38⟩⟩
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+private theorem parse015 :
+    parseRecordTokens line015 = some record015 := by
+  rfl
+
+set_option maxRecDepth 100000 in
+private theorem render015 :
+    renderRecordTokens line015 = "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4d93b13b13b13p+3,0x1.4dd8738738738p+3,5,-0x1.924f2616304f5p-5,0x1.2820091778a5bp-7,-0x1.ba1f7527f2755p-14,0x1.d53e22465af1ep-14,0x1.3df14b3ad9ffap-3,0x1.41b135cf14f2bp-3,-0x1.94aafb29c9a25p-6,-0x1.8ea7c7fdb2b9bp-6,0x1.887323f14021ap-6,0x1.94b332d82810bp-6,0x1.46865fb2f1a55p-4,0x1.4b3625d75e9b5p-4" := by
+  rfl
+
+set_option maxRecDepth 100000 in
+def lines : List (List String) := [
+  line000,
+  line001,
+  line002,
+  line003,
+  line004,
+  line005,
+  line006,
+  line007,
+  line008,
+  line009,
+  line010,
+  line011,
+  line012,
+  line013,
+  line014,
+  line015
+]
+
+set_option maxRecDepth 100000 in
+private def records : List CSVRecord := [
+  record000,
+  record001,
+  record002,
+  record003,
+  record004,
+  record005,
+  record006,
+  record007,
+  record008,
+  record009,
+  record010,
+  record011,
+  record012,
+  record013,
+  record014,
+  record015
+]
+
+set_option maxRecDepth 100000 in
+def renderedLines : List String := [
+  "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.498c4ec4ec4ecp+3,0x1.49d111111111p+3,5,-0x1.6e0b9f4f2a949p-5,0x1.1a73ebff490e4p-7,-0x1.ee3f1e52ee063p-14,0x1.b4532fc3ec427p-14,0x1.444ec700fe4cdp-3,0x1.4826fab3d9b4bp-3,-0x1.a05fb559f8265p-6,-0x1.9a49ca91ee347p-6,0x1.93e7678b0e58cp-6,0x1.a067fe2c42eadp-6,0x1.494c2e68bac9dp-4,0x1.4e01976f4b39dp-4",
+  "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.49d111111111p+3,0x1.4a15d35d35d35p+3,5,-0x1.70d1edc93d0d6p-5,0x1.1af6c131329f4p-7,-0x1.ea80be58e748bp-14,0x1.b5fa5aa894b9bp-14,0x1.43e0ae6028c4cp-3,0x1.47b741542c977p-3,-0x1.9f956d92ccbbdp-6,-0x1.9980ba624aa23p-6,0x1.93216e32fa469p-6,0x1.9f9db61a98197p-6,0x1.491c99e19e459p-4,0x1.4dd1a32a37f0dp-4",
+  "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4a15d35d35d35p+3,0x1.4a5a95a95a95ap+3,5,-0x1.738d0a0b4d447p-5,0x1.1b8336c1352acp-7,-0x1.e6b601fb7a65fp-14,0x1.b7a06412f44cp-14,0x1.4372cbb520eb5p-3,0x1.4747be3c29e1dp-3,-0x1.9ecb81aa19e73p-6,-0x1.98b80731288a8p-6,0x1.925bd06583c94p-6,0x1.9ed3c9c85f847p-6,0x1.48ed0edef3df5p-4,0x1.4da1b858d0004p-4",
+  "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4a5a95a95a95ap+3,0x1.4a9f57f57f57fp+3,5,-0x1.763c8005f7fc2p-5,0x1.1c1a79ab6e8dcp-7,-0x1.e2df108dea212p-14,0x1.b94534c228ff9p-14,0x1.43051ee6f54f1p-3,0x1.46d87153265b8p-3,-0x1.9e01f183027cfp-6,-0x1.97efb0e198685p-6,0x1.91968e0611545p-6,0x1.9e0a3918b28acp-6,0x1.48bd8d5f8c47ep-4,0x1.4d71d6f9f6af5p-4",
+  "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4a9f57f57f57fp+3,0x1.4ae41a41a41a4p+3,5,-0x1.78dfdb3f0ade5p-5,0x1.1cbda0f4d5d37p-7,-0x1.defc88d7a281bp-14,0x1.bae934c84acafp-14,0x1.4297a7dcbc583p-3,0x1.46695a807e929p-3,-0x1.9d38bd0090cf8p-6,-0x1.9727b756d314fp-6,0x1.90d1a6f7f1ed2p-6,0x1.9d4103ee92c5ap-6,0x1.488e156237a94p-4,0x1.4d41ff0c8eb56p-4",
+  "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4ae41a41a41a4p+3,0x1.4b28dc8dc8dc8p+3,5,-0x1.7b76acdc9f3edp-5,0x1.1d6de6683f991p-7,-0x1.db1ad7e6ebd8bp-14,0x1.bc990c244dc2ap-14,0x1.422a667d944f1p-3,0x1.45fa79ab96e1cp-3,-0x1.9c6fe405b7526p-6,-0x1.96601a736a0f3p-6,0x1.900d1b1e5d981p-6,0x1.9c782a2ceaaccp-6,0x1.485ea6e5c5a6p-4,0x1.4d12308f7a39ap-4",
+  "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4b28dc8dc8dc8p+3,0x1.4b6d9ed9ed9edp+3,5,-0x1.7e008808aba1cp-5,0x1.1e2c7fadeaeb2p-7,-0x1.d72d6db62530bp-14,0x1.be473931a6ed3p-14,0x1.41bd5ab0a361cp-3,0x1.458bcebbdd4b1p-3,-0x1.9ba76675557d2p-6,-0x1.9598da19ce1d7p-6,0x1.8f48ea5c75fe7p-6,0x1.9bafabb69279cp-6,0x1.482f41e905587p-4,0x1.4ce26b819ad1dp-4",
+  "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4b6d9ed9ed9edp+3,0x1.4bb2612612612p+3,5,-0x1.807d00f5f1cbcp-5,0x1.1efa9b11210eap-7,-0x1.d3347ddb0ee37p-14,0x1.bff39e2a44496p-14,0x1.4150845d17aaep-3,0x1.451d5998c4cf9p-3,-0x1.9adf44322d989p-6,-0x1.94d1f62c68e71p-6,0x1.8e851495470a1p-6,0x1.9ae7886e45f61p-6,0x1.47ffe66ac5526p-4,0x1.4cb2afe1d1822p-4",
+  "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4bb2612612612p+3,0x1.4bf7237237236p+3,5,-0x1.82ebae423d623p-5,0x1.1fd960cd0d75ep-7,-0x1.cf303da328ad6p-14,0x1.c19e1c000d761p-14,0x1.40e3e36a27372p-3,0x1.44af1a29c840fp-3,-0x1.9a177d1eebe8cp-6,-0x1.940b6e8d8e664p-6,0x1.8dc199abc7815p-6,0x1.9a1fc036aba5ep-6,0x1.47d09469d39c5p-4,0x1.4c82fdaefebc4p-4",
+  "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4bf7237237236p+3,0x1.4c3be5be5be5bp+3,5,-0x1.854c272daa362p-5,0x1.20c9f3c75f0ccp-7,-0x1.cb20e4dedb9bbp-14,0x1.c346929d773c8p-14,0x1.407777bf100a8p-3,0x1.444110566b6a5p-3,-0x1.9950111e29fdep-6,-0x1.9345431f77a62p-6,0x1.8cfe7982d9a64p-6,0x1.995852f258197p-6,0x1.47a14be4fdb4ep-4,0x1.4c5354e8025eep-4",
+  "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4c3be5be5be5bp+3,0x1.4c80a80a80a8p+3,5,-0x1.879e0570acb8cp-5,0x1.21cd7086a83e5p-7,-0x1.c81cc2f838271p-14,0x1.c602f6a57ef96p-14,0x1.400b41431826bp-3,0x1.43d33c063a012p-3,-0x1.988900126ce2dp-6,-0x1.927f73c4492ecp-6,0x1.8c3bb3fd4bd93p-6,0x1.98914083cc1c5p-6,0x1.47720cdb10906p-4,0x1.4c23b58bbbb53p-4",
+  "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4c80a80a80a8p+3,0x1.4cc56a56a56a5p+3,5,-0x1.89e0e4e6de9c8p-5,0x1.22e4ecf4ab103p-7,-0x1.c561627ef3625p-14,0x1.c91075120a98ep-14,0x1.3f9f3fdd8d8fdp-3,0x1.43659d20c7ab4p-3,-0x1.97c249de25d2cp-6,-0x1.91ba005e13ab9p-6,0x1.8b7948fdd93b6p-6,0x1.97ca88cd756cp-6,0x1.4742d74ad8987p-4,0x1.4bf41f9909763p-4",
+  "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4cc56a56a56a5p+3,0x1.4d0a2ca2ca2cap+3,5,-0x1.8c1463c18f87fp-5,0x1.24117822575a9p-7,-0x1.c29d606e19dc4p-14,0x1.cc1d4a8c33b24p-14,0x1.3f337375c651bp-3,0x1.42f8338db0037p-3,-0x1.96fbee63b2e99p-6,-0x1.90f4e8ced495cp-6,0x1.8ab738672a55ep-6,0x1.97042bb1af689p-6,0x1.4713ab3321ab6p-4,0x1.4bc4930ec9c48p-4",
+  "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4d0a2ca2ca2cap+3,0x1.4d4eeeeeeeeeep+3,5,-0x1.8e382baf51531p-5,0x1.25542bf34dcadp-7,-0x1.bfd0ec7e7c1d5p-14,0x1.cf2951a5c78fdp-14,0x1.3ec7dbf320853p-3,0x1.428aff34969ecp-3,-0x1.9635ed8603d9ep-6,-0x1.90302cf876decp-6,0x1.89f5821bd5c03p-6,0x1.963e291367cbdp-6,0x1.46e48892b71c1p-4,0x1.4b950febda2dap-4",
+  "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4d4eeeeeeeeeep+3,0x1.4d93b13b13b13p+3,5,-0x1.904be4a6e732fp-5,0x1.26ae1220befc4p-7,-0x1.bcfc37de78058p-14,0x1.d2345cf27fa5cp-14,0x1.3e5c793d02545p-3,0x1.421dfffd27114p-3,-0x1.95704727a4f41p-6,-0x1.8f6bccbcd39ccp-6,0x1.893425fe60c9p-6,0x1.957880d529b0dp-6,0x1.46b56f6863b13p-4,0x1.4b65962f17a9cp-4",
+  "10216,1,0,29,38,0x1.8p+1,0x1.81p+1,0x1.4d93b13b13b13p+3,0x1.4dd8738738738p+3,5,-0x1.924f2616304f5p-5,0x1.2820091778a5bp-7,-0x1.ba1f7527f2755p-14,0x1.d53e22465af1ep-14,0x1.3df14b3ad9ffap-3,0x1.41b135cf14f2bp-3,-0x1.94aafb29c9a25p-6,-0x1.8ea7c7fdb2b9bp-6,0x1.887323f14021ap-6,0x1.94b332d82810bp-6,0x1.46865fb2f1a55p-4,0x1.4b3625d75e9b5p-4"
+]
+
+def sourceIndices : List Nat := [27748, 27749, 27750, 27751, 27752, 27753, 27754, 27755, 27756, 27757, 27758, 27759, 27760, 27761, 27762, 27763]
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem parsed_exact :
+    lines.map parseRecordTokens = records.map (fun record => some record) := by
+  simp only [lines, records, List.map_cons, List.map_nil, parse000, parse001, parse002, parse003, parse004, parse005, parse006, parse007, parse008, parse009, parse010, parse011, parse012, parse013, parse014, parse015]
+
+set_option maxRecDepth 100000 in
+theorem rendered_exact :
+    lines.map renderRecordTokens = renderedLines := by
+  simp only [lines, renderedLines, List.map_cons, List.map_nil,
+    render000, render001, render002, render003, render004, render005, render006, render007, render008, render009, render010, render011, render012, render013, render014, render015]
+
+set_option maxRecDepth 100000 in
+theorem raw_rows_canonical :
+    records.map CSVRecord.rawRow =
+      payloadLinks.map PhysicalTubePayloadLink.row := by
+  rfl
+
+set_option maxRecDepth 100000 in
+theorem csv_indices_canonical :
+    records.map CSVRecord.indices =
+      payloadLinks.map PhysicalTubePayloadLink.indices := by
+  rfl
+
+set_option maxRecDepth 100000 in
+theorem source_indices_canonical :
+    payloadLinks.map PhysicalTubePayloadLink.sourceIndex = sourceIndices := by
+  rfl
+
+theorem correspondence :
+    SourceRowsMatch lines
+      (payloadLinks.map PhysicalTubePayloadLink.row)
+      (payloadLinks.map PhysicalTubePayloadLink.indices) := by
+  exact ⟨records, parsed_exact, raw_rows_canonical, csv_indices_canonical⟩
+
+set_option maxRecDepth 100000 in
+theorem exact_parse_render_projections :
+    SourceRowsMatch lines
+        (payloadLinks.map PhysicalTubePayloadLink.row)
+        (payloadLinks.map PhysicalTubePayloadLink.indices) ∧
+      lines.map renderRecordTokens = renderedLines ∧
+      payloadLinks.map PhysicalTubePayloadLink.sourceIndex = sourceIndices := by
+  exact ⟨correspondence, rendered_exact, source_indices_canonical⟩
+
+theorem link_count : payloadLinks.length = 16 := by
+  rfl
+
+set_option maxRecDepth 100000 in
+theorem byte_count : recordBytes lines = 5384 := by
+  rfl
+
+end BryantVerification.Generated.SelectedPhysicalSourceChunks.N3.Chunk012

@@ -1,0 +1,289 @@
+{
+  "schema": "r24-cylinder-vector-development-v1",
+  "status": "exact_cylinder_complete_r24_in_progress",
+  "checkpoint_pass": true,
+  "release_pass": false,
+  "r24_complete": false,
+  "user_objective_complete": true,
+  "larger_r24_objective_complete": false,
+  "actual_vector_cylinder_pde_splitting_proved": true,
+  "classical_vector_pde_semigroup_identification_proved": true,
+  "zero_modes_preserved": true,
+  "full_axis_independent_vector_cylinder_estimate_proved": true,
+  "full_vector_cylinder_estimate_proved": true,
+  "exact_cylinder_axis_independence_is_hypothesis": true,
+  "arbitrary_axially_dependent_vector_estimate_proved": false,
+  "normalized_field_compactness_proved": false,
+  "source_operator_covariance_proved": false,
+  "axial_invariance_of_soliton_blowdown_proved": false,
+  "geometric_scale_improvement_proved": false,
+  "compact_vector_dirichlet_existence_proved": false,
+  "global_correctors_proved": false,
+  "baseline_commit": "b1d386fc6fb7016cfde5c8b0efb70199dc3b2383",
+  "code_commit": "af670d759b2156f2e8646e1b9139e1c6a0fcb6df",
+  "branch": "main",
+  "proof_inputs": {
+    "schema": "project-proof-inputs-v1",
+    "sha256": "866bb7c057ac063fa7b4fce585a9709f8e36b45ab8fb325098a030a5691eae7c",
+    "files": 5178
+  },
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "DifferentialGeometry": "7a48598d35109aa99d1cc678e2724c213cdf4ff3",
+  "new_modules": [
+    {
+      "module": "BryantSymmetry.CylinderVectorConnection",
+      "path": "src/BryantSymmetry/CylinderVectorConnection.lean",
+      "origin": "r24-cylinder-vector-20261108",
+      "sha256": "0a3a1fb9e003f63ca12371f673b000fbf6107804e2bd961094b72fde4ace859f"
+    },
+    {
+      "module": "BryantSymmetry.CylinderVectorLaplacian",
+      "path": "src/BryantSymmetry/CylinderVectorLaplacian.lean",
+      "origin": "r24-cylinder-vector-20261108",
+      "sha256": "ee7df78426b61cb225e92dcd92ba2881e25db0562ec4b892be7bb272dab67d89"
+    },
+    {
+      "module": "BryantSymmetry.CylinderScalarLaplacian",
+      "path": "src/BryantSymmetry/CylinderScalarLaplacian.lean",
+      "origin": "r24-cylinder-vector-20261108",
+      "sha256": "b2161e3acd1bf50532d67d45389eb5f0e655cbc2155bee692d803cc498b391a0"
+    },
+    {
+      "module": "BryantSymmetry.CylinderVerticalConnection",
+      "path": "src/BryantSymmetry/CylinderVerticalConnection.lean",
+      "origin": "r24-cylinder-vector-20261108",
+      "sha256": "cd31719768753dbfcb8c5f0eb6cb7ffccecc3c8e023eb72b9cadcfcb832b50c8"
+    },
+    {
+      "module": "BryantSymmetry.CylinderVectorSplit",
+      "path": "src/BryantSymmetry/CylinderVectorSplit.lean",
+      "origin": "r24-cylinder-vector-20261108",
+      "sha256": "1a16ec533f5729d1ff8a5a4dd51b2397acf27670ca7f19d82602a809ef2f9fea"
+    },
+    {
+      "module": "BryantSymmetry.ShrinkingCylinderOperator",
+      "path": "src/BryantSymmetry/ShrinkingCylinderOperator.lean",
+      "origin": "r24-cylinder-vector-20261108",
+      "sha256": "9b1e0453689d0c5bc1a870df66031689e022cc1abc78b9e90182b41a7f2bc8bc"
+    },
+    {
+      "module": "BryantSymmetry.CylinderPDEComponents",
+      "path": "src/BryantSymmetry/CylinderPDEComponents.lean",
+      "origin": "r24-cylinder-vector-20261108",
+      "sha256": "b590e1a3e698dafd41e9d5319c6c2ea019cf94993b54bab842fbdfff786c0222"
+    },
+    {
+      "module": "BryantSymmetry.AngularTensorRealization",
+      "path": "src/BryantSymmetry/AngularTensorRealization.lean",
+      "origin": "r24-cylinder-vector-20261108",
+      "sha256": "b97e5a2d70f0ab11fbeaa1e73163ac6774ac3ca5cbc1e501ba071671dd4753d8"
+    },
+    {
+      "module": "BryantSymmetry.SphereVectorFamily",
+      "path": "src/BryantSymmetry/SphereVectorFamily.lean",
+      "origin": "r24-cylinder-vector-20261108",
+      "sha256": "ea0c9a5d94db01f35b21703a43d027f0ef49fc9b9fc8459b8b10587f2968b30d"
+    },
+    {
+      "module": "BryantSymmetry.AngularVectorCoefficients",
+      "path": "src/BryantSymmetry/AngularVectorCoefficients.lean",
+      "origin": "r24-cylinder-vector-20261108",
+      "sha256": "62ade54091a72e76b8c55e15d25f7f9a3a2696b65ae5bea586ea24310c1df0c6"
+    },
+    {
+      "module": "BryantSymmetry.AngularClassicalSemigroup",
+      "path": "src/BryantSymmetry/AngularClassicalSemigroup.lean",
+      "origin": "r24-cylinder-vector-20261108",
+      "sha256": "d77e30dab805ff1293d3705b7f2926dddd35ef4ca14af5b69cc8263f8fc4499a"
+    },
+    {
+      "module": "BryantSymmetry.AngularInteriorSmoothing",
+      "path": "src/BryantSymmetry/AngularInteriorSmoothing.lean",
+      "origin": "r24-cylinder-vector-20261108",
+      "sha256": "3d6bba5876a1025592e4df211cb400fe59d0d90ffa1d5ed7c966afe842267ca2"
+    },
+    {
+      "module": "BryantSymmetry.CylinderLogTime",
+      "path": "src/BryantSymmetry/CylinderLogTime.lean",
+      "origin": "r24-cylinder-vector-20261108",
+      "sha256": "b117715dd665350876e6db9e3de1fe4b24c6415fc590caaf01a9e0f156e765f2"
+    },
+    {
+      "module": "BryantSymmetry.CylinderTangentialEstimate",
+      "path": "src/BryantSymmetry/CylinderTangentialEstimate.lean",
+      "origin": "r24-cylinder-vector-20261108",
+      "sha256": "ca31e0621e024ade1be8c0e3f4e877e2fd293efa8c348008899147fc9f52a78a"
+    },
+    {
+      "module": "BryantSymmetry.FullCylinderVectorEstimate",
+      "path": "src/BryantSymmetry/FullCylinderVectorEstimate.lean",
+      "origin": "r24-cylinder-vector-20261108",
+      "sha256": "1b4ce6eadd12df50803e36f20de1931e9358bd25dda0c8a53c2df4538d4346d6"
+    }
+  ],
+  "public_declarations_by_kind": {
+    "theorem": 55,
+    "def": 18,
+    "abbrev": 2
+  },
+  "additional_axioms_or_changes_to_soliton_input": false,
+  "precise_scope": {
+    "geometry": "Actual G(t)=2(1-t)g_round+dz^2 on the full S2 x R cylinder.",
+    "fields": "Actual smooth fields V(t,y,z)=(W(t,y),u(t,y)), independent of z.",
+    "pde": "Actual partial_t V=roughLaplacian_G(t) V+RicciSharp_G(t) V on 0<t<1.",
+    "regularity": "Actual jointly smooth families on the open time interval; no regularity at t=0 assumed.",
+    "early_bound": "Actual full vector norm squared <= B for all cylinder points and 0<t<=1/2.",
+    "conclusion": "Exists universal L>=0; for 1/2<=t<1 exists c(t) with |V-c(t)axis|_G(t)<=L sqrt(B) sqrt(1-t) on the entire cylinder.",
+    "semigroup": "Actual classical PDE implies equality in native tensor L2 with exp(s)*connectionHeat(s); not supplied as an input certificate.",
+    "zero_modes": "Every connection eigenmode lambda=1 is retained unchanged; no projection away from the kernel.",
+    "soliton_limit_axis_independence_not_derived": true
+  },
+  "open_obligations": [
+    "Build genuine normalized fields on common space-time windows and prove source/operator covariance under soliton flow.",
+    "Derive interior equicontinuity from actual C0 field/source bounds, extract convergent fields, pass PDE and regularize.",
+    "Derive axial invariance of the actual soliton blowdown.",
+    "Match scales and combine the proven exact-cylinder estimate with whole-level transfer for geometric A_m improvement.",
+    "Compact vector Dirichlet existence and exhaustion-independent global correctors.",
+    "Approximate rotations, tensor-kernel rigidity and original nonsymmetric classification."
+  ],
+  "primary_verification": {
+    "schema": "r24-cylinder-vector-checkpoint-v1",
+    "pass": true,
+    "r24_complete": false,
+    "global_approximate_rotations_proved": false,
+    "global_correctors_proved": false,
+    "actual_uniform_quotient_estimate_proved": false,
+    "general_intertwiner_proved": false,
+    "compact_vector_dirichlet_existence_proved": false,
+    "whole_stage_cold_build": false,
+    "new_cold_modules": 15,
+    "byte_matched_parent_modules": 364,
+    "additional_pinned_native_cold_modules": [
+      {
+        "module": "DifferentialGeometry.Geometry.Connection.Laplacian.Scaling",
+        "source_sha256": "bf2f9a885be11db01cf78b0bed1cbec646b12e34aff416999316c9718efe29ec",
+        "olean_sha256": "7fc564c198c6fe4db4e63e992751d5f04598d3908d4f2e571faf5ac18e8dcbc5",
+        "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+      },
+      {
+        "module": "DifferentialGeometry.Geometry.Connection.Laplacian.Musical",
+        "source_sha256": "2c99eb387337c0c84ab40479f3899e3fb9d13d0b59fc1eeb417092a84a8d5972",
+        "olean_sha256": "496777efab338c76af06514282ba752a7f847d1e04c4d737dce6ee64cca6f947",
+        "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+      }
+    ],
+    "integrated_modules": 379,
+    "negative_controls": 4,
+    "official_empty_environment_replay": true,
+    "independent_kernel": false,
+    "kernel_roots": 3950,
+    "replayed_declarations": 139221,
+    "axioms": [
+      "Quot.sound",
+      "Classical.choice",
+      "propext"
+    ],
+    "inputs_sha256": "edb3b16df699c59d987e9b3e21d7bd9eafda29a4a6d06f9f1999f5cc83fd0faa",
+    "proof_audit_sha256": "34dbaabf444ee5e751f4458e0c3bffc5c8be6c8f4fb6e4345fa61817ae92fa9c",
+    "checks_sha256": "fdedeb02ea047b88fa158d69e19809ea93375b3d0198e449a7038ade164f9bee",
+    "parent_unchanged": true,
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "actual_vector_cylinder_pde_splitting_proved": true,
+    "classical_vector_pde_semigroup_identification_proved": true,
+    "zero_modes_preserved": true,
+    "full_axis_independent_vector_cylinder_estimate_proved": true,
+    "full_vector_cylinder_estimate_proved": true,
+    "exact_cylinder_axis_independence_is_hypothesis": true,
+    "arbitrary_axially_dependent_vector_estimate_proved": false,
+    "normalized_field_compactness_proved": false,
+    "source_operator_covariance_proved": false,
+    "axial_invariance_of_soliton_blowdown_proved": false,
+    "geometric_scale_improvement_proved": false,
+    "original_nonsymmetric_classification_proved": false,
+    "user_objective_complete": true,
+    "larger_r24_objective_complete": false,
+    "receipt_sha256": "730fe42c120ae90042e282e68df9ef37b2d9bde8d6fc74c60044fc04ba642e4a",
+    "native_checks_sha256": "b176b075f5d63de5c89fdfa2c3618e57f4209b29c39a307837243281e9e220bf",
+    "replay_milliseconds": 890219,
+    "elapsed_milliseconds": 1299029
+  },
+  "legacy_verification": {
+    "pass": true,
+    "proof_inputs": {
+      "schema": "project-proof-inputs-v1",
+      "sha256": "866bb7c057ac063fa7b4fce585a9709f8e36b45ab8fb325098a030a5691eae7c",
+      "files": 5178
+    },
+    "legacy_sources_unchanged": true,
+    "reused_legacy_objects": true,
+    "axiom_claims": 1278,
+    "negative_summary": {
+      "controls": 157,
+      "expect_error": 155,
+      "expect_ok": 2,
+      "pass": 157,
+      "fail": 0,
+      "invalid": 0,
+      "abort": 0,
+      "baselines": 91,
+      "baselines_pass": 91
+    },
+    "runtime": "Lean (version 4.34.0-rc1, x86_64-unknown-linux-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+    "axiom_receipt_sha256": "ff89d1d8e13e0a6a7b7f52816a02ef0a8923f19a147ed647f8b2780121a1a1e6",
+    "negative_receipt_sha256": "b6f0e54b7426997fb51f03517fe36e1d89f215d9e4ad85ecf96960c299f0e79b"
+  },
+  "second_host_calculation": {
+    "arbitrary_vector_pde_proved": false,
+    "checks": {
+      "axial_constant_has_zero_oscillation": true,
+      "clock_at_zero": true,
+      "clock_chain_factor": true,
+      "clock_inverse": true,
+      "delay_rational_lower_bound": true,
+      "faster_rate_impossible_for_rotation": true,
+      "full_squared_constant": true,
+      "half_time_log_argument": true,
+      "log_clock_derivative": true,
+      "log_time_at_quarter": true,
+      "native_shifted_mode_ode": true,
+      "nonzero_low_mode": true,
+      "physical_coefficient_ode": true,
+      "sharp_rotational_rate": true,
+      "wrong_shift_rejected": true,
+      "zero_mode_preserved": true
+    },
+    "host": "DESKTOP-9CSTM9U",
+    "model_only": true,
+    "normalized_field_compactness_proved": false,
+    "pass_": true,
+    "python": "3.12.8 (tags/v3.12.8:2dc476b, Dec  3 2024, 19:30:04) [MSC v.1942 64 bit (AMD64)]",
+    "seconds": 0.343,
+    "source_sha256": "8ae467414b61c2e58c28ba2580fa8f1b61eb30d762acc0779167b4ddd251e87b",
+    "sympy": "1.14.0",
+    "pass": true,
+    "fresh_rerun": true,
+    "exit_code": 0,
+    "execution_id": "f214f2eb-ab19-4636-ae9f-45e0ca7e1eb5",
+    "remote_duration_ms": 2946,
+    "mcp": "gpu2-ssh",
+    "exact_source_bytes_executed": true
+  },
+  "infrastructure_tests": {
+    "host": "Windows",
+    "pass": true,
+    "tests": 32
+  },
+  "production_operations_performed": false,
+  "earlier_acceptance_receipts_relabelled": false,
+  "checkpoint_archive": {
+    "path": ".lake/r24-cylinder-vector/R24_CYLINDER_VECTOR.zip",
+    "sha256": "bbb848080520a281e37a124a7283deec593400b291e1cd9ed470a6789d35814e",
+    "bytes": 4013701,
+    "files": 978,
+    "full_R24_acceptance": false,
+    "whole_stage_cold_build": false
+  },
+  "finished_utc": "2026-11-07T23:30:26.232740+00:00"
+}

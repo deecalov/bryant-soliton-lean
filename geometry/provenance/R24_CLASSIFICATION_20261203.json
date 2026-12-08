@@ -1,0 +1,247 @@
+{
+  "schema": "bryant-r24-classification-verification-v1",
+  "toolchain": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "lean_executable_sha256": "af49bacfabaa1fea71332ca0feae0fa1a60912219d5902291adc79f905bffb8d",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "differential_geometry_revision": "7a48598d35109aa99d1cc678e2724c213cdf4ff3",
+  "geometry_inputs": {
+    "registered_modules": 1045,
+    "registry": {
+      "path": "geometry/provenance/SOURCES.json",
+      "sha256": "f69f31c09f86afa158a4867c106b7e76ad3b75092215ca2c08163ec1e8442a3e"
+    },
+    "umbrella": {
+      "path": "geometry/src/BryantWorkspace.lean",
+      "sha256": "bbed22770d71b6bc1c58ec8bc5f7d6191ce9d2f69b02711816258fc8c67ea016"
+    },
+    "manifest": {
+      "path": "geometry/lake-manifest.json",
+      "sha256": "8cdf3d9c1f6fa43d224b3d7d6e2c6570843481e28587ca68988d01f8ad8e2efb"
+    },
+    "audit_program": {
+      "path": "geometry/ci/ProofAudit.lean",
+      "sha256": "74404f60f578e5d88debb10a1f5f6a593ddbadf4f999fab1b998467739d43910"
+    }
+  },
+  "kernel_replay": {
+    "pass": true,
+    "finished_utc": "2026-12-03T16:15:31.909814+00:00",
+    "mode": "official Lean.Environment.replay into mkEmptyEnvironment",
+    "project_declarations": 16351,
+    "declarations_replayed": 156569,
+    "defining_modules": 7579,
+    "axioms": [
+      "Quot.sound",
+      "Classical.choice",
+      "propext"
+    ],
+    "whole_import_closure_replayed": false,
+    "all_selected_declarations_present": true,
+    "forbidden_model_dependency_hits": 0,
+    "generated_numerical_modules": 0,
+    "unsafe_or_partial_declarations_skipped": 0,
+    "replay_milliseconds": 3048307,
+    "report": {
+      "path": "R24_CLASSIFICATION_PROOF_20261203.json.gz",
+      "compressed_sha256": "10dde8aa60f43389063e1aa79c819868746470e293ffcf42abf8c0a7fe054127",
+      "uncompressed_sha256": "e02b80bbd053e24f0fbd2680c3f140328c5c73c70feccc22ea59435a430348f2"
+    }
+  },
+  "morse_and_divergence_import_check": {
+    "pass": true,
+    "upstream_modules": 12,
+    "source": {
+      "path": "geometry/ci/R24Imports.lean",
+      "sha256": "038a196c465e548c262b446e0860c02c9b4ff640d612a404a732a1ad158b8d45"
+    },
+    "log_sha256": "f5c1db95e65cc9fad7fd14f18dc59c026ba7210d04f207e71fa60b8535b729f0"
+  },
+  "upstream_poincare_source_comparison": {
+    "modules": 14197,
+    "import_root": "DifferentialGeometry.Topology.ThreeManifold.Poincare",
+    "module_set_identical": true,
+    "source_bytes_identical": true,
+    "matches_after_crlf_normalization": 0,
+    "non_eol_mismatches": [],
+    "catalog_csv_sha256": "8a4b28c21b7e09191944897e72c5600d07ccb106aee6ee3036385617ba47eb53",
+    "local_modules_sha256": "eae42414c31992ae3fabec0309e551f8214cc369fbdf0a2ba19f359d12995ec8",
+    "direct_r12_source_inventory": {
+      "project_commit": "7a48598d35109aa99d1cc678e2724c213cdf4ff3",
+      "accepted_utc": "2026-11-02T12:59:19.159346+00:00",
+      "accepted_receipt_sha256": "e64ac6541a57fe42fc652045db3f13da7370508325562334aba38ea87238bebd",
+      "source_inventory_digest_in_accepted_receipt": "cc273635466eb35f7022955e2dc36c54a97ed3cdd2e6f8118e2d7a9e06e78e22",
+      "inventory_file_sha256": "7aa211ce897ff80af7239c3fb59a8d08b932397cf7c9859f77f90152cecc1f6e",
+      "closure_file_sha256": "14dab7da25923f0d1841b61a508e1434b2980d6ff7eabcb99300ad99092f4bf1",
+      "catalog_classification_receipt_sha256": "bcb2932b0a8395fc74743ad3c68e387acabf715afac612603760fe9fb7241143",
+      "catalog_native_receipt_sha256": "5c77c1aa8140e9aa16950e236089101fbe5c1c8e3eed00d7de907f63117c61ad",
+      "catalog_and_frozen_closure_sets_identical": true,
+      "native_sources_checked_against_r12_inventory": 14197,
+      "source_bytes_checked": 204832268,
+      "mismatches": 0
+    },
+    "r24_source_module_name_collisions": 0,
+    "upstream_objects_shadowed_on_native_search_path": 0
+  },
+  "release_gate": "separate from these checks",
+  "classification_mutations": {
+    "pass": true,
+    "results": [
+      {
+        "case": "r24_metric_action_wrong_sign-baseline",
+        "positive": true,
+        "pass": true,
+        "exit_code": 0,
+        "seconds": 214.0,
+        "source_sha256": "f8ac885bea676b524491993749b8fb31a69c01925d7301b2063d4f262ba7f454",
+        "input_sha256": "f8ac885bea676b524491993749b8fb31a69c01925d7301b2063d4f262ba7f454",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "case": "r24_metric_action_wrong_sign",
+        "positive": false,
+        "pass": true,
+        "exit_code": 1,
+        "seconds": 228.8,
+        "source_sha256": "f8ac885bea676b524491993749b8fb31a69c01925d7301b2063d4f262ba7f454",
+        "input_sha256": "a8f7d5f295642517f4bf4590ecd30d9955927aeabf5d0c3fd67f0287d2ccfdd8",
+        "log_sha256": "865ac4d1cd702cebe9e511bdea02e2b4425332b584722839ce47f3ac3dc4d4eb"
+      },
+      {
+        "case": "r24_kernel_deviation_one-baseline",
+        "positive": true,
+        "pass": true,
+        "exit_code": 0,
+        "seconds": 192.2,
+        "source_sha256": "c050e543616168f05dc154a284cbf0ba90c9edc3a3d890fc9b7542b60861fe77",
+        "input_sha256": "c050e543616168f05dc154a284cbf0ba90c9edc3a3d890fc9b7542b60861fe77",
+        "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "case": "r24_kernel_deviation_one",
+        "positive": false,
+        "pass": true,
+        "exit_code": 1,
+        "seconds": 191.3,
+        "source_sha256": "c050e543616168f05dc154a284cbf0ba90c9edc3a3d890fc9b7542b60861fe77",
+        "input_sha256": "ffe052ee9a9cfd6d1db8be76a7ee67da0a03517173cb04327b47cbeff62e4eb1",
+        "log_sha256": "5af6de561d5027b4cd4aee961eb7b1e18135af22c600be4c9fb1e63e97f62698"
+      }
+    ]
+  },
+  "partial_import_check": {
+    "original_poincare_modules": 11966,
+    "explicit_upstream_imports": 170,
+    "joint_import_exit_code": 0,
+    "finished_utc": "2026-12-03T21:10:50.209616+00:00",
+    "source_sha256": "81c909df7ff8980a4d4ac2599006754c5c4dd559c4915fb973356f50501dc602",
+    "log_sha256": "4ee17567d0989cb4708f100956f8e00fd12e253ebf4ddc114c01d4d45d3d94fb",
+    "original_module_names_sha256": "1f89f9c4b6bb6a40460bd412a21d9b8ccdca91a7e2b666f1e88069a17ee9d83e",
+    "moise_endpoint": "DifferentialGeometry.Topology.PiecewiseLinear.exists_isManifold_three"
+  },
+  "poincare_joint_import": {
+    "pass": true,
+    "finished_utc": "2026-12-04T00:24:02.248871+00:00",
+    "retained_native_modules": 5553,
+    "missing_native_modules_built": 8644,
+    "poincare_olean_sha256": "6fbee05bbc028b4cb83ee3c601fe1e618baa5cde438d98590a5f5d84737ec023",
+    "upstream_modules": 14197,
+    "source": {
+      "path": "geometry/ci/R24Poincare.lean",
+      "sha256": "bcc365cbee6d92b9716792c4bb5deac9e4df2baa16272e02a67aec76f524a537"
+    },
+    "log_sha256": "015ad3f8016b68fed728697cc55ae825ab7555aadbaafd6f75fc4aadb822dc7d"
+  },
+  "certified_model_comparison": {
+    "pass": true,
+    "finished_utc": "2026-12-03T20:05:02.160015+00:00",
+    "source": {
+      "path": "geometry/model/BryantModelComparison.lean",
+      "sha256": "8b30eb81c6beb43b8450935a68b76288299dbe5558f1e5063856a2d51f8b5cb0"
+    },
+    "local_module_count": 1554,
+    "native_source_manifest_sha256": "02cdbe3dbe1514304fb098eeb5dff9d30bad19625165365341264ad55f54d53c",
+    "source_manifest_sorted_compact_json_sha256": "c7bd44e96fe883df309d39a0c36c9f5ec0de92b9e6b9045a52dba388cb1b0098",
+    "conclusions": [
+      "positive metric homothety",
+      "path distances",
+      "potential up to an additive constant"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log_sha256": "488ce20bf68864615e4bce9ce394d0a416fc878df9ce9a81cd3c71c44e9f2f46",
+    "olean_sha256": "94b46d55e57dab041e8bfb16a865168ac8093bd99e8415abec84133f0ffabd46",
+    "local_sources": {
+      "geometry": 981,
+      "model_and_numerical_inputs": 572,
+      "comparison": 1,
+      "contains_dyadic_tube_checks": true,
+      "imports_full_atlas_rows_sound": false
+    },
+    "proof_term_dependencies": {
+      "witness_paths": {
+        "BryantVerification.bryantSolitonData_dim3": [
+          "BryantVerification.Symmetry.steady_noncollapsed_homothetic_bryant",
+          "BryantVerification.Symmetry.certifiedBryantModel3",
+          "BryantVerification.bryantSolitonData_dim3"
+        ],
+        "BryantVerification.Symmetry.steady_noncollapsed_normal_presentation": [
+          "BryantVerification.Symmetry.steady_noncollapsed_homothetic_bryant",
+          "BryantVerification.Symmetry.steady_noncollapsed_normal_presentation"
+        ],
+        "BryantVerification.Symmetry.rotationalSymmetryGoal": [
+          "BryantVerification.Symmetry.steady_noncollapsed_homothetic_bryant",
+          "BryantVerification.Symmetry.steady_noncollapsed_normal_presentation",
+          "BryantVerification.Symmetry.rotationalSymmetryGoal"
+        ],
+        "BryantVerification.Symmetry.certifiedBryantModel3": [
+          "BryantVerification.Symmetry.steady_noncollapsed_homothetic_bryant",
+          "BryantVerification.Symmetry.certifiedBryantModel3"
+        ],
+        "BryantVerification.Generated.DyadicTubeWitnessChunks.N3.Chunk031.c02_data": [
+          "BryantVerification.Symmetry.steady_noncollapsed_homothetic_bryant",
+          "BryantVerification.Symmetry.certifiedBryantModel3",
+          "BryantVerification.bryantSolitonData_dim3",
+          "BryantVerification.exists_bryantSolitonData",
+          "BryantVerification.exists_bryantCartesianSoliton_data",
+          "BryantVerification.verifiedNormalizedBryantProfile_of_supportedDimension",
+          "BryantVerification.Generated.ScalarChainAssemblyChunks.N3.solitonBounds",
+          "BryantVerification.Generated.ScalarChainAssemblyChunks.N3.dataF",
+          "BryantVerification.Generated.DyadicTubeWitnessChunks.N3.Chunk031.c02_data"
+        ]
+      },
+      "root": "BryantVerification.Symmetry.steady_noncollapsed_homothetic_bryant",
+      "pass": true,
+      "method": "breadth-first traversal of ConstantInfo.getUsedConstantsAsSet on types and values",
+      "generated_numerical_modules": 504,
+      "generated_module_examples": [
+        "BryantVerification.Generated.DyadicTipWitness",
+        "BryantVerification.Generated.InvariantTube",
+        "BryantVerification.Generated.InvariantTubeAttachment",
+        "BryantVerification.Generated.InvariantTubeRecurrence",
+        "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk000",
+        "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk001",
+        "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk002",
+        "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk003",
+        "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk004",
+        "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk005",
+        "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk006",
+        "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk007"
+      ],
+      "full_atlas_rows_sound_module_reached": false,
+      "dyadic_tube_witness_reached": true,
+      "defining_modules": 7985,
+      "declarations": 181929,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "model_olean_sha256": "94b46d55e57dab041e8bfb16a865168ac8093bd99e8415abec84133f0ffabd46",
+      "driver_sha256": "499006d387fca84fc3ff6d7f03e680b32f1616ebf5e545ed6a5585c1eaecb333",
+      "seconds": 544.2
+    }
+  }
+}

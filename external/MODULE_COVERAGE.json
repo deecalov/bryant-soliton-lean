@@ -1,0 +1,40 @@
+{
+  "receipt_version": 1,
+  "generator": "scripts/audit_module_coverage.py",
+  "pass": true,
+  "counts": {
+    "check_file": 8,
+    "gate_target": 5,
+    "not_gated": 2299,
+    "umbrella": 2460
+  },
+  "total_lean_files": 4772,
+  "not_gated": [
+    {
+      "path": "BryantVerification/MPFISourceCorrespondence.lean",
+      "reason": "full 103016-record physical transcript theorem: generated source, measured projection about 15 GB .olean / 90 CPU-hours, not build-gated (docs/CONCRETE_ROWS_SOUND_ROADMAP.md, section 4.4)"
+    },
+    {
+      "path_prefix": "BryantVerification/Generated/MPFISourceChunks/",
+      "reason": "202 chunks / 1610 leaves of the physical transcript; only the aggregate is imported by the not-gated MPFISourceCorrespondence and the row-0 sample is kernel-checked separately"
+    },
+    {
+      "path_prefix": "BryantVerification/Generated/MPFIFixedCenteredChunks/",
+      "reason": "nested primary replay chunks: a 104-row chunk was stopped after 301 s at ~9.9 GB private memory without an .olean; superseded by the bounded shared-SSA representatives"
+    },
+    {
+      "path_prefix": "BryantVerification/Generated/MPFIFixedBoundaryChunks/",
+      "reason": "nested boundary replay chunks, same measured limit as the primary chunks; the fixed boundary domains are gated through MPFICenteredBoundaryCompatibilityChunks instead"
+    },
+    {
+      "path_prefix": "BryantVerification/Generated/SelectedPhysicalSourceChunks/",
+      "reason": "82 bounded modules for 1281 selected records; the routine gate builds N3/Chunk000 (16 records); the separate SelectedPhysicalSourceFamily target checks all chunks"
+    },
+    {
+      "path": "BryantVerification/Generated/SelectedPhysicalSourceFamily.lean",
+      "reason": "separate kernel target for all 1281 selected records: lake build +BryantVerification.Generated.SelectedPhysicalSourceFamily:olean"
+    }
+  ],
+  "not_gated_files": 2299,
+  "orphans": []
+}

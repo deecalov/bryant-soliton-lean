@@ -1,0 +1,119 @@
+{
+  "pass": true,
+  "finished_utc": "2026-11-02T14:45:53.921165+00:00",
+  "results": [
+    {
+      "name": "positive",
+      "positive": true,
+      "pass": true,
+      "exit_code": 0,
+      "elapsed_seconds": 3.29,
+      "command": [
+        "[local execution detail omitted]",
+        "--trust=0",
+        "[local execution detail omitted]"
+      ],
+      "source_sha256": "efcb3fd754d5d8fcbcc028bbd23b47bbab3050b6ae74de8325d9684ba5cb795b",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "wrong_ricci_sign",
+      "positive": false,
+      "pass": true,
+      "exit_code": 1,
+      "elapsed_seconds": 3.435,
+      "command": [
+        "[local execution detail omitted]",
+        "--trust=0",
+        "[local execution detail omitted]"
+      ],
+      "source_sha256": "687e9de855ea59db23220f0f25ef6e72d5ea254a47a16b8e34cb31ad5a57c58a",
+      "log_sha256": "92f229182c88e424b1b61d4192b4faef2f91fd9520ed7e8d13b3f95d2eeec02c"
+    },
+    {
+      "name": "wrong_hessian_sign",
+      "positive": false,
+      "pass": true,
+      "exit_code": 1,
+      "elapsed_seconds": 3.22,
+      "command": [
+        "[local execution detail omitted]",
+        "--trust=0",
+        "[local execution detail omitted]"
+      ],
+      "source_sha256": "708b51c02fbdfb292a04a99416c3c214a90f08270debaa49bd55bb75b9c3ccdf",
+      "log_sha256": "d8402de998c6445994aac740c05acbd82acfc2f187274c6e6a1bc0b8b614d25b"
+    },
+    {
+      "name": "wrong_ricci_factor",
+      "positive": false,
+      "pass": true,
+      "exit_code": 1,
+      "elapsed_seconds": 2.773,
+      "command": [
+        "[local execution detail omitted]",
+        "--trust=0",
+        "[local execution detail omitted]"
+      ],
+      "source_sha256": "b65b86ff20ae06c7ed5697aec8f42d1f5cf226715c2cb0c7a7627e1dd128f2a2",
+      "log_sha256": "3c363a8ac24a08579e2e839ce9130081aef6b3dee1822eab2567c816adff8adc"
+    },
+    {
+      "name": "wrong_potential_composition",
+      "positive": false,
+      "pass": true,
+      "exit_code": 1,
+      "elapsed_seconds": 3.843,
+      "command": [
+        "[local execution detail omitted]",
+        "--trust=0",
+        "[local execution detail omitted]"
+      ],
+      "source_sha256": "1a228138d5ed9e93b7a59e7f05e0896a0f18f9461c6666c725fccecc019b5524",
+      "log_sha256": "61de5b916a42d9622fa9a3adca4b0729ca9b023aec8dcdd39a4a8e441f066fd7"
+    },
+    {
+      "name": "wrong_soliton_parameter",
+      "positive": false,
+      "pass": true,
+      "exit_code": 1,
+      "elapsed_seconds": 4.007,
+      "command": [
+        "[local execution detail omitted]",
+        "--trust=0",
+        "[local execution detail omitted]"
+      ],
+      "source_sha256": "1b837fb59bc0ae161610095cad6d63f42b85fddc64374b41b20421cb739b13fc",
+      "log_sha256": "435d3f020d4162f170ef16269da0fa7d130890804aa515deff9052b805579d8a"
+    },
+    {
+      "name": "omit_coordinate_equation",
+      "positive": false,
+      "pass": true,
+      "exit_code": 1,
+      "elapsed_seconds": 2.735,
+      "command": [
+        "[local execution detail omitted]",
+        "--trust=0",
+        "[local execution detail omitted]"
+      ],
+      "source_sha256": "71a9b6c1f5fa20ee637a86931fa947d4ea50c14e13d2ada207ffcafdc7bdd77b",
+      "log_sha256": "bf9db0fc76a1f642baa8e81f92f9640c5226645f6c768972d7b8f9786e7f0a40"
+    },
+    {
+      "name": "identify_chosen_basis_with_standard_basis",
+      "positive": false,
+      "pass": true,
+      "exit_code": 1,
+      "elapsed_seconds": 3.159,
+      "command": [
+        "[local execution detail omitted]",
+        "--trust=0",
+        "[local execution detail omitted]"
+      ],
+      "source_sha256": "94750782345d3dab947fbe7f20b91c7408c8ae9a6c490263441e4a130f723ebc",
+      "log_sha256": "404c21379c5c1b3122ad33d7d12578ebfe028e76b656d292d8bbbf983d5d9d7d"
+    }
+  ],
+  "scope": "Type-mutation controls of the compiled adapter interface; rejected mutations are not separate proofs of negated universal mathematical statements."
+}

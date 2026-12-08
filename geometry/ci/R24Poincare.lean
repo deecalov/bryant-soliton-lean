@@ -1,0 +1,5 @@
+import BryantWorkspace
+import DifferentialGeometry.Topology.ThreeManifold.Poincare
+
+#check @DifferentialGeometry.Topology.poincare_conjecture
+#check @BryantVerification.Symmetry.steady_noncollapsed_faithful_action

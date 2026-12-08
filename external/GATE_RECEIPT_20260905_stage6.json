@@ -1,0 +1,330 @@
+{
+  "receipt_version": 2,
+  "generator": "scripts/summarize_gate_log.py",
+  "label": "gate-2026-09-05-stage6",
+  "gate": {
+    "script": "run_verification.ps1",
+    "kind": "full",
+    "complete": true,
+    "exit_code": 0,
+    "elapsed_ms": 5364844,
+    "elapsed_minutes": 89.4,
+    "started_local": "2026-09-05T19:54:47+03:00",
+    "finished_local": "2026-09-05T21:24:12+03:00",
+    "final_line_present": true,
+    "pass": true
+  },
+  "host": {
+    "name": "WIN-8II6M6CAPIS",
+    "logical_processors": 48,
+    "memory_gib": "256",
+    "lean_threads": 20,
+    "profile": "full",
+    "negative_controls": "True",
+    "source": "gate log"
+  },
+  "toolchain": [
+    "Lean (version 4.34.0-rc1, x86_64-w64-windows-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+    "Lake version 5.0.0-src+3447a66 (Lean version 4.34.0-rc1)",
+    "Python 3.12.8"
+  ],
+  "source_manifest_sha256_at_gate": "f02ea4d9ca64006fd1bb573101c9964a43e57b6164abad481408d3b622415192",
+  "log": {
+    "path": "[local execution detail omitted]",
+    "bytes": 11066660,
+    "lines": 73258,
+    "sha256": "f3cbc24595730db4c1f563f419c8491f15ad698e8e3fa9fc696aaf681f414df3"
+  },
+  "sections": [
+    {
+      "line": 1,
+      "title": "Toolchain",
+      "key": "toolchain",
+      "status": "passed",
+      "started": "2026-09-05T19:54:47.696+03:00",
+      "seconds": 0.3
+    },
+    {
+      "line": 8,
+      "title": "External MPFI provenance audit",
+      "key": "external",
+      "status": "passed",
+      "started": "2026-09-05T19:54:48.000+03:00",
+      "seconds": 1029.5
+    },
+    {
+      "line": 202,
+      "title": "Fresh MPFI execution receipt",
+      "key": "receipts",
+      "status": "passed",
+      "started": "2026-09-05T20:11:57.543+03:00",
+      "seconds": 40.8
+    },
+    {
+      "line": 207,
+      "title": "Source manifest, claim registry and module coverage",
+      "key": "registry",
+      "status": "passed",
+      "started": "2026-09-05T20:12:38.371+03:00",
+      "seconds": 52.8
+    },
+    {
+      "line": 216,
+      "title": "Kernel-reduced concrete MPFI chunks",
+      "key": "chunks",
+      "status": "passed",
+      "started": "2026-09-05T20:13:31.219+03:00",
+      "seconds": 1678.1
+    },
+    {
+      "line": 5500,
+      "title": "Dyadic scalar witness and hjump certificate families",
+      "key": "dyadic",
+      "status": "passed",
+      "started": "2026-09-05T20:41:29.369+03:00",
+      "seconds": 164.8
+    },
+    {
+      "line": 40599,
+      "title": "Fixed centered boundary-domain compatibility",
+      "key": "boundary",
+      "status": "passed",
+      "started": "2026-09-05T20:44:14.265+03:00",
+      "seconds": 678.2
+    },
+    {
+      "line": 51753,
+      "title": "Physical row payload for positive invariant tube",
+      "key": "payload",
+      "status": "passed",
+      "started": "2026-09-05T20:55:32.553+03:00",
+      "seconds": 686.0
+    },
+    {
+      "line": 51842,
+      "title": "Bounded shared-SSA centered replay gate",
+      "key": "ssa-bounded",
+      "status": "passed",
+      "started": "2026-09-05T21:06:58.608+03:00",
+      "seconds": 238.9
+    },
+    {
+      "line": 51946,
+      "title": "Shared-SSA production replay shard",
+      "key": "ssa-mass",
+      "status": "passed",
+      "started": "2026-09-05T21:10:57.586+03:00",
+      "seconds": 376.7
+    },
+    {
+      "line": 51974,
+      "title": "Lean/Mathlib kernel build",
+      "key": "build",
+      "status": "passed",
+      "started": "2026-09-05T21:17:14.349+03:00",
+      "seconds": 45.6
+    },
+    {
+      "line": 72535,
+      "title": "Kernel axiom audit",
+      "key": "axioms",
+      "status": "passed",
+      "started": "2026-09-05T21:17:59.974+03:00",
+      "seconds": 21.7
+    },
+    {
+      "line": 73097,
+      "title": "Interpreted smoke test",
+      "key": "smoke",
+      "status": "passed",
+      "started": "2026-09-05T21:18:21.684+03:00",
+      "seconds": 21.2
+    },
+    {
+      "line": 73163,
+      "title": "Negative controls",
+      "key": "negative",
+      "status": "passed",
+      "started": "2026-09-05T21:18:42.972+03:00",
+      "seconds": 329.3
+    }
+  ],
+  "run": {
+    "receipt_version": 1,
+    "generator": "run_verification.ps1",
+    "profile": "full",
+    "negative_controls": true,
+    "from": "",
+    "skip": [],
+    "host": "WIN-8II6M6CAPIS",
+    "logical_processors": 48,
+    "lean_threads": 20,
+    "started": "2026-09-05T19:54:47.641+03:00",
+    "finished": "2026-09-05T21:24:12.245+03:00",
+    "elapsed_seconds": 5364.6,
+    "sections": [
+      {
+        "status": "passed",
+        "key": "toolchain",
+        "seconds": 0.3,
+        "started": "2026-09-05T19:54:47.696+03:00"
+      },
+      {
+        "status": "passed",
+        "key": "external",
+        "seconds": 1029.5,
+        "started": "2026-09-05T19:54:48.000+03:00"
+      },
+      {
+        "status": "passed",
+        "key": "receipts",
+        "seconds": 40.8,
+        "started": "2026-09-05T20:11:57.543+03:00"
+      },
+      {
+        "status": "passed",
+        "key": "registry",
+        "seconds": 52.8,
+        "started": "2026-09-05T20:12:38.371+03:00"
+      },
+      {
+        "status": "passed",
+        "key": "chunks",
+        "seconds": 1678.1,
+        "started": "2026-09-05T20:13:31.219+03:00"
+      },
+      {
+        "status": "passed",
+        "key": "dyadic",
+        "seconds": 164.8,
+        "started": "2026-09-05T20:41:29.369+03:00"
+      },
+      {
+        "status": "passed",
+        "key": "boundary",
+        "seconds": 678.2,
+        "started": "2026-09-05T20:44:14.265+03:00"
+      },
+      {
+        "status": "passed",
+        "key": "payload",
+        "seconds": 686,
+        "started": "2026-09-05T20:55:32.553+03:00"
+      },
+      {
+        "status": "passed",
+        "key": "ssa-bounded",
+        "seconds": 238.9,
+        "started": "2026-09-05T21:06:58.608+03:00"
+      },
+      {
+        "status": "passed",
+        "key": "ssa-mass",
+        "seconds": 376.7,
+        "started": "2026-09-05T21:10:57.586+03:00"
+      },
+      {
+        "status": "passed",
+        "key": "build",
+        "seconds": 45.6,
+        "started": "2026-09-05T21:17:14.349+03:00"
+      },
+      {
+        "status": "passed",
+        "key": "axioms",
+        "seconds": 21.7,
+        "started": "2026-09-05T21:17:59.974+03:00"
+      },
+      {
+        "status": "passed",
+        "key": "smoke",
+        "seconds": 21.2,
+        "started": "2026-09-05T21:18:21.684+03:00"
+      },
+      {
+        "status": "passed",
+        "key": "negative",
+        "seconds": 329.3,
+        "started": "2026-09-05T21:18:42.972+03:00"
+      }
+    ],
+    "complete": true
+  },
+  "pass_lines": 35,
+  "warning_lines": 17510,
+  "warnings": {
+    "sites": 1973,
+    "by_family": {
+      "Generated/WarpedCurvature": 926,
+      "Generated/DyadicJumpWitnessChunks": 860,
+      "handwritten": 91,
+      "Generated/MPFISelectorGeometryChunks": 54,
+      "Generated/MPFIDomainCoverageChunks": 26,
+      "Generated/DyadicTipWitness": 12,
+      "Generated/ScalarChainAssemblyChunks": 4
+    },
+    "handwritten": {
+      "BryantVerification/BryantTailPoincareHigher.lean :: This simp argument is unused:": 8,
+      "BryantVerification/BryantTailPoincareHigher.lean :: Unused tactic linter: `_` does nothing": 1,
+      "BryantVerification/BryantTailPoincareHigher.lean :: Used `_` where `_` would suffice": 2,
+      "BryantVerification/BryantTailPoincareHigher.lean :: Variable name `_` is not explicitly referenced.": 1,
+      "BryantVerification/BryantTailPoincareHigher.lean :: try 'simp' instead of 'simpa'": 2,
+      "BryantVerification/MPFICenteredBoundaryCompatibilityCore.lean :: This simp argument is unused:": 1,
+      "BryantVerification/MPFICenteredBoundaryCompatibilityCore.lean :: `_` has been deprecated: Use `_` instead": 6,
+      "BryantVerification/MPFISelectorCompleteness.lean :: This simp argument is unused:": 1,
+      "BryantVerification/MPFISelectorGeometryCore.lean :: This simp argument is unused:": 2,
+      "BryantVerification/MPFISelectorGeometryCore.lean :: `_` has been deprecated: Use `_` instead": 67
+    },
+    "baseline": "[local execution detail omitted]",
+    "comparison": {
+      "baseline_log_sha256": "b2116ec720663bf4383121c90654381194cf999ed2c5573ca1691f809c0209a1",
+      "handwritten_new_or_grown": {},
+      "handwritten_resolved": {
+        "BryantVerification/BryantExplicitLipschitz.lean :: This simp argument is unused:": 2,
+        "BryantVerification/BryantExplicitLipschitz.lean :: Unused tactic linter: `_` does nothing": 2,
+        "BryantVerification/BryantExplicitLipschitz.lean :: Variable name `_` is not explicitly referenced.": 1,
+        "BryantVerification/BryantExplicitLipschitz.lean :: `_` has been deprecated: Use `_` instead": 1,
+        "BryantVerification/BryantExplicitLipschitz.lean :: this tactic is never executed": 2,
+        "BryantVerification/BryantExplicitLipschitz.lean :: try 'simp' instead of 'simpa'": 3,
+        "BryantVerification/CartesianDistance.lean :: Variable name `_` is not explicitly referenced.": 1,
+        "BryantVerification/CartesianDistance.lean :: `_` has been deprecated. Prefer using `_` instead.": 5,
+        "BryantVerification/CartesianDistance.lean :: automatically included section variable(s) unused in theorem `_`:": 9,
+        "BryantVerification/CartesianPathLength.lean :: `_` has been deprecated: Use `_` instead": 1,
+        "BryantVerification/CartesianRiemannian.lean :: `_` has been deprecated: Use `_` instead": 2,
+        "BryantVerification/ReconstructionCapstone.lean :: `_` has been deprecated. Prefer using `_` instead.": 1,
+        "BryantVerification/ReconstructionPotential.lean :: Variable name `_` is not explicitly referenced.": 1,
+        "BryantVerification/StereographicChart.lean :: This simp argument is unused:": 12
+      },
+      "family_delta": {
+        "handwritten": -43
+      },
+      "pass": true
+    }
+  },
+  "error_lines": 0,
+  "axioms": {
+    "allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "check_files": [
+      "KERNEL_AXIOMS_CHECK.lean",
+      "SELECTOR_GEOMETRY_AXIOMS_CHECK.lean",
+      "CENTERED_BOUNDARY_COMPATIBILITY_AXIOMS_CHECK.lean",
+      "MPFISharedSSAMassPrimaryChunk000Axioms.lean",
+      "MPFISharedSSACoefficientReusePair008009Axioms.lean"
+    ],
+    "declared_in_check_files": 341,
+    "reported": 341,
+    "sets": {
+      "propext, Classical.choice, Quot.sound": 310,
+      "propext": 19,
+      "(none)": 4,
+      "propext, Quot.sound": 8
+    },
+    "outside_allowlist": [],
+    "declared_but_not_reported": []
+  },
+  "note": "Acceptance gate of stages 4-6 (docs/ROADMAP_RU.md) with -NegativeControls: sectioned gate script, static profile and CI workflows, profile uniqueness on the whole ray, Ricci non-vanishing"
+}

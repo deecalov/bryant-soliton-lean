@@ -1,0 +1,92 @@
+{
+  "schema": "bryant-main-source-integration-v1",
+  "pass": true,
+  "release_pass": false,
+  "mathematical_full_symmetry_goal_complete": false,
+  "code_commit": "dd4f8d471610b8dcf8e6ad7f8cacea870f6c9b32",
+  "branch": "main",
+  "merged_r14_commit": "8c2f6d91a1d25c27d9964a3eb71bbabc863066f3",
+  "proof_inputs": {
+    "schema": "project-proof-inputs-v1",
+    "sha256": "e5675f445d1976c51ca441248ab5f2d15be234a1b7c438453d482d8c0003e8f5",
+    "files": 5114
+  },
+  "projects": [
+    {
+      "name": "legacy",
+      "path": ".",
+      "toolchain": "leanprover/lean4:v4.34.0-rc1",
+      "mathlib": "de5ce8a9a66a4aa68a9bdbb35b63a06d34d9ca11",
+      "target": "BryantVerification"
+    },
+    {
+      "name": "geometry",
+      "path": "geometry",
+      "toolchain": "leanprover/lean4:v4.33.1",
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "DifferentialGeometry": "7a48598d35109aa99d1cc678e2724c213cdf4ff3",
+      "target": "BryantGeometry"
+    }
+  ],
+  "all_315_original_source_and_git_blob_sha256_verified": true,
+  "geometry": {
+    "cold_modules": 315,
+    "umbrella_built": true,
+    "all_315_modules_seen_in_build_log": true,
+    "kernel_roots": 3056,
+    "replayed_declarations": 133906,
+    "axioms": [
+      "Quot.sound",
+      "Classical.choice",
+      "propext"
+    ],
+    "unsafe_or_partial_skipped": 0,
+    "replay_milliseconds": 820989,
+    "negative_controls": 112,
+    "positive_controls": 19,
+    "whole_import_closure_replayed": false,
+    "receipt_sha256": "56b0b34d3d2752e9c2b4dc0ef06627260a0f7123148df089ef6488645808db5b",
+    "proof_audit_sha256": "7e909a3ae97f52d1889fb10a89d0401f5c6d7b51f7a201aba5af0c8080c7726d",
+    "cold_build_sha256": "df1494b7718bf4289d45d968759f24ace93b8934facc7806df7f22e824f8a33b"
+  },
+  "legacy": {
+    "fresh_r14_modules": 9,
+    "umbrella_built": true,
+    "axiom_claims": 1278,
+    "replayed_declarations": 61455,
+    "negative_summary": {
+      "controls": 157,
+      "expect_error": 155,
+      "expect_ok": 2,
+      "pass": 157,
+      "fail": 0,
+      "invalid": 0,
+      "abort": 0,
+      "baselines": 91,
+      "baselines_pass": 91
+    },
+    "runtime": {
+      "version": "Lean (version 4.34.0-rc1, x86_64-unknown-linux-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+      "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550"
+    },
+    "numeric_dependencies_reused": true,
+    "generated_numeric_sources_changed": false,
+    "whole_import_closure_replayed": false,
+    "receipt_sha256": "87546b519065aec7f504b30057305e7ba13a3b2689a46c3ae4319903b5738767",
+    "fresh_replay_sha256": "ec419d85ddff570a16baa608dba2c5fd761b4ddf84a72f1c2f80fadd473aa289"
+  },
+  "independent_kernel_implementation": false,
+  "full_numeric_release_gate": {
+    "pass": false,
+    "status": "deferred",
+    "reason": "[local execution detail omitted]"
+  },
+  "open_mathematics": [
+    "global R24 vector corrector existence",
+    "reverse inclusion for the decaying tensor kernel",
+    "exact Killing fields and rotations from SteadyNoncollapsed3",
+    "gradient field C-infinity convergence",
+    "global round metric convergence of whole potential levels"
+  ],
+  "finished_utc": "2026-11-04T20:57:31.862587+00:00"
+}

@@ -1,0 +1,189 @@
+{
+  "schema": "bryant-r24-model-membership-v1",
+  "pass": true,
+  "finished_utc": "2026-12-04T15:19:27.990437+00:00",
+  "toolchain": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "lean_executable_sha256": "af49bacfabaa1fea71332ca0feae0fa1a60912219d5902291adc79f905bffb8d",
+  "command": "python scripts/build_model_comparison.py --membership",
+  "model_sources": {
+    "local_modules": 1556,
+    "sha256_sorted_compact_json": "7a35a41dfea32dc5a7baa3044a9b191b628c39831c1c9284fd99f2af50450014",
+    "additional_modules": {
+      "BryantModelMembership": {
+        "path": "geometry/model/BryantModelMembership.lean",
+        "sha256": "ca9f5cb8f6bda960797e44caa1d318d74772fb079552ce0bcbd6a2f72d5cc59c"
+      },
+      "BryantVerification.BryantSolitonSmooth": {
+        "path": "BryantVerification/BryantSolitonSmooth.lean",
+        "sha256": "f87df32832de7dfe35b87f8f8ef53dd041b3dcc0eb6f197fed9a8d7ba6086cfb"
+      }
+    },
+    "fixed_model_definition": {
+      "path": "geometry/model/BryantModelComparison.lean",
+      "sha256": "8b30eb81c6beb43b8450935a68b76288299dbe5558f1e5063856a2d51f8b5cb0"
+    },
+    "geometry_dependency_lock_sha256": "8cdf3d9c1f6fa43d224b3d7d6e2c6570843481e28587ca68988d01f8ad8e2efb"
+  },
+  "verification": {
+    "native_lean_trust": 0,
+    "lake_env_source_check": true,
+    "separate_consumer_import": true,
+    "allowlisted_axioms_by_theorem": {
+      "BryantVerification.Symmetry.certifiedBryantModel3_steady_noncollapsed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BryantVerification.Symmetry.certifiedBryantModel3_membership": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BryantVerification.Symmetry.certifiedBryantKappa3_pos": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BryantVerification.Symmetry.certifiedBryantMetric3_coordinates": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BryantVerification.Symmetry.certifiedBryantMetric3_edist": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BryantVerification.Symmetry.certifiedBryantPotential3_apply": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "olean_replay": {
+      "tool": "leanchecker -v BryantModelMembership BryantVerification.BryantSolitonSmooth",
+      "mode": "target modules replayed against their imports",
+      "exit_code": 0,
+      "modules": {
+        "BryantModelMembership": "a1ae32b1d3c5f762ddf1944fd985e53287a96bacbe714f33d7e319049b5b1842",
+        "BryantVerification.BryantSolitonSmooth": "9bb5c10db47f5c7c1f0fb0fdd7eec2bc929f782734ccb6bbc58f287f65d64416"
+      }
+    },
+    "proof_dependency_walk": {
+      "witness_paths": {
+        "BryantVerification.bryantSolitonData_dim3": [
+          "BryantVerification.Symmetry.certifiedBryantModel3_membership",
+          "BryantVerification.Symmetry.certifiedBryantPotential3",
+          "BryantVerification.Symmetry.certifiedBryantModel3",
+          "BryantVerification.bryantSolitonData_dim3"
+        ],
+        "BryantVerification.UpstreamAdapter.coordinate_steady_to_intrinsic": [
+          "BryantVerification.Symmetry.certifiedBryantModel3_membership",
+          "BryantVerification.Symmetry.certifiedBryantModel3_steady_noncollapsed",
+          "_private.BryantModelMembership.0.BryantVerification.Symmetry.model_steady",
+          "BryantVerification.UpstreamAdapter.coordinate_steady_to_intrinsic"
+        ],
+        "BryantVerification.Symmetry.certifiedBryantPotential3": [
+          "BryantVerification.Symmetry.certifiedBryantModel3_membership",
+          "BryantVerification.Symmetry.certifiedBryantPotential3"
+        ],
+        "BryantVerification.Symmetry.certifiedBryantModel3": [
+          "BryantVerification.Symmetry.certifiedBryantModel3_membership",
+          "BryantVerification.Symmetry.certifiedBryantPotential3",
+          "BryantVerification.Symmetry.certifiedBryantModel3"
+        ],
+        "BryantVerification.Symmetry.certifiedBryantMetric3": [
+          "BryantVerification.Symmetry.certifiedBryantModel3_membership",
+          "BryantVerification.Symmetry.certifiedBryantMetric3"
+        ],
+        "BryantVerification.Symmetry.certifiedBryantKappa3": [
+          "BryantVerification.Symmetry.certifiedBryantModel3_membership",
+          "BryantVerification.Symmetry.certifiedBryantKappa3"
+        ],
+        "BryantVerification.Kappa.far_volume_lower": [
+          "BryantVerification.Symmetry.certifiedBryantModel3_membership",
+          "BryantVerification.Symmetry.certifiedBryantModel3_steady_noncollapsed",
+          "BryantVerification.Kappa.PositiveRadialPresentation.exists_noncollapsed",
+          "BryantVerification.Kappa.exists_static_noncollapsed",
+          "BryantVerification.Kappa.far_volume_lower"
+        ],
+        "BryantVerification.Kappa.compact_volume_lower": [
+          "BryantVerification.Symmetry.certifiedBryantModel3_membership",
+          "BryantVerification.Symmetry.certifiedBryantModel3_steady_noncollapsed",
+          "BryantVerification.Kappa.PositiveRadialPresentation.exists_noncollapsed",
+          "BryantVerification.Kappa.exists_static_noncollapsed",
+          "BryantVerification.Kappa.compact_volume_lower"
+        ],
+        "BryantVerification.Kappa.cap_controlled_radius_bound": [
+          "BryantVerification.Symmetry.certifiedBryantModel3_membership",
+          "BryantVerification.Symmetry.certifiedBryantModel3_steady_noncollapsed",
+          "BryantVerification.Kappa.PositiveRadialPresentation.exists_noncollapsed",
+          "BryantVerification.Kappa.exists_static_noncollapsed",
+          "BryantVerification.Kappa.cap_controlled_radius_bound"
+        ],
+        "BryantVerification.Kappa.PositiveRadialPresentation.not_flat": [
+          "BryantVerification.Symmetry.certifiedBryantModel3_membership",
+          "BryantVerification.Symmetry.certifiedBryantModel3_steady_noncollapsed",
+          "BryantVerification.Kappa.PositiveRadialPresentation.not_flat"
+        ],
+        "BryantVerification.Generated.DyadicTubeWitnessChunks.N3.Chunk031.c02_data": [
+          "BryantVerification.Symmetry.certifiedBryantModel3_membership",
+          "BryantVerification.Symmetry.certifiedBryantModel3_steady_noncollapsed",
+          "_private.BryantModelMembership.0.BryantVerification.Symmetry.model_positive_presentation",
+          "_private.BryantModelMembership.0.BryantVerification.Symmetry.model_angular_tip",
+          "BryantVerification.exists_regularGeometricSoliton",
+          "BryantVerification.exists_geometricSolitonCompetitor",
+          "BryantVerification.verifiedNormalizedBryantProfile_of_supportedDimension",
+          "BryantVerification.Generated.ScalarChainAssemblyChunks.N3.solitonBounds",
+          "BryantVerification.Generated.ScalarChainAssemblyChunks.N3.dataF",
+          "BryantVerification.Generated.DyadicTubeWitnessChunks.N3.Chunk031.c02_data"
+        ],
+        "BryantVerification.CartesianChart.riemannianEDist_eq_cartPathInf": [
+          "BryantVerification.Symmetry.certifiedBryantModel3_membership",
+          "BryantVerification.Symmetry.certifiedBryantModel3_steady_noncollapsed",
+          "_private.BryantModelMembership.0.BryantVerification.Symmetry.model_complete",
+          "BryantVerification.Symmetry.certifiedBryantMetric3_edist",
+          "BryantVerification.CartesianChart.riemannianEDist_eq_cartPathInf"
+        ],
+        "BryantVerification.BryantSpace.instCompleteSpace": [
+          "BryantVerification.Symmetry.certifiedBryantModel3_membership",
+          "BryantVerification.Symmetry.certifiedBryantModel3_steady_noncollapsed",
+          "_private.BryantModelMembership.0.BryantVerification.Symmetry.model_complete",
+          "BryantVerification.BryantSpace.instCompleteSpace"
+        ]
+      },
+      "root": "BryantVerification.Symmetry.certifiedBryantModel3_membership",
+      "pass": true,
+      "method": "breadth-first traversal of ConstantInfo.getUsedConstantsAsSet on types and values",
+      "generated_numerical_modules": 504,
+      "generated_module_examples": [
+        "BryantVerification.Generated.DyadicTipWitness",
+        "BryantVerification.Generated.InvariantTube",
+        "BryantVerification.Generated.InvariantTubeAttachment",
+        "BryantVerification.Generated.InvariantTubeRecurrence",
+        "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk000",
+        "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk001",
+        "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk002",
+        "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk003",
+        "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk004",
+        "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk005",
+        "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk006",
+        "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk007"
+      ],
+      "full_atlas_rows_sound_module_reached": false,
+      "excluded_classification_conclusions": [
+        "BryantVerification.Symmetry.steady_noncollapsed_homothetic_bryant",
+        "BryantVerification.Symmetry.steady_noncollapsed_normal_presentation",
+        "BryantVerification.Symmetry.rotationalSymmetryGoal"
+      ],
+      "dyadic_tube_witness_reached": true,
+      "defining_modules": 2889,
+      "declarations": 105135,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  }
+}

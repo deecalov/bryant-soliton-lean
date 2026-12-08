@@ -1,0 +1,91 @@
+{
+  "schema": "bryant-comment-translation-v1",
+  "baseline_git_commit": "57acd922665db228b78f2d436f598fbb2985105a",
+  "classification_modules": 1557,
+  "historical_classification_sources_sha256": "0a93c173ee102b7168bc9be338b877fca48f2731d3ac449fdbdbacd33c9dd58a",
+  "english_classification_sources_sha256": "ce5a2625e3d2d7a61fd4cba2198814400e388eaa4345d9d995e97f30acf7f285",
+  "fingerprint_method": "SHA-256 of each byte segment outside the listed half-open UTF-8 comment ranges, prefixed with its length as an unsigned 8-byte big-endian integer. The original and English segment lists were also compared byte for byte.",
+  "files": {
+    "BryantVerification/CovarianceTransfer.lean": {
+      "historical_sha256": "fca149ed04d39c5931bf5ed55271d9b55edbd95b450c88522f27b520166c1fdd",
+      "english_sha256": "88a1eb6dce9f9b4caa7902e4d5be3b557ae0eaee9dc5df42638a999a95010869",
+      "english_comment_byte_ranges": [
+        [
+          47,
+          704
+        ],
+        [
+          1154,
+          1205
+        ],
+        [
+          5182,
+          5233
+        ],
+        [
+          11258,
+          11302
+        ],
+        [
+          11304,
+          11364
+        ],
+        [
+          12089,
+          12147
+        ],
+        [
+          12149,
+          12390
+        ]
+      ],
+      "unchanged_segments_sha256": "d5607463bf553e355f825923104d7ecded237256fc6e063fb76fe0a12da37ccf"
+    },
+    "geometry/src/BryantVerification/CovarianceTransfer.lean": {
+      "historical_sha256": "fca149ed04d39c5931bf5ed55271d9b55edbd95b450c88522f27b520166c1fdd",
+      "english_sha256": "88a1eb6dce9f9b4caa7902e4d5be3b557ae0eaee9dc5df42638a999a95010869",
+      "english_comment_byte_ranges": [
+        [
+          47,
+          704
+        ],
+        [
+          1154,
+          1205
+        ],
+        [
+          5182,
+          5233
+        ],
+        [
+          11258,
+          11302
+        ],
+        [
+          11304,
+          11364
+        ],
+        [
+          12089,
+          12147
+        ],
+        [
+          12149,
+          12390
+        ]
+      ],
+      "unchanged_segments_sha256": "d5607463bf553e355f825923104d7ecded237256fc6e063fb76fe0a12da37ccf"
+    },
+    "geometry/src/BryantSymmetry/SolitonTensorCylinderLimit.lean": {
+      "historical_sha256": "7072bf3ae1748a2339845123f8c890546a17fe7c34ea9918a3bfb8110ff49455",
+      "english_sha256": "7acfa75771a8693bf032b8d3c580e765b56e4f6a22cdf918bc819e74b4079479",
+      "english_comment_byte_ranges": [
+        [
+          211,
+          5087
+        ]
+      ],
+      "unchanged_segments_sha256": "307220a71657fa17ba1dc4b1ad32064e5cc71f62f4f71b39890936e9f1f77d86"
+    }
+  }
+}

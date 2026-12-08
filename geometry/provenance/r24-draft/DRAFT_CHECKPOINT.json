@@ -1,0 +1,106 @@
+{
+  "status": "verified_development_checkpoint",
+  "r24_accepted": false,
+  "user_objective_complete": false,
+  "generated_utc": "2026-11-04T18:12:47.432686+00:00",
+  "native_platform": "Linux-6.8.0-142-generic-x86_64-with-glibc2.39",
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "trust_level": 0,
+  "new_modules_rebuilt_without_prior_R24_objects": 10,
+  "accepted_r23_objects_copied": 266,
+  "accepted_r23_dependencies_reused": true,
+  "r23_acceptance_sha256": "b9000ac4bb4b5083f44cbe33d45dea2340a71c697131f0f6c96ce0a977690156",
+  "whole_stage_cold_build": false,
+  "fresh_empty_environment_replay": false,
+  "source_files": {
+    "project/BryantSymmetry/KillingCorrection.lean": "d1c124478bb2da81d5ec86fbc23042cb59b18d711950d55aa8d98e8e7df581d8",
+    "project/BryantSymmetry/TensorDriftOperator.lean": "8753cf950d2fc2c6a5b1337d98bd5a28497f5b708b7d13fe83b252a6db66fd44",
+    "project/BryantSymmetry/VectorDriftOperator.lean": "a46e655ec366f1621a9d89458bd66b626410ce12f7109a24afab5614f5abf6a8",
+    "project/BryantSymmetry/PotentialDrift.lean": "6966cd8d74aafd109d25c77dd086295bf882a2dd30ad4130a1761061f2c7a0fc",
+    "project/BryantSymmetry/PowerBarrier.lean": "ab7f9011083b6e732e938631d7b0313a09a797de7ff58e41a38ab1534539c545",
+    "project/BryantSymmetry/VectorBochner.lean": "65b1a7948ef666d8547b4acc0eae363b1f4b8529fa71fa98a7e4cbc0d2142888",
+    "project/BryantSymmetry/VectorKato.lean": "aaa3610b85c94f93fe9579c7bfcb011f5a8f4d8197cce3f8fdddd2f31458185f",
+    "project/BryantSymmetry/DriftMaximum.lean": "676a9086d4bf754000bdc517daf6ec6f02d96b04981fe957db77afca4808029a",
+    "project/BryantSymmetry/VectorBoundaryEstimate.lean": "a5bacb17522f49a84ebdae814b08aa4997b273f752c9951606faf1001f1b372b",
+    "project/BryantSymmetry/VectorSublevelEstimate.lean": "9bdcc06eb36a0f1046ff4dcaab59e47f5516e01679c8e3fcafa25bb116ff07cc",
+    "ci/verify_draft.py": "37bd7443ea9db24edb20ecea05fb245a20a9d0c1ef329afe95c6213e5128e574"
+  },
+  "modules": [
+    {
+      "module": "BryantSymmetry.KillingCorrection",
+      "source_sha256": "d1c124478bb2da81d5ec86fbc23042cb59b18d711950d55aa8d98e8e7df581d8",
+      "object_sha256": "c9b33e591a2bb1852840ba7a4561e882b3c71c0ca4608a1c7fac080050e7c5e9",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantSymmetry.TensorDriftOperator",
+      "source_sha256": "8753cf950d2fc2c6a5b1337d98bd5a28497f5b708b7d13fe83b252a6db66fd44",
+      "object_sha256": "d59f5d9da9878f7057785484f5531d933ae6ffde8a431bc16492fd3dd4047480",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantSymmetry.VectorDriftOperator",
+      "source_sha256": "a46e655ec366f1621a9d89458bd66b626410ce12f7109a24afab5614f5abf6a8",
+      "object_sha256": "2c79859e2653ebdf78de29bda23b2396efdb90346b8c3e954c5af3580610fce8",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantSymmetry.PotentialDrift",
+      "source_sha256": "6966cd8d74aafd109d25c77dd086295bf882a2dd30ad4130a1761061f2c7a0fc",
+      "object_sha256": "f9b9f411ae5344a7216cfffb5ac1a2ee2068d055224aa7f653ec85f4f0091a66",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantSymmetry.PowerBarrier",
+      "source_sha256": "ab7f9011083b6e732e938631d7b0313a09a797de7ff58e41a38ab1534539c545",
+      "object_sha256": "ce37910e3d1412a37b04a0669ea0d515b44d1caacc96de1c99782f1b5e10978a",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantSymmetry.VectorBochner",
+      "source_sha256": "65b1a7948ef666d8547b4acc0eae363b1f4b8529fa71fa98a7e4cbc0d2142888",
+      "object_sha256": "0981f89313eeaa5e725e33381c1932ed937a40a4822b48a7659a5f114d48df61",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantSymmetry.VectorKato",
+      "source_sha256": "aaa3610b85c94f93fe9579c7bfcb011f5a8f4d8197cce3f8fdddd2f31458185f",
+      "object_sha256": "89f74022f58973226ef7ba08087a47649bbd73a88d6b4ce60ea6663062350dd3",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantSymmetry.DriftMaximum",
+      "source_sha256": "676a9086d4bf754000bdc517daf6ec6f02d96b04981fe957db77afca4808029a",
+      "object_sha256": "0730790e0fe7aaa95134c6fb09afb82866bb219782f17ab9c0a2bbab60b63cf3",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantSymmetry.VectorBoundaryEstimate",
+      "source_sha256": "a5bacb17522f49a84ebdae814b08aa4997b273f752c9951606faf1001f1b372b",
+      "object_sha256": "7f089bae29787705a4f966c1f100acedd3d574c1a313afda4231203cb6c78d7d",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantSymmetry.VectorSublevelEstimate",
+      "source_sha256": "9bdcc06eb36a0f1046ff4dcaab59e47f5516e01679c8e3fcafa25bb116ff07cc",
+      "object_sha256": "139ecca0b794e2e41b020051ad73dea4e98f04dfaf3f7ff61cd461a4f35469a6",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "axiom_report_roots": 52,
+  "axioms": [
+    "Quot.sound",
+    "Classical.choice",
+    "propext"
+  ],
+  "dependency_declarations": 128700,
+  "elapsed_seconds": 113.81845476012677,
+  "remaining": [
+    "Stronger global C-infinity cylindrical asymptotics and potential power rates",
+    "Three global approximate rotations with quantitative drift/deformation errors and rank",
+    "Global corrector existence with weighted estimates modulo grad(F)",
+    "Tensor/vector Lie-deformation intertwining identity",
+    "Reverse kernel inclusion in the appropriate decaying symmetric tensor class",
+    "Nontrivial exact Killing triple, full R24 gate, replay, package and acceptance"
+  ]
+}

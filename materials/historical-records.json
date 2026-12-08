@@ -1,0 +1,158 @@
+{
+  "scope": "Older records copied for context. The listed host-specific fields were removed or shortened for publication. The archived original digests identify the unedited records.",
+  "records": {
+    "VERIFICATION_STATUS.json": {
+      "original_sha256": "b70033cd741c50b59914dbe04210387e5a62ac1315c955d97b87c5ace3d67278",
+      "fields_edited": [
+        "gate_ergonomics_and_ci",
+        "lean_kernel_build",
+        "profile_uniqueness_on_ray",
+        "r1_targeted_integration_build",
+        "r2_targeted_integration_build",
+        "ricci_nonvanishing",
+        "targeted_integration_build",
+        "verified_soliton_object"
+      ]
+    },
+    "ci/MAIN_INTEGRATION.json": {
+      "original_sha256": "ccfcff3d30694185ab198abb976dd4f21596ef39f150206300ba8064a1f75a5d",
+      "fields_edited": [
+        "full_numeric_release_gate.reason",
+        "local operations metadata"
+      ]
+    },
+    "ci/R24_CGH_AXIS.json": {
+      "original_sha256": "7d088580a6e22893b4d731bb1eb964a5460e2e27dfdc68c7dd3e9916e8da8259",
+      "fields_edited": [
+        "legacy_verification.snapshot_directory"
+      ]
+    },
+    "ci/R24_CGH_AXIS_LIMIT.json": {
+      "original_sha256": "84b1219c07a6d2a55b005ab98e66c6cbdcaa2da6af874615f5b2a5cccfe719ec",
+      "fields_edited": [
+        "legacy_verification.snapshot_directory"
+      ]
+    },
+    "ci/R24_CGH_COMMON_WP21.json": {
+      "original_sha256": "37d8c22b645db54ccd7508125ec85e511b36033a61a01a916cf441fc97eda534",
+      "fields_edited": [
+        "legacy_verification.snapshot_directory"
+      ]
+    },
+    "ci/R24_CGH_VECTORS.json": {
+      "original_sha256": "e19926fcc3ac0126ecd75532b457a6396fa116e5b19bf834d72905e135b9e035",
+      "fields_edited": [
+        "legacy_verification.snapshot_directory"
+      ]
+    },
+    "ci/R24_EUCLIDEAN_BOUNDS.json": {
+      "original_sha256": "3ea6ae50e158e82080d339264a15aae0050ccfd4040116a44d9fe044d64353b4",
+      "fields_edited": [
+        "legacy_verification.snapshot_directory"
+      ]
+    },
+    "ci/R24_FIELD_COMPACTNESS.json": {
+      "original_sha256": "ca25af74aec7b3fcf20a7507ff45948822fbdece51764c7ade1a48135c8bf3ee",
+      "fields_edited": [
+        "legacy_verification.snapshot_directory"
+      ]
+    },
+    "ci/R24_GEOMETRIC_COORDINATES.json": {
+      "original_sha256": "83f0a52da0f6c6b5b8343a9edc4883893b5b54d556ff8f40c8fc4878467c7250",
+      "fields_edited": [
+        "legacy_verification.snapshot_directory"
+      ]
+    },
+    "ci/R24_GRADIENT_LOCALIZATION.json": {
+      "original_sha256": "845e1db334bbbb2e3d95c6a6fa3d720dff658961c39672b6982b6d7a53f5a3e3",
+      "fields_edited": [
+        "legacy_verification.snapshot_directory"
+      ]
+    },
+    "ci/R24_HEAT_LOCALIZATION.json": {
+      "original_sha256": "29083a1fd3c45a4875e1b0907c5e00d031c03d0731f1cdd2afafe9ef1e20054c",
+      "fields_edited": [
+        "legacy_verification.snapshot_directory"
+      ]
+    },
+    "ci/R24_HEAT_LSIX.json": {
+      "original_sha256": "1a744d6f1ebeb236ea0186baea9674cc73809a0c3ae7eda1503d834c833576ff",
+      "fields_edited": [
+        "legacy_verification.snapshot_directory"
+      ]
+    },
+    "ci/R24_VECTOR_INTERIOR.json": {
+      "original_sha256": "4c2fb95e7cf7670b95c5300a212001bdac187ec341678a51cc7771a4fcbcf782",
+      "fields_edited": [
+        "legacy_verification.snapshot_directory"
+      ]
+    },
+    "ci/R24_WEAK_L1_L2.json": {
+      "original_sha256": "2c184690d7ddd9d62c0e9617522f5fba93f605ae4c6158bac6d1e2f9914896bf",
+      "fields_edited": [
+        "legacy_verification.snapshot_directory"
+      ]
+    },
+    "external/GATE_RECEIPT_20260904.json": {
+      "original_sha256": "fa1c9ef5b3a0d32c02d8155267aa91131f8b7eaeb197f7e1d68736dfdb43cff9",
+      "fields_edited": [
+        "log.path",
+        "note"
+      ]
+    },
+    "external/GATE_RECEIPT_20260905.json": {
+      "original_sha256": "e7b616245ab7016c80b07753a298d1af8d48ce545a6efb5d96dc0fc4318c1290",
+      "fields_edited": [
+        "log.path",
+        "note"
+      ]
+    },
+    "external/GATE_RECEIPT_20260905_stage3.json": {
+      "original_sha256": "f524d8840409874dc9a85fe9572935056f8cff77c837d65ef27a3f867f0c17ff",
+      "fields_edited": [
+        "log.path"
+      ]
+    },
+    "external/GATE_RECEIPT_20260905_stage6.json": {
+      "original_sha256": "e3bf1438f8b255fc55b820a954bd98c0f8dd641f098c0dbabf4cd7511eeb5fa0",
+      "fields_edited": [
+        "log.path",
+        "warnings.baseline"
+      ]
+    },
+    "geometry/controls/r13/R13_RECEIPT.json": {
+      "original_sha256": "312fa4c5f3f89f49d36be455d02181935b94371767bf64c4afdda331f35f07a2",
+      "fields_edited": [
+        "results[].command[]"
+      ]
+    },
+    "geometry/provenance/o3-r14-compat/PORT_PROVENANCE.json": {
+      "original_sha256": "db233023344981dbd181f0ad504a6453a98c590fff1b560d0e659e0d3254dcd1",
+      "fields_edited": [
+        "modules[].original_path"
+      ]
+    },
+    "geometry/provenance/o3-r14-compat/STATUS.json": {
+      "original_sha256": "c17dedf5168ce82874b8806a0e9bdd597d4fe65956da670238ab3e29e162b84b",
+      "fields_edited": [
+        "local operations metadata",
+        "native_workspace",
+        "workspace"
+      ]
+    },
+    "geometry/provenance/r24-draft/R24_PROGRESS.json": {
+      "original_sha256": "6b5fe781944170b20a93cb0210d988b40624d10afac2534eb486b6bf3281be96",
+      "fields_edited": [
+        "local operations metadata",
+        "native_workspace",
+        "workspace"
+      ]
+    },
+    "geometry/provenance/r23/R23_ACCEPTANCE.json": {
+      "original_sha256": "b9000ac4bb4b5083f44cbe33d45dea2340a71c697131f0f6c96ce0a977690156",
+      "fields_edited": [
+        "local operations metadata"
+      ]
+    }
+  }
+}

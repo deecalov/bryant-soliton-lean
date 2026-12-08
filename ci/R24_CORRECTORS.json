@@ -1,0 +1,177 @@
+{
+  "schema": "r24-corrector-gauge-development-v1",
+  "status": "in_progress",
+  "checkpoint_pass": true,
+  "release_pass": false,
+  "r24_complete": false,
+  "user_objective_complete": false,
+  "baseline_commit": "6e761350ae4ebbfbfab0fff6b9afa50f288b5947",
+  "branch": "main",
+  "code_commit": "29fa9d4ec86545a36b174519cfa6ee9e89101152",
+  "proof_inputs": {
+    "schema": "project-proof-inputs-v1",
+    "sha256": "a7c54937d600c228d122d6eb716d50d5af8110d07d9b1a8e74988d49847c2d35",
+    "files": 5128
+  },
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "DifferentialGeometry": "7a48598d35109aa99d1cc678e2724c213cdf4ff3",
+  "norm_conventions": {
+    "potential": "F=-f; u=F-Fmin+1>=1; X=grad_g F; R+|X|_g^2=C>0",
+    "norm": "metricFieldNorm g V x = sqrt(g.inner x (V x) (V x))",
+    "normalization": "N_q(V)=V-<V(q),X(q)>_g/|X(q)|_g^2 * X; one fixed q with |X(q)|^2>=C/2",
+    "source_preservation": "P(N_q V)=PV, since P X=0",
+    "comparison": "|N_q V|(x)<=|V-lambda X|(x)+2|V-lambda X|(q)",
+    "uniform_transfer": "If |PV|<=B u^(a-1) and every level has |V-lambda_r X|<=A r^b, then |N_q V|(x)<=3(A+B/(a^2 C))*u(q)^b*u(x)^b for u(x)<=R and u(q)<=R; 0<a<=b, a<=1."
+  },
+  "new_modules": [
+    {
+      "module": "BryantSymmetry.GradientNormalizationGauge",
+      "path": "src/BryantSymmetry/GradientNormalizationGauge.lean",
+      "origin": "r24-corrector-gauge-20261105",
+      "sha256": "cc4566aa3b0eb41e6ef8089ba9ed8ff4059a72f6cd2272685ee45d3109a3dc80",
+      "result": "Actual fixed-point normalization modulo grad F; orthogonality, invariance, source preservation, and metric norm comparison."
+    },
+    {
+      "module": "BryantSymmetry.SteadyGradientGauge",
+      "path": "src/BryantSymmetry/SteadyGradientGauge.lean",
+      "origin": "r24-corrector-gauge-20261105",
+      "sha256": "08e79700a7c0ceee27ff870a98a490ce030f4fd40600e6644ed2c3f3734e5338",
+      "result": "One regular anchor q from the original soliton input; comparison constant two independent of fields and radii."
+    },
+    {
+      "module": "BryantSymmetry.NormalizedSublevelBounds",
+      "path": "src/BryantSymmetry/NormalizedSublevelBounds.lean",
+      "origin": "r24-corrector-gauge-20261105",
+      "sha256": "c2062998d8c085423d2cec92adaca2404613ea7c6372d235e46504a446ca6a57",
+      "result": "Refined compact barrier bound and conditional uniform weighted estimate from levelwise quotient control."
+    },
+    {
+      "module": "BryantSymmetry.ScaleImprovementBound",
+      "path": "src/BryantSymmetry/ScaleImprovementBound.lean",
+      "origin": "r24-corrector-gauge-20261105",
+      "sha256": "086b156028b1b430349d744400b683f2c33eb35b7d27205a795335d0ff2f8004",
+      "result": "Bounded-supremum scale iteration and its power-weighted consequence, conditional on actual scale improvement."
+    }
+  ],
+  "new_theorems": 14,
+  "new_public_definitions": 3,
+  "additional_axioms_or_changes_to_soliton_input": false,
+  "actual_global_corrector_constructed": false,
+  "uniform_quotient_control_derived_from_soliton": false,
+  "conditional_uniform_estimate_proved": true,
+  "conditional_transfer_hypothesis": "Levelwise control modulo X is explicit and remains unproved for the actual compact solutions; it is not added as a new soliton input.",
+  "open_obligations": [
+    "Prove compact vector Dirichlet existence, including the geometric boundary/section bridges.",
+    "Derive the actual cylindrical scale-improvement inequality modulo X; the scalar iteration alone does not provide it.",
+    "Obtain local derivative estimates independent of the outer radius and extract an actual smooth global section.",
+    "Pass the actual P equation to the limit and prove global weighted bounds for V and its covariant derivative."
+  ],
+  "planned_targets_not_yet_proved": {
+    "source": "Q=PU_a with |Q|=O(u^(-9/16)); approximate U_a themselves remain open in the larger program.",
+    "powers": "a=7/16, b=15/32 correspond to epsilon=1/32.",
+    "global_corrector": "P V_a=P U_a; |V_a|=O(u^(15/32)), |nabla V_a|=O(u^(-1/32)).",
+    "compactness": "Uniform C^k bounds on each fixed compact subset, then smooth local convergence of normalized compact solutions.",
+    "reference": "https://arxiv.org/pdf/1202.1264, Section 5; a proof plan, not a Lean theorem."
+  },
+  "primary_verification": {
+    "schema": "r24-corrector-normalization-checkpoint-v1",
+    "pass": true,
+    "r24_complete": false,
+    "global_approximate_rotations_proved": false,
+    "global_correctors_proved": false,
+    "actual_uniform_quotient_estimate_proved": false,
+    "general_intertwiner_proved": false,
+    "compact_vector_dirichlet_existence_proved": false,
+    "whole_stage_cold_build": false,
+    "new_cold_modules": 4,
+    "byte_matched_parent_modules": 325,
+    "integrated_modules": 329,
+    "negative_controls": 3,
+    "official_empty_environment_replay": true,
+    "independent_kernel": false,
+    "kernel_roots": 3229,
+    "replayed_declarations": 134209,
+    "axioms": [
+      "Quot.sound",
+      "Classical.choice",
+      "propext"
+    ],
+    "inputs_sha256": "6a95d935d270522883008c6f32a3b15bc58bb7d64e898acbe28f6461be42bfc1",
+    "proof_audit_sha256": "29baf0bb3f8cb563ceb2ccd00125059fa0f99fcd106195755ae839a0992e4998",
+    "checks_sha256": "2bfefcf5d7ac8a3c69b9b6f75aeee90353b3e9748f0b8faed93ec965085134c7",
+    "parent_unchanged": true,
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "receipt_sha256": "c89c2a23b96e362148f255b37ef54157630eeaeb8e21c267052722111d9daf81",
+    "replay_milliseconds": 761563,
+    "elapsed_milliseconds": 1197404
+  },
+  "legacy_verification": {
+    "pass": true,
+    "proof_inputs": {
+      "schema": "project-proof-inputs-v1",
+      "sha256": "a7c54937d600c228d122d6eb716d50d5af8110d07d9b1a8e74988d49847c2d35",
+      "files": 5128
+    },
+    "legacy_sources_unchanged": true,
+    "reused_legacy_objects": true,
+    "axiom_claims": 1278,
+    "negative_summary": {
+      "controls": 157,
+      "expect_error": 155,
+      "expect_ok": 2,
+      "pass": 157,
+      "fail": 0,
+      "invalid": 0,
+      "abort": 0,
+      "baselines": 91,
+      "baselines_pass": 91
+    },
+    "runtime": "Lean (version 4.34.0-rc1, x86_64-unknown-linux-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+    "axiom_receipt_sha256": "47de43ac99c12c7e7c546d8cf80919a52f30c928afabf88e2c8a486ceea304af",
+    "negative_receipt_sha256": "af6c1ffc5aa66dc57fd7c9d3c03f3d86f0a05fcd03cd1c1b1833e547289a12d7"
+  },
+  "second_host_calculation": {
+    "scope": "one-dimensional constant-drift axial comparison model only",
+    "operator": "d2/du2+d/du",
+    "domain": "1<=u<=rho; 0<a<1/2; fixed u0>=1",
+    "source": "a*u**(a - 2)*(a - 1) + a*u**(a - 1)",
+    "compact_solution": "-a*exp(1 - rho) + a*exp(1 - u) - rho**a + u**a",
+    "outer_boundary_zero": true,
+    "inner_neumann_zero": true,
+    "raw_solution_depends_on_outer_radius": true,
+    "normalization": "subtract v_rho(u0) times the constant homogeneous axial field",
+    "normalized_solution": "a*exp(1 - u) - a*exp(1 - u0) + u**a - u0**a",
+    "normalized_source_unchanged": true,
+    "normalized_solution_independent_of_outer_radius": true,
+    "normalized_growth": "O(u^a)",
+    "normalized_derivative": "O(u^(a-1))",
+    "actual_soliton_global_corrector_proved": false,
+    "lean_proof": false,
+    "mcp": "gpu2-ssh",
+    "host": "DESKTOP-9CSTM9U",
+    "python": "3.12.8",
+    "sympy": "1.14.0",
+    "script_sha256": "e6238e0dbd0c07a66b0527b7c273196b5bf8bf97863add73a6f8c235baddb8a6",
+    "seconds": 9.23,
+    "pass": true
+  },
+  "infrastructure_tests": {
+    "host": "Windows",
+    "pass": true,
+    "tests": 32,
+    "subtests": 13
+  },
+  "production_operations_performed": false,
+  "earlier_acceptance_receipts_relabelled": false,
+  "checkpoint_archive": {
+    "path": ".lake/r24-correctors/R24_CORRECTOR_GAUGE_CHECKPOINT.zip",
+    "sha256": "5bff22bf9837578dd22645b0fdbd8d744f4b4962e485c49df2ea2cf35627e87e",
+    "bytes": 3037260,
+    "files": 649,
+    "full_R24_acceptance": false,
+    "whole_stage_cold_build": false
+  },
+  "finished_utc": "2026-11-05T11:10:31.933459+00:00"
+}

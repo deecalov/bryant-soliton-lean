@@ -1,0 +1,79 @@
+{
+  "schema": "dg-module-classification-receipt-v1",
+  "pass": true,
+  "finished_utc": "2026-11-02T16:59:55.493395+00:00",
+  "elapsed_seconds": 35.623,
+  "invariants": {
+    "exact_frozen_module_set": true,
+    "selected_source_hashes_match_accepted_inventory": true,
+    "actual_accepted_olean_set_matches": true,
+    "all_modules_have_one_primary_area_role_and_branch": true,
+    "no_missing_internal_imports": true,
+    "external_import_set_matches_after_documented_raw_token_correction": true,
+    "dag_has_no_cycles": true,
+    "root_import_counts_match_frozen_audit": true,
+    "all_partition_totals_equal_14197": true,
+    "r13_exact_749_module_subset": true
+  },
+  "statistics": {
+    "project_modules": 14197,
+    "all_repository_lean_modules": 17555,
+    "outside_audited_closure": 3358,
+    "areas": 42,
+    "subsystems": 200,
+    "topics": 449,
+    "direct_project_import_edges": 43824,
+    "distinct_direct_external_imports": 1109,
+    "r13_reused_project_modules": 749,
+    "source_command_counts": {
+      "theorem": 89815,
+      "def": 17234,
+      "lemma": 12539,
+      "instance": 10534,
+      "inductive": 38,
+      "structure": 815,
+      "abbrev": 2207,
+      "class": 11,
+      "opaque": 2
+    },
+    "domain_counts": {
+      "Analysis": 2809,
+      "Bundle": 57,
+      "External": 361,
+      "Geometry": 6050,
+      "Tensor": 107,
+      "Topology": 4813
+    },
+    "branch_counts": {
+      "ricci": 10689,
+      "shared": 660,
+      "moise": 2847,
+      "poincare": 1
+    },
+    "role_counts": {
+      "proofs": 9068,
+      "mixed": 4978,
+      "reexports": 38,
+      "definitions": 105,
+      "instances": 5,
+      "endpoint": 3
+    },
+    "maximum_dependency_depth": 352,
+    "name_heuristic_modules": 2124,
+    "broad_subtopic_fallback_modules": 433
+  },
+  "r12_final_receipt_sha256": "e64ac6541a57fe42fc652045db3f13da7370508325562334aba38ea87238bebd",
+  "r13_final_acceptance_sha256": "a2a5587e84d66bc5ffb6d962ded70fa167105dd6df880bc80b3249e345b7181e",
+  "frozen_import_closure_sha256": "14dab7da25923f0d1841b61a508e1434b2980d6ff7eabcb99300ad99092f4bf1",
+  "frozen_source_inventory_sha256": "7aa211ce897ff80af7239c3fb59a8d08b932397cf7c9859f77f90152cecc1f6e",
+  "classifier_sha256": "3594e4107359992113279a338de62606912ef2f960ac8c3a83f91c602a0d1dcc",
+  "proof_sources_modified": false,
+  "new_lean_build_or_kernel_audit_claimed": false,
+  "method_limits": [
+    "Primary areas follow declared namespace-prefix rules.",
+    "Fine named topics and functional tags are explicitly labelled heuristics.",
+    "Command counts are lexical observations, not a Lean elaborated declaration/API count.",
+    "Import reachability is not proof-term dependency.",
+    "No manual mathematical review of all individual module proofs is claimed."
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "schema": "bryant-public-source-edition-v1",
+  "verified_utc": "2026-12-08T00:48:33.146716+00:00",
+  "baseline": "Reviewer snapshot dated 2026-12-05",
+  "source_tree_base_commit": "e898c14632eccb4a91405db2a25c8ca8125e1276",
+  "review_snapshot_record": "materials/review-snapshot-2026-12-05.json",
+  "scientific_sources": {
+    "scientific_lean_files_byte_identical": 5840,
+    "root_verification_modules": 4766,
+    "geometry_src_modules": 1046,
+    "model_modules": 3
+  },
+  "classification": {
+    "local_modules": 1557,
+    "model_sources_sha256": "0a93c173ee102b7168bc9be338b877fca48f2731d3ac449fdbdbacd33c9dd58a",
+    "fresh_modules": [
+      "BryantSymmetry.Classification",
+      "BryantModelComparison",
+      "BryantModelMembership",
+      "BryantModelClassification"
+    ],
+    "previously_built_local_dependencies": 1553,
+    "fresh_olean_sha256": {
+      "BryantSymmetry.Classification": "9b33a3aca8e45215fb454a7bfce0461354644f0b9eccf4daa6fb7302d5aa2245",
+      "BryantModelComparison": "94b46d55e57dab041e8bfb16a865168ac8093bd99e8415abec84133f0ffabd46",
+      "BryantModelMembership": "a1ae32b1d3c5f762ddf1944fd985e53287a96bacbe714f33d7e319049b5b1842",
+      "BryantModelClassification": "2f80adb0f0e9b0c130ace1dc52bafe43d1fcd1e23df683785b3e2fe19596b547"
+    },
+    "olean_bytes_match_dated_kernel_record": true,
+    "native_source_trust": 0,
+    "lake_env_trust": 0,
+    "leanchecker": {
+      "mode": "target modules replayed against their imports",
+      "exit_code": 0,
+      "modules": [
+        "BryantSymmetry.Classification",
+        "BryantModelComparison",
+        "BryantModelMembership",
+        "BryantModelClassification"
+      ]
+    },
+    "proof_axioms": {
+      "BryantVerification.Symmetry.steady_noncollapsed_faithful_action": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BryantVerification.Symmetry.steady_noncollapsed_homothetic_bryant": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BryantVerification.Symmetry.certifiedBryantModel3_membership": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "public_dependency_pins": {
+    "anonymous_commit_lookups": 19,
+    "all_resolved": true
+  },
+  "numerical_registry": {
+    "binding": {
+      "schema": "project-proof-inputs-v1",
+      "sha256": "4b294faad05fcf027b5f7dae784c8945549e2eb9f6df13f3cd2244640441dc03",
+      "files": 5894
+    },
+    "claims": 1306,
+    "controls": {
+      "controls": 157,
+      "expect_error": 155,
+      "expect_ok": 2,
+      "pass": 157,
+      "fail": 0,
+      "invalid": 0,
+      "abort": 0,
+      "baselines": 91,
+      "baselines_pass": 91
+    },
+    "axiom_record_sha256": "f52cda08c6c30bd3ff121ee7df7e0102c2455256e3646afb30bb8aaf89db599f",
+    "controls_record_sha256": "1530f3a125244f0afb4f11f2b7f907bf843da5412400294d14a5c7715fded49f",
+    "complete_atlas_replay_performed": false,
+    "complete_csv_parse_performed": false
+  },
+  "supplementary_files": {
+    "illustrations": {
+      "materials/infographic-2026-11-16/bryant-proven-results-ru.pdf": {
+        "pages": 14,
+        "internal_links": 0,
+        "sha256": "52810732321c1b55d8252a5a95ebbb0902572fccd043e537da67073772feed91"
+      },
+      "materials/infographic-2026-12-04/bryant-proven-results-ru.pdf": {
+        "pages": 14,
+        "internal_links": 30,
+        "sha256": "6197cd78532cd5c4d6cb2fda94a63c0b2e1d056dddb7fe94daa7b6e6b02bad07"
+      }
+    },
+    "december_pdf_rerender_byte_identical": true,
+    "december_png_pages_comparing_equal_to_pdf_pixels": 14,
+    "dependency_catalog_module_list_sha256": "8a4b28c21b7e09191944897e72c5600d07ccb106aee6ee3036385617ba47eb53"
+  },
+  "reference_outputs_outside_portable_manifest": {
+    "external/mpfi_reproducer/output/precision_128/code/mpfi_spline_certificate.cpp": "c2acd15bc2f140d82b0cb17272c48a281f2de93f04d2e7a286f0c5fae94ab68b",
+    "external/mpfi_reproducer/output/precision_128/results/atlas_data.bin": "6c0e3fcf4a072439e3fa8d2e185df1ee1e770c4366268bae1a6a69dcba049fb8",
+    "external/mpfi_reproducer/output/precision_128/results/mpfi_box_certificate.csv.gz": "38b568dd8ceeb007883aa24d3a4b9a8f909c85679c8e92c4139d0ff5c62a5f41",
+    "external/mpfi_reproducer/output/precision_128/results/mpfi_certificate_summary.json": "c07ac1a35ef18c1d8d0c1739b5a3327913f958f220d78b6dfa21c0869a09f0ea",
+    "external/mpfi_reproducer/output/precision_128/results/MPFI_FIXED_CERTIFICATE_AUDIT.json": "bf20ec45098b48ecd6d9d4815eef47af4389ebe295d557d71d89d721aadfaefc",
+    "external/mpfi_reproducer/output/precision_128/results/seed_boxes.bin": "b6b9a3a36b140f1f8c1a81249ba93b8298ef6120c8f9c44e2a09552c791ed02a",
+    "external/mpfi_reproducer/output/precision_128/results/seed_boxes_original.bin": "dc5816007ccb7f610ee83141c7de6a35f022073b873e5bb5cdeb6223eed47b91",
+    "external/mpfi_reproducer/output/precision_256/code/mpfi_spline_certificate.cpp": "c2acd15bc2f140d82b0cb17272c48a281f2de93f04d2e7a286f0c5fae94ab68b",
+    "external/mpfi_reproducer/output/precision_256/results/atlas_data.bin": "6c0e3fcf4a072439e3fa8d2e185df1ee1e770c4366268bae1a6a69dcba049fb8",
+    "external/mpfi_reproducer/output/precision_256/results/mpfi_box_certificate.csv.gz": "38b568dd8ceeb007883aa24d3a4b9a8f909c85679c8e92c4139d0ff5c62a5f41",
+    "external/mpfi_reproducer/output/precision_256/results/mpfi_certificate_summary.json": "f1f4891b497a0bec51352c0458384c7e0966fea6766a77cea05cd2f0c50069e1",
+    "external/mpfi_reproducer/output/precision_256/results/MPFI_FIXED_CERTIFICATE_AUDIT.json": "cb4eedecb9f74075de11a2ccc3d5c4e21ea87abd7bb0505af921c53bfa6094a4",
+    "external/mpfi_reproducer/output/precision_256/results/seed_boxes.bin": "b6b9a3a36b140f1f8c1a81249ba93b8298ef6120c8f9c44e2a09552c791ed02a",
+    "external/mpfi_reproducer/output/precision_256/results/seed_boxes_original.bin": "dc5816007ccb7f610ee83141c7de6a35f022073b873e5bb5cdeb6223eed47b91",
+    "external/mpfi_reproducer/output/precision_384/code/mpfi_spline_certificate.cpp": "c2acd15bc2f140d82b0cb17272c48a281f2de93f04d2e7a286f0c5fae94ab68b",
+    "external/mpfi_reproducer/output/precision_384/results/atlas_data.bin": "6c0e3fcf4a072439e3fa8d2e185df1ee1e770c4366268bae1a6a69dcba049fb8",
+    "external/mpfi_reproducer/output/precision_384/results/mpfi_box_certificate.csv.gz": "38b568dd8ceeb007883aa24d3a4b9a8f909c85679c8e92c4139d0ff5c62a5f41",
+    "external/mpfi_reproducer/output/precision_384/results/mpfi_certificate_summary.json": "ac8f3fecf3448907b89344d6757683be878c0fb95d5d643743293b63c54b3881",
+    "external/mpfi_reproducer/output/precision_384/results/MPFI_FIXED_CERTIFICATE_AUDIT.json": "cb4eedecb9f74075de11a2ccc3d5c4e21ea87abd7bb0505af921c53bfa6094a4",
+    "external/mpfi_reproducer/output/precision_384/results/seed_boxes.bin": "b6b9a3a36b140f1f8c1a81249ba93b8298ef6120c8f9c44e2a09552c791ed02a",
+    "external/mpfi_reproducer/output/precision_384/results/seed_boxes_original.bin": "dc5816007ccb7f610ee83141c7de6a35f022073b873e5bb5cdeb6223eed47b91"
+  }
+}

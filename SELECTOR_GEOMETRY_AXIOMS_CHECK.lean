@@ -1,0 +1,15 @@
+import BryantVerification.ConcreteMPFISelectorGeometry
+
+open BryantVerification.MPFIKernel.ConcreteSelectorGeometry
+
+#print axioms selector_bits_match
+#print axioms BryantVerification.MPFIKernel.MPFISelector.SelectorCuts.select_candidateAddress
+#print axioms BryantVerification.MPFIKernel.MPFISelectorGeometry.blendPairFeasibleBitsB_eq_true
+#print axioms n_cuts_sorted
+#print axioms tip_cuts_sorted
+#print axioms tail_cuts_sorted
+#print axioms tail_bit_cuts_positive
+#print axioms canonical_row_count
+#print axioms canonical_boundary_case_count
+#print axioms canonical_rows_eq_concrete
+#print axioms all_rows_selector_geometry_coverage

@@ -1,0 +1,7 @@
+# Source manifests and proof receipts bind exact bytes on Windows and Linux.
+* -text
+# Preserve formatting of accepted geometry sources and historical receipts.
+geometry/** whitespace=cr-at-eol,-blank-at-eof
+BryantVerification/Generated/** linguist-generated=true
+external/mpfi_reproducer/output/** linguist-generated=true
+materials/differential-geometry-catalog/modules.csv linguist-generated=true

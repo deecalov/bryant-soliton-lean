@@ -1,0 +1,438 @@
+{
+  "scope": "Selected model-free R14 source port; no symmetry theorem is asserted",
+  "original_lean": "4.34.0-rc1",
+  "target_lean": "4.33.1",
+  "modules": [
+    {
+      "module": "BryantVerification.BryantODE",
+      "original_path": "BryantODE.lean",
+      "original_sha256": "b23a8df858776f8fccd602583136521cb8e6dba8487a9f7af467145b2a4d2010",
+      "ported_sha256": "b23a8df858776f8fccd602583136521cb8e6dba8487a9f7af467145b2a4d2010",
+      "changes": [],
+      "imports": [
+        "BryantVerification.Geometry",
+        "BryantVerification.ODEBridge"
+      ]
+    },
+    {
+      "module": "BryantVerification.BryantProfileStrict",
+      "original_path": "BryantProfileStrict.lean",
+      "original_sha256": "a2daf81c1f27455dded1fcc4ab2ff024d0b144291d790cc0088d93a9648880a9",
+      "ported_sha256": "8596ed3677ff0767df71b9f7805217a9352db33105b28a35315b50b407ae43a7",
+      "changes": [
+        "Retain only the model-free normalizedTipSlope_neg algebraic lemma"
+      ],
+      "imports": [
+        "BryantVerification.Geometry"
+      ]
+    },
+    {
+      "module": "BryantVerification.CartesianDilation",
+      "original_path": "CartesianDilation.lean",
+      "original_sha256": "a07d4c69e5be4e80fbf1afd58f6d3373e231eb2d2f62502b6bf9af8b621a92e4",
+      "ported_sha256": "a07d4c69e5be4e80fbf1afd58f6d3373e231eb2d2f62502b6bf9af8b621a92e4",
+      "changes": [],
+      "imports": [
+        "BryantVerification.CoordinateDilation",
+        "BryantVerification.CartesianCoefficients"
+      ]
+    },
+    {
+      "module": "BryantVerification.CartesianDilationDistance",
+      "original_path": "CartesianDilationDistance.lean",
+      "original_sha256": "c10287828c62b785b02c72f4af5cb199b1122648a3fb23fdc7a14a3ec0dfb8b8",
+      "ported_sha256": "c10287828c62b785b02c72f4af5cb199b1122648a3fb23fdc7a14a3ec0dfb8b8",
+      "changes": [],
+      "imports": [
+        "BryantVerification.CartesianDilation",
+        "BryantVerification.CartesianDistance"
+      ]
+    },
+    {
+      "module": "BryantVerification.CartesianDistance",
+      "original_path": "CartesianDistance.lean",
+      "original_sha256": "8563c174d9863cbe57b4868862b4c614c0965a12f42f56c3cce180c7794e2e3e",
+      "ported_sha256": "8563c174d9863cbe57b4868862b4c614c0965a12f42f56c3cce180c7794e2e3e",
+      "changes": [],
+      "imports": [
+        "BryantVerification.CartesianPathLength"
+      ]
+    },
+    {
+      "module": "BryantVerification.CartesianPathLength",
+      "original_path": "CartesianPathLength.lean",
+      "original_sha256": "dc0e9994964d086447b956dc67f6cf2ad79e229e89066740c3ba52baf3165609",
+      "ported_sha256": "dc0e9994964d086447b956dc67f6cf2ad79e229e89066740c3ba52baf3165609",
+      "changes": [],
+      "imports": [
+        "BryantVerification.CartesianRiemannian"
+      ]
+    },
+    {
+      "module": "BryantVerification.CoordinateDilation",
+      "original_path": "CoordinateDilation.lean",
+      "original_sha256": "0d6a9ec412ab2cd37e2220352c301ab04425fbbcb66114c09b6bb84a937baf97",
+      "ported_sha256": "0d6a9ec412ab2cd37e2220352c301ab04425fbbcb66114c09b6bb84a937baf97",
+      "changes": [],
+      "imports": [
+        "BryantVerification.CartesianChart",
+        "Mathlib.Analysis.Calculus.Deriv.CompMul"
+      ]
+    },
+    {
+      "module": "BryantVerification.GeometricDirectHomothety",
+      "original_path": "GeometricDirectHomothety.lean",
+      "original_sha256": "fa5814ba424cd6e10ab3070057033d4caee5868ac51af27bf24dabb944ca9097",
+      "ported_sha256": "fa5814ba424cd6e10ab3070057033d4caee5868ac51af27bf24dabb944ca9097",
+      "changes": [],
+      "imports": [
+        "BryantVerification.GeometricDirectUniqueness",
+        "BryantVerification.GeometricSolitonHomothety"
+      ]
+    },
+    {
+      "module": "BryantVerification.GeometricDirectUniqueness",
+      "original_path": "GeometricDirectUniqueness.lean",
+      "original_sha256": "72ecd649f420e62d5d8d952ea1790a91ed6debd77db05d358ec0c329ecba6373",
+      "ported_sha256": "72ecd649f420e62d5d8d952ea1790a91ed6debd77db05d358ec0c329ecba6373",
+      "changes": [],
+      "imports": [
+        "BryantVerification.GeometricScalarTipGerm",
+        "BryantVerification.ScalarDirectUniqueness"
+      ]
+    },
+    {
+      "module": "BryantVerification.GeometricScalarProfile",
+      "original_path": "GeometricScalarProfile.lean",
+      "original_sha256": "a082390b3a2c655db49b68d5cdbd33de17fa8ab66b0f2987092bfad475f60c50",
+      "ported_sha256": "b3d223c79a363cb5e81c15866bb0b7217eef41983eac1053c96fc081ede21488",
+      "changes": [
+        "Retain actual scalar coordinate and residual; omit unused first-integral/model comparison endpoints"
+      ],
+      "imports": [
+        "BryantVerification.GeometricSolitonReduction"
+      ]
+    },
+    {
+      "module": "BryantVerification.GeometricScalarTipGerm",
+      "original_path": "GeometricScalarTipGerm.lean",
+      "original_sha256": "dba5941cf5409ed68d2eaf16165bdfe00f9480e07174431c68cb946e9bde5d7d",
+      "ported_sha256": "dba5941cf5409ed68d2eaf16165bdfe00f9480e07174431c68cb946e9bde5d7d",
+      "changes": [],
+      "imports": [
+        "BryantVerification.GeometricScalarProfile",
+        "BryantVerification.ScalarSmoothTip",
+        "BryantVerification.SmoothLocalExtension",
+        "Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff"
+      ]
+    },
+    {
+      "module": "BryantVerification.GeometricSolitonAutomatic",
+      "original_path": "GeometricSolitonAutomatic.lean",
+      "original_sha256": "740f3b6a7aee8023deca2581d55f318d20495681dd5b5150e4144102d0d9e679",
+      "ported_sha256": "c98f2f5624aa753b2fd986ee5675010af97ea4bc9410d8eae8b5dfeca9489b6d",
+      "changes": [
+        "Retain the derived competitor and geometric conditions; omit model-based endpoints"
+      ],
+      "imports": [
+        "BryantVerification.GeometricSolitonUnbounded"
+      ]
+    },
+    {
+      "module": "BryantVerification.GeometricSolitonHomothety",
+      "original_path": "GeometricSolitonHomothety.lean",
+      "original_sha256": "ef08f172e455deafae2cfd1a000f3152c3e5296e5c85cd7cabb30dc7cb829011",
+      "ported_sha256": "1071b92aff1d5c3679912a76fcaab84d559866d3708dcf653c5f5bf33a71a3b8",
+      "changes": [
+        "Retain CartesianSolitonHomothetic definition; omit old model-dependent comparisons"
+      ],
+      "imports": [
+        "BryantVerification.GeometricSolitonNormalize",
+        "BryantVerification.CartesianDilationDistance"
+      ]
+    },
+    {
+      "module": "BryantVerification.GeometricSolitonNormalize",
+      "original_path": "GeometricSolitonNormalize.lean",
+      "original_sha256": "243401ac0a7c1255fddfd730a5d72cc4e8788239973b6e06690040199a2d8c18",
+      "ported_sha256": "243401ac0a7c1255fddfd730a5d72cc4e8788239973b6e06690040199a2d8c18",
+      "changes": [],
+      "imports": [
+        "BryantVerification.GeometricSolitonUnscaled",
+        "BryantVerification.CartesianDilation"
+      ]
+    },
+    {
+      "module": "BryantVerification.GeometricSolitonSigns",
+      "original_path": "GeometricSolitonSigns.lean",
+      "original_sha256": "7ca01d5ea2be7e6c39bf650c56676c3b5ab03e643e0db30de206884c7b36e395",
+      "ported_sha256": "7ca01d5ea2be7e6c39bf650c56676c3b5ab03e643e0db30de206884c7b36e395",
+      "changes": [],
+      "imports": [
+        "BryantVerification.GeometricSolitonRegular",
+        "BryantVerification.GeometricFirstZero",
+        "BryantVerification.BryantProfileStrict"
+      ]
+    },
+    {
+      "module": "BryantVerification.GeometricSolitonUnbounded",
+      "original_path": "GeometricSolitonUnbounded.lean",
+      "original_sha256": "90e34a56e5e6adc99f0154c026c8160425547616ee7a73e74a8c407be682878d",
+      "ported_sha256": "90e34a56e5e6adc99f0154c026c8160425547616ee7a73e74a8c407be682878d",
+      "changes": [],
+      "imports": [
+        "BryantVerification.GeometricSolitonSigns"
+      ]
+    },
+    {
+      "module": "BryantVerification.GeometricSolitonUnscaled",
+      "original_path": "GeometricSolitonUnscaled.lean",
+      "original_sha256": "70100e2d367eb85d1edf9aa4de0c37bfc26b9194f774f942e3cf7ca4db37657d",
+      "ported_sha256": "70100e2d367eb85d1edf9aa4de0c37bfc26b9194f774f942e3cf7ca4db37657d",
+      "changes": [],
+      "imports": [
+        "BryantVerification.GeometricSolitonAutomatic"
+      ]
+    },
+    {
+      "module": "BryantVerification.GlobalContinuation",
+      "original_path": "GlobalContinuation.lean",
+      "original_sha256": "3934c736f109d213488ef24e9da2dba223e1f4586bfa4eef637edad794cc1cf8",
+      "ported_sha256": "3934c736f109d213488ef24e9da2dba223e1f4586bfa4eef637edad794cc1cf8",
+      "changes": [],
+      "imports": [
+        "BryantVerification.TipUniqueness",
+        "BryantVerification.BryantODE"
+      ]
+    },
+    {
+      "module": "BryantVerification.ODEBridge",
+      "original_path": "ODEBridge.lean",
+      "original_sha256": "16f2ee2a03e6669dfae989d690471465fda2edd710f4bcf7f321031795fb629d",
+      "ported_sha256": "16f2ee2a03e6669dfae989d690471465fda2edd710f4bcf7f321031795fb629d",
+      "changes": [],
+      "imports": [
+        "Mathlib.Analysis.ODE.ExistUnique",
+        "Mathlib.Analysis.Calculus.ContDiff.RCLike"
+      ]
+    },
+    {
+      "module": "BryantVerification.RadialEvenSquareExtension",
+      "original_path": "RadialEvenSquareExtension.lean",
+      "original_sha256": "6e24861c47785a39874c0f7991172b0c91f093d2715cdc2e2d12dc74b0f262cf",
+      "ported_sha256": "6e24861c47785a39874c0f7991172b0c91f093d2715cdc2e2d12dc74b0f262cf",
+      "changes": [],
+      "imports": [
+        "BryantVerification.RadialSmoothSlope",
+        "BryantVerification.RadialSquaredRadiusRegularity"
+      ]
+    },
+    {
+      "module": "BryantVerification.RadialModelDifferential",
+      "original_path": "RadialModelDifferential.lean",
+      "original_sha256": "8c0f993691f177995c04468d560a8ec6bb6fc96720908c7f275b4884cd059c9f",
+      "ported_sha256": "8c0f993691f177995c04468d560a8ec6bb6fc96720908c7f275b4884cd059c9f",
+      "changes": [],
+      "imports": [
+        "BryantVerification.RadialManifoldInverse"
+      ]
+    },
+    {
+      "module": "BryantVerification.RadialOrdinaryDirectHomothety",
+      "original_path": "RadialOrdinaryDirectHomothety.lean",
+      "original_sha256": "032d918e8fb147cfb83f9d606cb094de7e86ea8c35d4855f50f6144e94ca7b6d",
+      "ported_sha256": "032d918e8fb147cfb83f9d606cb094de7e86ea8c35d4855f50f6144e94ca7b6d",
+      "changes": [],
+      "imports": [
+        "BryantVerification.RadialPresentationHomothety",
+        "BryantVerification.RadialOrdinarySmoothRepresentative",
+        "BryantVerification.GeometricDirectHomothety"
+      ]
+    },
+    {
+      "module": "BryantVerification.RadialOrdinaryR7Adapter",
+      "original_path": "RadialOrdinaryR7Adapter.lean",
+      "original_sha256": "0d7f525f6babfeeee0b024fb145df1a9a9ca72c3875794d313f32f3bb2a96565",
+      "ported_sha256": "7c66cb37c4b715e1c0c03d5ac1c475d672061df9253cc580b1f2965bca8ad312",
+      "changes": [
+        "Retain the ordinary coefficient construction; omit old model comparison"
+      ],
+      "imports": [
+        "BryantVerification.RadialOrdinaryRegularCoefficients",
+        "BryantVerification.GeometricSolitonHomothety"
+      ]
+    },
+    {
+      "module": "BryantVerification.RadialOrdinaryRegularCoefficients",
+      "original_path": "RadialOrdinaryRegularCoefficients.lean",
+      "original_sha256": "9689313bb9b9b3edc2e88fb12d6e092cebfedb6969abe8402eba6473c0ee459e",
+      "ported_sha256": "9689313bb9b9b3edc2e88fb12d6e092cebfedb6969abe8402eba6473c0ee459e",
+      "changes": [],
+      "imports": [
+        "BryantVerification.RadialOrdinaryTipBranch",
+        "BryantVerification.RadialRegularSquareCoefficients"
+      ]
+    },
+    {
+      "module": "BryantVerification.RadialOrdinarySmoothRepresentative",
+      "original_path": "RadialOrdinarySmoothRepresentative.lean",
+      "original_sha256": "44e87f8c68e6e8f9e7b0e7745e07ad82098343ed42823b3debc74e7382ebdcba",
+      "ported_sha256": "44e87f8c68e6e8f9e7b0e7745e07ad82098343ed42823b3debc74e7382ebdcba",
+      "changes": [],
+      "imports": [
+        "BryantVerification.RadialOrdinaryR7Adapter",
+        "BryantVerification.GeometricScalarTipGerm"
+      ]
+    },
+    {
+      "module": "BryantVerification.RadialPresentationHomothety",
+      "original_path": "RadialPresentationHomothety.lean",
+      "original_sha256": "7e3da0c7075c0d94138f7f37655f7a2ba7c9e589891cfa7e459dfe4ffafde646",
+      "ported_sha256": "cde3fc3fc4ccfb32888341024bac1ee2202ed8fd5d0c93e5ed0e6ebfb28f1fc0",
+      "changes": [
+        "Retain intrinsic conversion of a coordinate homothety; omit old model comparison"
+      ],
+      "imports": [
+        "BryantVerification.RadialSolitonPresentation"
+      ]
+    },
+    {
+      "module": "BryantVerification.RadialRegularSquareCoefficients",
+      "original_path": "RadialRegularSquareCoefficients.lean",
+      "original_sha256": "66a2c90b52aa066c0d08205283dfd8721ab282aabd585e720557073e75705af2",
+      "ported_sha256": "66a2c90b52aa066c0d08205283dfd8721ab282aabd585e720557073e75705af2",
+      "changes": [],
+      "imports": [
+        "BryantVerification.RadialEvenSquareExtension",
+        "BryantVerification.CartesianCoefficients",
+        "Mathlib.Analysis.SpecialFunctions.Log.Deriv",
+        "Mathlib.Analysis.SpecialFunctions.ExpDeriv"
+      ]
+    },
+    {
+      "module": "BryantVerification.RadialSmoothSlope",
+      "original_path": "RadialSmoothSlope.lean",
+      "original_sha256": "3c068e4a7d8845f4e0d8469fa544c4192c3a6c835c6d5ca7b7a58f1de760c975",
+      "ported_sha256": "3c068e4a7d8845f4e0d8469fa544c4192c3a6c835c6d5ca7b7a58f1de760c975",
+      "changes": [],
+      "imports": [
+        "BryantVerification.RadialPathIntegral",
+        "Mathlib.Analysis.Calculus.DSlope",
+        "Mathlib.Analysis.Calculus.ContDiff.Deriv"
+      ]
+    },
+    {
+      "module": "BryantVerification.RadialSolitonPresentation",
+      "original_path": "RadialSolitonPresentation.lean",
+      "original_sha256": "2a27ae3fd2890d0d6549a99ca7b342986ba88e46bb33a85b60417be087d66c13",
+      "ported_sha256": "2a27ae3fd2890d0d6549a99ca7b342986ba88e46bb33a85b60417be087d66c13",
+      "changes": [],
+      "imports": [
+        "BryantVerification.RadialOrdinaryR7Adapter",
+        "BryantVerification.RadialModelDifferential"
+      ]
+    },
+    {
+      "module": "BryantVerification.ScalarDirectUniqueness",
+      "original_path": "ScalarDirectUniqueness.lean",
+      "original_sha256": "5da4e926d4ccce192938c156028ebf8dde36e9eb33a9dfcb12d0efef70999c83",
+      "ported_sha256": "5da4e926d4ccce192938c156028ebf8dde36e9eb33a9dfcb12d0efef70999c83",
+      "changes": [],
+      "imports": [
+        "BryantVerification.ScalarTipGerm"
+      ]
+    },
+    {
+      "module": "BryantVerification.ScalarSmoothTip",
+      "original_path": "ScalarSmoothTip.lean",
+      "original_sha256": "27c049e2f0249eba1717c9a9816f288f8f3271c34a6be05cd38577c00f22c378",
+      "ported_sha256": "27c049e2f0249eba1717c9a9816f288f8f3271c34a6be05cd38577c00f22c378",
+      "changes": [],
+      "imports": [
+        "BryantVerification.ScalarTipGerm"
+      ]
+    },
+    {
+      "module": "BryantVerification.ScalarTipGerm",
+      "original_path": "ScalarTipGerm.lean",
+      "original_sha256": "ff9b33e9af00ddc26460432fe4c6ba8955fcf923ec35424162900f6fb09fc3a7",
+      "ported_sha256": "ff9b33e9af00ddc26460432fe4c6ba8955fcf923ec35424162900f6fb09fc3a7",
+      "changes": [],
+      "imports": [
+        "BryantVerification.GlobalContinuation",
+        "BryantVerification.RadialSmoothSlope"
+      ]
+    },
+    {
+      "module": "BryantVerification.SmoothLocalExtension",
+      "original_path": "SmoothLocalExtension.lean",
+      "original_sha256": "5422a6b6662827e2fcb2bb12258d4e1a32f6e25cd45da67f9b7135c7f7a7a85f",
+      "ported_sha256": "5422a6b6662827e2fcb2bb12258d4e1a32f6e25cd45da67f9b7135c7f7a7a85f",
+      "changes": [],
+      "imports": [
+        "BryantVerification.RadialSmoothSlope",
+        "Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension"
+      ]
+    },
+    {
+      "module": "BryantVerification.TipRegularization",
+      "original_path": "TipRegularization.lean",
+      "original_sha256": "cf83b7c242061b9fec441619762057a928a3bd1b1b311ba51b18dfb73ba1de9b",
+      "ported_sha256": "cf83b7c242061b9fec441619762057a928a3bd1b1b311ba51b18dfb73ba1de9b",
+      "changes": [],
+      "imports": [
+        "BryantVerification.Geometry"
+      ]
+    },
+    {
+      "module": "BryantVerification.TipUniqueness",
+      "original_path": "TipUniqueness.lean",
+      "original_sha256": "e4f9fef877e02195ce0186919334b7a25836ddc544aa3d7a78d426bf68b65b52",
+      "ported_sha256": "0872dbbc46195803e9a0fb6dac49c0616d9c08edffc1156bb43c3aee496add4e",
+      "changes": [
+        "Retain general regular-singular classical uniqueness; omit analytic model wrappers"
+      ],
+      "imports": [
+        "BryantVerification.TipRegularization",
+        "Mathlib.Analysis.Calculus.LocalExtr.Basic"
+      ]
+    }
+  ],
+  "build_order": [
+    "BryantVerification.RadialSmoothSlope",
+    "BryantVerification.RadialEvenSquareExtension",
+    "BryantVerification.RadialRegularSquareCoefficients",
+    "BryantVerification.RadialOrdinaryRegularCoefficients",
+    "BryantVerification.BryantProfileStrict",
+    "BryantVerification.GeometricSolitonSigns",
+    "BryantVerification.GeometricSolitonUnbounded",
+    "BryantVerification.GeometricSolitonAutomatic",
+    "BryantVerification.GeometricSolitonUnscaled",
+    "BryantVerification.CoordinateDilation",
+    "BryantVerification.CartesianDilation",
+    "BryantVerification.GeometricSolitonNormalize",
+    "BryantVerification.CartesianPathLength",
+    "BryantVerification.CartesianDistance",
+    "BryantVerification.CartesianDilationDistance",
+    "BryantVerification.GeometricSolitonHomothety",
+    "BryantVerification.RadialOrdinaryR7Adapter",
+    "BryantVerification.RadialModelDifferential",
+    "BryantVerification.RadialSolitonPresentation",
+    "BryantVerification.RadialPresentationHomothety",
+    "BryantVerification.GeometricScalarProfile",
+    "BryantVerification.TipRegularization",
+    "BryantVerification.TipUniqueness",
+    "BryantVerification.ODEBridge",
+    "BryantVerification.BryantODE",
+    "BryantVerification.GlobalContinuation",
+    "BryantVerification.ScalarTipGerm",
+    "BryantVerification.ScalarSmoothTip",
+    "BryantVerification.SmoothLocalExtension",
+    "BryantVerification.GeometricScalarTipGerm",
+    "BryantVerification.RadialOrdinarySmoothRepresentative",
+    "BryantVerification.ScalarDirectUniqueness",
+    "BryantVerification.GeometricDirectUniqueness",
+    "BryantVerification.GeometricDirectHomothety",
+    "BryantVerification.RadialOrdinaryDirectHomothety"
+  ]
+}

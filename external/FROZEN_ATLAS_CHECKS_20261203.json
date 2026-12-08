@@ -1,0 +1,528 @@
+{
+  "schema": "bryant-frozen-atlas-kernel-verification-v1",
+  "toolchain": "Lean (version 4.34.0-rc1, x86_64-w64-windows-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+  "lean_executable_sha256": "12f2fa14016363697cdb4506439756bbd1bdff86bbe0e762c31445a11f9f58fa",
+  "source_binding": {
+    "schema": "project-proof-inputs-v1",
+    "sha256": "ba72240e60533aa0d89a7aa55115f1b8b62f7e803e3963d194a27922444a0bf8",
+    "files": 6318
+  },
+  "arithmetic_check": "Lean --trust=0, decide +kernel",
+  "physical_inputs": [
+    {
+      "path": "external/mpfi_box_certificate.csv.gz",
+      "sha256": "38b568dd8ceeb007883aa24d3a4b9a8f909c85679c8e92c4139d0ff5c62a5f41"
+    },
+    {
+      "path": "external/mpfi_reproducer/results/atlas_data.bin",
+      "sha256": "6c0e3fcf4a072439e3fa8d2e185df1ee1e770c4366268bae1a6a69dcba049fb8"
+    }
+  ],
+  "source_generator_check": {
+    "rows": 103016,
+    "modules": 812,
+    "log_sha256": "a08a9b7bca4d89c01c619aacbc596ae66ac05180786a4fe09e22836b55ccd316"
+  },
+  "coefficient_table": {
+    "dimension_slices": 408,
+    "tip_cells_per_slice": 34,
+    "tail_cells_per_slice": 50,
+    "coefficients_per_cell": 24,
+    "coefficients_checked": 822528,
+    "kernel_checked_groups": 34,
+    "theorem": "BryantVerification.Generated.MPFIAtlasPayload.frozen_coefficients_fixed",
+    "source": {
+      "path": "BryantVerification/Generated/MPFIAtlasPayload.lean",
+      "sha256": "b2b2f9de78e73d0f9df8d5d4dfc7d37118bc554883c6955a4735b613324c8db0"
+    },
+    "olean_sha256": "54fc285970759c5859c76f42efc3f6ae1cfeed556c31eb534aa30464eedbf293"
+  },
+  "semantic_witnesses": [
+    {
+      "row": 27601,
+      "rectangle": "primary",
+      "source_sha256": "bd42faf9a07bacbe37195abeedbde13c1a2590057037ee54d53e955fdb1812bd",
+      "olean_sha256": "6a9e6a1ab46f6481ff0799865bba970d1472f8ec99c5006e352781245562c9e7"
+    },
+    {
+      "row": 27601,
+      "rectangle": "boundary_ordinal_0",
+      "source_sha256": "a5b72d5ceecf2b459db6ce13a061832e609202029c86e8176d7825f3e4cb449f",
+      "olean_sha256": "c45ab9ee3ae3774b2f28ab5f014fdaa60216b74ccb764aa367c148976bc58d43"
+    }
+  ],
+  "all_boundary_cases_for_checked_rows": {
+    "primary_rows": 109,
+    "boundary_rectangles": 101,
+    "total_rectangles": 210,
+    "witnesses": [
+      {
+        "module": "FrozenAtlasChecks.Row000000",
+        "zero_based_row_indices": [
+          0
+        ],
+        "charts": [
+          0
+        ],
+        "attached_boundary_rectangles": 3,
+        "source_sha256": "c48b9727ebde3166c8564a8222998cf0ce776115e3db19707cf56edbc3e4ab5f",
+        "olean_sha256": "14c1550379937840d62ffe659d113720e40d497a8fbd51aa4db0dfd119607750",
+        "finished_utc": "2026-12-03T16:41:42.185571+00:00"
+      },
+      {
+        "module": "FrozenAtlasChecks.Sample053Pair",
+        "zero_based_row_indices": [
+          27601,
+          27602
+        ],
+        "charts": [
+          1
+        ],
+        "attached_boundary_rectangles": 4,
+        "source_sha256": "93b65aebc9311ff1ce8f46253052fa53b5cc17773ae2d0118ac931d24ad7cdbb",
+        "olean_sha256": "4b08132cc6158ef7d330d5958631fef726ce3815e36744e208e0a6da554cc869",
+        "finished_utc": "2026-12-03T17:03:59.135291+00:00"
+      },
+      {
+        "module": "FrozenAtlasChecks.Sample174Pair",
+        "zero_based_row_indices": [
+          89240,
+          89241
+        ],
+        "charts": [
+          2
+        ],
+        "attached_boundary_rectangles": 8,
+        "source_sha256": "04bed31bd4aefea71347582306dd434418b90976467006181fa7d76e4f25b8d5",
+        "olean_sha256": "77a51230e15e36d5efec476cdd9386527c68856956e7d463946c450e7fbaed02",
+        "finished_utc": "2026-12-03T16:59:13.626303+00:00"
+      },
+      {
+        "module": "FrozenAtlasChecks.Chunk201.Part000",
+        "zero_based_row_indices": [
+          102912,
+          102913,
+          102914,
+          102915,
+          102916,
+          102917,
+          102918,
+          102919,
+          102920,
+          102921,
+          102922,
+          102923,
+          102924,
+          102925,
+          102926,
+          102927
+        ],
+        "charts": [
+          2
+        ],
+        "attached_boundary_rectangles": 14,
+        "source_sha256": "c795fae237300f6cca6e60e23e74a8f6ed35a242b79120f001b799d8deab4669",
+        "olean_sha256": "a2cf57a9b0385a0d1aff2a8ca279603c210ec387bb14954459d710ec1a4d222c",
+        "finished_utc": "2026-12-03T18:04:46.706903+00:00"
+      },
+      {
+        "module": "FrozenAtlasChecks.Chunk201.Part001",
+        "zero_based_row_indices": [
+          102928,
+          102929,
+          102930,
+          102931,
+          102932,
+          102933,
+          102934,
+          102935,
+          102936,
+          102937,
+          102938,
+          102939,
+          102940,
+          102941,
+          102942,
+          102943
+        ],
+        "charts": [
+          2
+        ],
+        "attached_boundary_rectangles": 14,
+        "source_sha256": "c79d384c0a8d3dda3a9b642f3620d9e8e8b86020670479079cb27f79346ac4f3",
+        "olean_sha256": "c241bee81946c43f0abbf682f7041eee27e7f01ed4adffb33ff4d0ec2b6f05b8",
+        "finished_utc": "2026-12-03T18:34:18.590382+00:00"
+      },
+      {
+        "module": "FrozenAtlasChecks.Chunk201.Part002",
+        "zero_based_row_indices": [
+          102944,
+          102945,
+          102946,
+          102947,
+          102948,
+          102949,
+          102950,
+          102951,
+          102952,
+          102953,
+          102954,
+          102955,
+          102956,
+          102957,
+          102958,
+          102959
+        ],
+        "charts": [
+          2
+        ],
+        "attached_boundary_rectangles": 14,
+        "source_sha256": "d3d1d5a9f4e93bdc544d7a5d8d995bb9deaf1d465ba35d5e7c172f8930238821",
+        "olean_sha256": "fa89b13511fbcca4c8a7611a5d7cd1cdfa2ef0fc1e398e50d85076ae6b26dbdb",
+        "finished_utc": "2026-12-03T18:03:30.440120+00:00"
+      },
+      {
+        "module": "FrozenAtlasChecks.Chunk201.Part003",
+        "zero_based_row_indices": [
+          102960,
+          102961,
+          102962,
+          102963,
+          102964,
+          102965,
+          102966,
+          102967,
+          102968,
+          102969,
+          102970,
+          102971,
+          102972,
+          102973,
+          102974,
+          102975
+        ],
+        "charts": [
+          2
+        ],
+        "attached_boundary_rectangles": 17,
+        "source_sha256": "d98d7c8297100d56713d16f877ae4a6c6fcb4129927bfc397b883e0d6ef2a09b",
+        "olean_sha256": "119088dfe20c78d0f210c3576a6293781709e8ecbf04b261e325b24f6e3792b9",
+        "finished_utc": "2026-12-03T19:05:53.304916+00:00"
+      },
+      {
+        "module": "FrozenAtlasChecks.Chunk201.Part004",
+        "zero_based_row_indices": [
+          102976,
+          102977,
+          102978,
+          102979,
+          102980,
+          102981,
+          102982,
+          102983,
+          102984,
+          102985,
+          102986,
+          102987,
+          102988,
+          102989,
+          102990,
+          102991
+        ],
+        "charts": [
+          2
+        ],
+        "attached_boundary_rectangles": 17,
+        "source_sha256": "17f88b020a244329fa325085a8ff39112a1efb463f14fd29f46e9c7473952763",
+        "olean_sha256": "20ed13e322a7d7e342bf039b73941a55320e3ac3c2999ce2c99790f14d729ed7",
+        "finished_utc": "2026-12-03T19:20:27.851555+00:00"
+      },
+      {
+        "module": "FrozenAtlasChecks.Chunk201.Part005",
+        "zero_based_row_indices": [
+          102992,
+          102993,
+          102994,
+          102995,
+          102996,
+          102997,
+          102998,
+          102999,
+          103000,
+          103001,
+          103002,
+          103003,
+          103004,
+          103005,
+          103006,
+          103007
+        ],
+        "charts": [
+          2
+        ],
+        "attached_boundary_rectangles": 6,
+        "source_sha256": "f806a576b30929fb707b783cac12c28e4e76876fdb81229af92a8f6d46ce8d8d",
+        "olean_sha256": "d0592139a74cee4ad52671d2a4ff5e826cea04c9961421e03f95178011831b13",
+        "finished_utc": "2026-12-03T19:37:43.865660+00:00"
+      },
+      {
+        "module": "FrozenAtlasChecks.Chunk201.Part006",
+        "zero_based_row_indices": [
+          103008,
+          103009,
+          103010,
+          103011,
+          103012,
+          103013,
+          103014,
+          103015
+        ],
+        "charts": [
+          2
+        ],
+        "attached_boundary_rectangles": 4,
+        "source_sha256": "68b014a54971a93e952de466b575f3c9e11583d6c1a55340997276a3d6c4b960",
+        "olean_sha256": "b59e2794b16866162889fa594f4b1659c1ce576d09e5975e0715749addb95079",
+        "finished_utc": "2026-12-03T16:57:51.366165+00:00"
+      }
+    ],
+    "reproduce_one_row": "python scripts/build_frozen_rows.py --row <zero-based-row-index>",
+    "complete_source_chunk": {
+      "number": 201,
+      "primary_rows": 104,
+      "attached_boundaries": 86,
+      "reproduce": "python scripts/build_frozen_rows.py --chunk 201",
+      "source_sha256": "f7afed20e09d4ef4ef4205a71204638d0132b7923b1de8bb04b75fe862d3de82",
+      "olean_sha256": "3f79bde842970afd86d9e7c1684c1966a30c91030ee88326d8c665425f41a1e3",
+      "axiom_audit": {
+        "theorem": "FrozenAtlasChecks.Chunk201.checked",
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "log_sha256": "2fc405bde1db7af648ffccb79f71de57e5a90deb2b28e18faeb6d0a1c0654e5e",
+        "olean_sha256": "3f79bde842970afd86d9e7c1684c1966a30c91030ee88326d8c665425f41a1e3"
+      }
+    }
+  },
+  "global_assembly": {
+    "conditional_theorem": "BryantVerification.MPFIKernel.ConcreteCenteredBoundaryCompatibility.rowsSound_of_complete_replay",
+    "source": {
+      "path": "BryantVerification/MPFIFrozenRowsSound.lean",
+      "sha256": "de3767cbf7d9b3655e9579308c1c9ef651b4c5441b71ab394cd9212572f52fe5"
+    },
+    "checked_chunk_premise_count": 202,
+    "coverage_of_assembly_tests": "typechecked assembly from explicit premises for every chunk, both full-size and final shorter chunk, and the implication to RowsSound",
+    "checks": [
+      {
+        "scope": "ConditionalChunk000",
+        "source_sha256": "529d1a587b8e1e5ee1ad5cc52df5edf59c74bfac8ecafadcbabbf71540db0522",
+        "olean_sha256": "34fdce0f4742c23b0a89756e062adb08dd3a412317648fba443cd7b8a21e25f6"
+      },
+      {
+        "scope": "ConditionalChunk201",
+        "source_sha256": "7c17bba24eee94c47e071a987274be789660adb08e284dc2317d8211124651a3",
+        "olean_sha256": "3e94a9efd83e1e255962088e4825050d957e44be4149eda7d95bb015c09dbe77"
+      },
+      {
+        "scope": "ConditionalAll",
+        "source_sha256": "2f835cfd5e01a112c0e148e85b1fecb4a9724d3acb8c7c4dfdabf5c2f91ee7d8",
+        "olean_sha256": "1afa873268cbbf41c9c16d1102c65d97c58b12092de2ea867e59e0971a163c21"
+      },
+      {
+        "scope": "AssemblyToRowsSound",
+        "source_sha256": "78f5bda28fab84e51cab2ad4a1107493c0b009a7c935b034d4632120bcb5ceb2",
+        "olean_sha256": "bef0f263445eb0749bdfa896287f22b30a630b1d691b17306a39d3b86fee6152"
+      }
+    ]
+  },
+  "full_arithmetic_run": {
+    "status": "not certified for the whole atlas in this receipt",
+    "primary_rows_required": 103016,
+    "boundary_rectangles_required": 169513,
+    "all_rectangles_required": 272529,
+    "reproduce": "python scripts/build_frozen_rows.py --all"
+  },
+  "sample_axiom_audit": {
+    "theorems": {
+      "FrozenAtlasChecks.Row000000.checked": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "FrozenAtlasChecks.Row027601.checked": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "FrozenAtlasChecks.Sample053Pair.checked": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "FrozenAtlasChecks.Sample174Pair.checked": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "FrozenAtlasChecks.Chunk201.Part006.checked": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "log_sha256": "c80bd59b9059d0065432f8f01caa5a2404addada9189316d2a8c5220984271f6"
+  },
+  "external_complete_p96_replay": {
+    "primary": {
+      "boundary_cases": 0,
+      "failures": 0,
+      "operations": 721075916,
+      "rows": 103016
+    },
+    "boundary": {
+      "boundary_cases": 169513,
+      "failures": 0,
+      "operations": 1112928665,
+      "rows": 103016
+    },
+    "report": {
+      "path": "external/fixed_centered_audit_p96.json",
+      "sha256": "ee55cd8191c8ff2dc343c74f9b419c19f956c4acec5fe75a664b96116c3d415f"
+    }
+  },
+  "selected_decompressed_csv_records": {
+    "selected_records": 1281,
+    "kernel_checked_chunks": 82,
+    "scope": "exact decompressed token parsing, rendering, canonical source indices and payload correspondence",
+    "source": {
+      "path": "BryantVerification/Generated/SelectedPhysicalSourceFamily.lean",
+      "sha256": "f8594150164b58b35500bf120415b5fe29cb5eb863903057dc9c9f9c27f40c8b"
+    },
+    "olean_sha256": "8308ac6cdc6da8dcd3b2bee520f7d75e4217b258a49b53f787e4cdbfb2d0b43e",
+    "theorem_axioms": {
+      "BryantVerification.Generated.SelectedPhysicalSourceFamily.all_correspondence": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "BryantVerification.Generated.SelectedPhysicalSourceFamily.all_rendered_exact": [
+        "propext"
+      ],
+      "BryantVerification.Generated.SelectedPhysicalSourceFamily.all_source_indices_canonical": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "BryantVerification.Generated.SelectedPhysicalSourceFamily.total_link_count": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "axiom_log_sha256": "119a73a95aaae97252002966fb4fe91168a28439f109ba1a8e46378518497cae",
+    "reproduce": "lake build +BryantVerification.Generated.SelectedPhysicalSourceFamily:olean",
+    "default_stack_verification": {
+      "pass": true,
+      "module": "BryantVerification.Generated.SelectedPhysicalSourceFamily",
+      "flags": [
+        "--trust=0"
+      ],
+      "source_sha256": "f8594150164b58b35500bf120415b5fe29cb5eb863903057dc9c9f9c27f40c8b",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "seconds": 194.8
+    }
+  },
+  "full_csv_transcript": {
+    "generated_data_rows_checked_against_fixed_gzip": 103016,
+    "physical_source": {
+      "path": "external/mpfi_box_certificate.csv.gz",
+      "sha256": "38b568dd8ceeb007883aa24d3a4b9a8f909c85679c8e92c4139d0ff5c62a5f41"
+    },
+    "generator": {
+      "path": "scripts/generate_lean_mpfi_source_correspondence.py",
+      "sha256": "4183831bfbcf54fee1fd60518021745fb75ee8a0b1bb5bd50afb570a622cf906"
+    },
+    "theorem_source": {
+      "path": "BryantVerification/MPFISourceCorrespondence.lean",
+      "sha256": "a1c5ac8f7fb0788aac30e3437faaadd2a83960af78debeb261bf4dee530825ce"
+    },
+    "aggregate_source": {
+      "path": "BryantVerification/Generated/MPFISourceChunks.lean",
+      "sha256": "f7a97d831b7c85dee21aedb72be4b5cad7c90f1cde14c790fe8468a025f03daf"
+    },
+    "full_physical_parser_run": false,
+    "conditional_assembly_finished_utc": "2026-12-03T21:34:20.082648+00:00",
+    "kernel_checked_unmodified_chunk": {
+      "pass_check": true,
+      "first": 102912,
+      "last": 103015,
+      "rows": 104,
+      "modules": [
+        {
+          "module": "BryantVerification.Generated.MPFISourceChunks.Chunk201.Part00",
+          "source_sha256": "767ff73ca6b7fe10cb9032edb79b5b8f7a23f751efd0fa26cfefc740fd65d162",
+          "olean_sha256": "86af5e8bd2e06a7705a81f6e041420407712c0b9637cec7e72de886944d0c30a",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "module": "BryantVerification.Generated.MPFISourceChunks.Chunk201.Part01",
+          "source_sha256": "2c176e93ab75b300430c591901a38da2f2f77f192fbba8b2cdf067d3cf0b1e9d",
+          "olean_sha256": "ea123cda1af22e969decebe67e035e650d70fbf94362e7d79a42a1cad74851e0",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "module": "BryantVerification.Generated.MPFISourceChunks.Chunk201",
+          "source_sha256": "f7ac20a28e99115262cb9ef4a67caadff49cb7833a432e5329099d383889a2b9",
+          "olean_sha256": "c48f84c5ad719454fd57fa442cb02a1ecf39dc9dd62c0be3c41f9a5b99a33019",
+          "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "axioms": "'BryantVerification.Generated.MPFISourceChunks.Chunk201.correspondence' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'BryantVerification.Generated.MPFISourceChunks.Chunk201.byte_count' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+      "axiom_log_sha256": "4d57288534db9100687ec2cd0c56267ecf5983ac25a9266b92281661973214a0"
+    },
+    "kernel_checked_unmodified_leaf": {
+      "first": 448,
+      "last": 511,
+      "rows": 64,
+      "module": "BryantVerification.Generated.MPFISourceChunks.Chunk000.Part07",
+      "source_sha256": "b46e62e286dfae63be8d80fbac14dbe82f1e2dde6777e70f7fdb9e3c5c757246",
+      "olean_sha256": "fe745320c2a5f47c0b117c7b29a78d52dde49e2f74c07325ad8b2e4bd9800d39",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "bounded_fixture": {
+      "rows": 7,
+      "first": 0,
+      "last": 6,
+      "chunk_sizes": [
+        3,
+        2,
+        2
+      ],
+      "axiom_log_sha256": "b95871c73cac207a60d0d31cc1b5607bad3bf86b758b31c67594560c5ff982d3"
+    },
+    "literal_record_byte_count": {
+      "theorem": "BryantVerification.MPFIKernel.MPFISourceCorrespondence.physical_source_byte_count",
+      "decompressed_bytes": 35124069,
+      "mutated_static_counts_rejected": {
+        "expected_rejection": true,
+        "exit_code": 1,
+        "source_sha256": "a2b66d5a2fdd96d1c4f6825933564e6c04a21bc5e1d4ef624c7babe47b101909",
+        "positive_source_sha256": "4452aacbff4a9fe7f4fd2f1afea229c72db5484b70b089a79cb0cc5944f1f46e",
+        "log_sha256": "8750b80eec67346a3f40a0233f8fe31dba88b3c54630891684c27750dd790fd7",
+        "error_line": 66
+      },
+      "mutation": "add one to both the stored first-chunk byte count and the stored total; the literal tokens stay fixed"
+    },
+    "conditional_assembly": {
+      "chunks": 202,
+      "assumes": "a SourceRowsMatch proof and literal record byte count for each chunk",
+      "uses_canonical_raw_rows_and_evaluator_metadata": true,
+      "source_sha256": "b0f2b2f7f9cb716aeef413cc1d4f485d60dc1b1aaea8d3879656d1aaf085dd9c",
+      "olean_sha256": "d7d731d53303280e5392038d10e905c661dea60ff1a91350926cd0c1b144e9aa",
+      "axiom_log_sha256": "bc29e30584c982adb0ffe18412bd8d6dc1661c773cf17bc74f886d90853506d0"
+    },
+    "full_build_command": "lake build +BryantVerification.MPFISourceCorrespondence:olean"
+  }
+}

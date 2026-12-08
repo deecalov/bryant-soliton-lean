@@ -1,0 +1,406 @@
+{
+  "schema": "bryant-r23-quantitative-C0-curvature-acceptance-v1",
+  "pass": true,
+  "finished_utc": "2026-11-04T17:25:44.595407+00:00",
+  "input_unchanged_from_R17": "SteadyNoncollapsed3",
+  "input_geometry_certificates_added": false,
+  "entry_points": {
+    "steady_cylindrical_gradient_convergence": "project/BryantSymmetry/CylindricalAsymptotics.lean:23",
+    "steady_level_relative_roundness": "project/BryantSymmetry/CylindricalAsymptotics.lean:61"
+  },
+  "accepted_scope": "Uniform high-potential metric necks, oriented C0 convergence of the actual normalized pulled gradient on arbitrarily long cores with squared error <= (2+8eta)R(p)/C+5186epsilon; actual induced level Gaussian curvature |K-R/2|<=D R^2 and uniform |2K/R-1|→0.",
+  "oriented_C0_gradient_convergence_proved": true,
+  "quantitative_intrinsic_level_curvature_proved": true,
+  "gradient_CInf_convergence_claimed": false,
+  "global_round_level_metric_convergence_claimed": false,
+  "FR_asymptotics_claimed": false,
+  "explicit_F_decay_rate_claimed": false,
+  "full_rotational_symmetry_proved": false,
+  "runtime": {
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "executable_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550"
+  },
+  "pins": {
+    "lean_version_output": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "lean_toolchain": "leanprover/lean4:v4.33.1",
+    "external_repository": "https://github.com/qinz1yang/differential-geometry.git",
+    "external_tag": "v0.1.3",
+    "external_commit": "7a48598d35109aa99d1cc678e2724c213cdf4ff3",
+    "external_manifest_sha256": "660ee55ac9deabd7be914399979d694405eca813cec1065a551de12711a92264",
+    "packages": [
+      {
+        "url": "https://github.com/leanprover-community/mathlib4",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "0df444a360eaa60ab8c11dca51a86af692955474",
+        "name": "mathlib",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "v4.33.1",
+        "inherited": false,
+        "configFile": "lakefile.lean"
+      },
+      {
+        "url": "https://github.com/leanprover-community/plausible",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+        "name": "plausible",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "main",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover-community/LeanSearchClient",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+        "name": "LeanSearchClient",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "main",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover-community/import-graph",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "16f02aa7642864af59f1ff0e384a015994db9118",
+        "name": "importGraph",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "main",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover-community/ProofWidgets4",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+        "name": "proofwidgets",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "main",
+        "inherited": true,
+        "configFile": "lakefile.lean"
+      },
+      {
+        "url": "https://github.com/leanprover-community/aesop",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+        "name": "aesop",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "master",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover-community/quote4",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+        "name": "Qq",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "master",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover-community/batteries",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover-community",
+        "rev": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+        "name": "batteries",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "main",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      },
+      {
+        "url": "https://github.com/leanprover/lean4-cli",
+        "type": "git",
+        "subDir": null,
+        "scope": "leanprover",
+        "rev": "6130a47896ce867c6a4a55373441e59e565bad0f",
+        "name": "Cli",
+        "manifestFile": "lake-manifest.json",
+        "inputRev": "v4.33.0",
+        "inherited": true,
+        "configFile": "lakefile.toml"
+      }
+    ],
+    "own_source_baseline": "9bed93128a27cd142f907ba9f8dd37da22a2bd1e",
+    "own_selected_geometry_modules": 154,
+    "own_434_oleans_used": false,
+    "scope": "Selected geometry source port and adapter. The accepted R11 complete classification release is preserved separately."
+  },
+  "clean_build_modules": 266,
+  "preserved_r22_source_modules": 246,
+  "new_modules": 20,
+  "new_mathematical_modules": 17,
+  "accepted_R13_through_R22_objects_used_in_clean_build": false,
+  "fresh_empty_output": true,
+  "clean_build_resumed": false,
+  "axiom_reports": 342,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "actual_proof_dependencies": 130787,
+  "defining_modules": 6045,
+  "fresh_replay": {
+    "whole_import_closure_replayed": false,
+    "unsafe_or_partial_declarations_skipped": 0,
+    "target_present_in_checked_environment": true,
+    "target": "BryantVerification.Symmetry.steady_cylindrical_gradient_convergence",
+    "scope": "transitive type/value proof dependencies, including complete mutual inductive blocks",
+    "roots": [
+      "BryantVerification.Symmetry.steady_cylindrical_gradient_convergence",
+      "BryantVerification.Symmetry.steady_cylinder_limit",
+      "BryantVerification.Symmetry.steady_scaled_distance_tendsto",
+      "BryantVerification.Symmetry.avr_lower_of_far_balls",
+      "BryantVerification.Symmetry.ratio_of_scaled_unit_ball",
+      "BryantVerification.Symmetry.steadyPointed_ricci_nonneg",
+      "BryantVerification.Symmetry.steadyPointed_complete",
+      "BryantVerification.Symmetry.steadyPointed_avr_eq_zero",
+      "BryantVerification.Symmetry.steady_conditional_cylinder_limit",
+      "BryantVerification.Symmetry.steady_normalized_subsequence_limit",
+      "BryantVerification.Symmetry.steady_diffeomorph_euclidean",
+      "BryantVerification.Symmetry.steady_hasPositiveSectionalCurvature",
+      "BryantVerification.Symmetry.steady_three_kappa",
+      "BryantVerification.Symmetry.steady_curvatureOperatorRank_eq_three",
+      "BryantVerification.Symmetry.steady_leastCurvatureOperatorEigenvalue_pos",
+      "BryantVerification.Symmetry.steady_curvatureOperator_positive",
+      "BryantVerification.Symmetry.steady_ricci_positive",
+      "BryantVerification.Symmetry.steady_ricciTensor_positive",
+      "BryantVerification.Symmetry.steady_sectional_positive",
+      "BryantVerification.Symmetry.steady_symmetry_bootstrap",
+      "BryantVerification.Symmetry.paperPotential_lie_metric",
+      "BryantVerification.Symmetry.mfderiv_zero_of_gradient_zero",
+      "BryantVerification.Symmetry.positive_hessian_strict_minimum",
+      "BryantVerification.Symmetry.positive_hessian_critical_unique",
+      "BryantVerification.Symmetry.paperPotential_mfderiv_zero_of_grad_zero",
+      "BryantVerification.Symmetry.steady_unique_potential_minimum",
+      "BryantVerification.PotentialTopology.exists_positive_minimum_chart",
+      "BryantVerification.PotentialTopology.proper_unique_minimum_small_sublevel",
+      "BryantVerification.PotentialTopology.positive_hessian_nondegenerate",
+      "BryantVerification.Symmetry.steady_paperPotential_hessian_positive",
+      "BryantVerification.Symmetry.steady_gradient_bounded",
+      "BryantVerification.Symmetry.steady_grad_zero_of_scalar_localMax",
+      "BryantVerification.EternalFlow.EternalRicciFlow.phi_edist_bound",
+      "BryantVerification.EternalFlow.EternalRicciFlow.scalar_eq_initial_phi",
+      "BryantVerification.Symmetry.steady_nonempty_regular_potential_level_sphere",
+      "BryantVerification.EternalFlow.EternalRicciFlow.potential_hasDerivAt",
+      "BryantVerification.Symmetry.steady_potential_sublevel_compact",
+      "BryantVerification.Symmetry.steady_potential_tendsto_cocompact_atTop",
+      "BryantVerification.Symmetry.steady_potential_isProperMap",
+      "BryantVerification.Symmetry.steady_no_escaping_scalar_lower_bound",
+      "BryantVerification.Symmetry.steady_scalar_decay",
+      "BryantVerification.Symmetry.steady_scalar_tendsto_zero_of_escape",
+      "BryantVerification.Symmetry.steady_exists_scalar_maximizer_and_critical",
+      "BryantVerification.Symmetry.normalized_cylinder_scalar",
+      "BryantVerification.Symmetry.steady_three_gradient_bounded",
+      "BryantVerification.Symmetry.steady_normalized_shift_edist_le",
+      "BryantVerification.PotentialTopology.sphere_scale_homeomorph",
+      "BryantVerification.PotentialTopology.exists_small_spherical_level",
+      "BryantVerification.PotentialTopology.ordered_regular_level_homeomorph",
+      "BryantVerification.PotentialTopology.regular_level_homeomorph",
+      "BryantVerification.Symmetry.steady_spherical_potential_levels",
+      "BryantVerification.Symmetry.steady_potential_geometry",
+      "BryantVerification.CylinderGradient.unitCylinderMetric_eq_cylinderMetric",
+      "BryantVerification.CylinderGradient.unitCylinder_ricci_quad",
+      "BryantVerification.CylinderGradient.restrictedUnitCylinder_ricci_quad",
+      "BryantVerification.CylinderGradient.restrictedUnitCylinder_ricci_nonneg",
+      "BryantVerification.CylinderGradient.restrictedUnitCylinder_axis_distance",
+      "BryantVerification.CylinderGradient.signed_axis_algebra",
+      "BryantVerification.Symmetry.steady_level_relative_roundness",
+      "BryantVerification.Symmetry.threePaperPotential",
+      "BryantVerification.Symmetry.threePaperPotential_gradient",
+      "BryantVerification.Symmetry.steady_uniform_spatial_necks",
+      "BryantVerification.Symmetry.steady_cylindrical_gradient_estimate",
+      "BryantVerification.Symmetry.paperPotential_gradient",
+      "BryantVerification.Symmetry.steady_scalar_small_on_high_potential",
+      "BryantVerification.Symmetry.steady_potential_gradient_energy",
+      "BryantVerification.Symmetry.steady_cov_gradient_quad_bound",
+      "BryantVerification.Symmetry.curvatureNormalizedPotentialGradient",
+      "BryantVerification.Symmetry.curvatureNormalizedPotentialGradient_energy",
+      "BryantVerification.Symmetry.steady_curvatureNormalizedPotentialGradient_quad_bound",
+      "BryantVerification.Symmetry.steady_normalized_gradient_small_Ricci",
+      "BryantVerification.LevelGeometry.level_secondFundamentalForm_formula",
+      "BryantVerification.LevelGeometry.level_gauss_equation",
+      "BryantVerification.LevelGeometry.deriv2_comp_hess_acceleration",
+      "BryantVerification.LevelGeometry.level_secondFundamentalForm_gradient_diagonal",
+      "BryantVerification.LevelGeometry.level_secondFundamentalForm_gradient",
+      "BryantVerification.Symmetry.steady_level_curvature_roundness",
+      "BryantVerification.LevelGeometry.range_eq_kernel_of_codim_one",
+      "BryantVerification.LevelGeometry.level_kernel_is_tangent_range",
+      "BryantVerification.CylinderGradient.restrictedUnitCylinder_ricci_le",
+      "BryantVerification.CylinderGradient.restrictedUnitCylinder_scalar_le",
+      "BryantVerification.CylinderGradient.neck_scalar_upper",
+      "BryantVerification.CylinderGradient.neck_gradient_axis_estimate",
+      "BryantVerification.CylinderGradient.unitCylinder_axis_inner",
+      "BryantVerification.CylinderGradient.orient_axis_estimate",
+      "BryantVerification.CylinderGradient.neckPotentialGradient_axis_continuous",
+      "BryantVerification.CylinderGradient.neck_gradient_oriented_estimate",
+      "BryantVerification.LevelGeometry.level_inclusion_mfderiv_injective",
+      "BryantVerification.LevelGeometry.regularLevelMetric",
+      "BryantVerification.LevelGeometry.regularLevelMetric_inner",
+      "BryantVerification.Symmetry.steady_ricci_quad_bounds",
+      "BryantVerification.Symmetry.steady_ricci_orthonormal_det_bound",
+      "BryantVerification.LevelGeometry.gauss_roundness_algebra",
+      "BryantVerification.EternalFlow.EternalRicciFlow.scalar_hasDerivAt_initial",
+      "BryantVerification.Symmetry.r17Three_gradient",
+      "BryantVerification.Symmetry.steady_scalar_time_control",
+      "BryantVerification.CylinderGradient.neck_localDiffeomorph",
+      "BryantVerification.CylinderGradient.neck_metric_eq",
+      "BryantVerification.CylinderGradient.neckPotentialGradient",
+      "BryantVerification.CylinderGradient.neckPotentialGradient_transport",
+      "BryantVerification.CylinderGradient.neckPotentialGradient_energy",
+      "BryantVerification.CylinderGradient.neckPotentialGradient_ricci",
+      "BryantVerification.CylinderGradient.neck_scalar",
+      "BryantVerification.LevelGeometry.scalar_trace_three",
+      "BryantVerification.LevelGeometry.tangent_plane_sectional_formula",
+      "BryantVerification.Symmetry.steady_escape_of_potential_tendsto",
+      "BryantVerification.Symmetry.steady_uniform_necks_on_high_potential"
+    ],
+    "pass": true,
+    "mode": "official Lean.Environment.replay into mkEmptyEnvironment (Lean 4.33.1)",
+    "independent_kernel_implementation": false,
+    "elapsed_milliseconds": 753328,
+    "declarations": 130787,
+    "all_selected_declarations_present": true
+  },
+  "negative_controls": 112,
+  "positive_controls": 19,
+  "r11_through_r22_preserved": true,
+  "active_own_jobs": 0,
+  "commits_or_push": false,
+  "whole_import_closure_replayed": false,
+  "independent_kernel_implementation": false,
+  "full_offline_distribution": false,
+  "next_unproved_mathematical_step": "Higher gradient jets and global normalized level-metric roundness; then approximate Killing fields, weighted vector solver, tensor kernel span(Ric), exact global O(3).",
+  "archive": {
+    "file": "R23_SOURCE_AND_EVIDENCE.zip",
+    "bytes": 31227491,
+    "sha256": "ec6a10bcfc7e813f096f756afaf5d682fc70013e2e776678bfce96c625961e3b"
+  },
+  "artifacts": [
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "sha256": "9ac437d8bdccd19fbcdebdb794e27ed461b80d0687758f1479d84ab4d7d1c9c9"
+    },
+    {
+      "path": "BUILD_ORDER.json",
+      "sha256": "c7f5055e9425d96e596948b3b9d94f4c5245c4ee842160d36c0f42208985cc87"
+    },
+    {
+      "path": "DECLARATIONS.json",
+      "sha256": "bebd7808b7bb79f0b4c0a4756ebc5fcc1e23c2b0b706d205576f9a8f5bbfa276"
+    },
+    {
+      "path": "CONTROLS.json",
+      "sha256": "01a5d80127af2d5d44b5c037c9db84575c69df18eb43ba129bfbdd8b69bf0a9a"
+    },
+    {
+      "path": "DEPENDENCIES.json",
+      "sha256": "371ad20ae75936c60b3566f7340f8374dddc722625e6b76c85d6ec480d180204"
+    },
+    {
+      "path": "LOCAL_VERIFICATION.json",
+      "sha256": "5b6b47029e049afaa43fc97aa5f4e8bbf1ca7bb4a368e24d282d449682c3b28a"
+    },
+    {
+      "path": "R23_ARCHIVE.json",
+      "sha256": "7fe4da9d56beff3264fddf6830ee4a22ebe20b18b5571eed3b92350197ba01c5"
+    },
+    {
+      "path": "BUNDLE_MANIFEST.json",
+      "sha256": "4aee412d2a6d98f305e1db3494ed547cda1dafa41f890ffb71d3b068745cd4d3"
+    },
+    {
+      "path": "README.txt",
+      "sha256": "30b65632b98b31f88c8ef33f73d0379adc77c6cd765e51c5ef5309cddd7bd534"
+    },
+    {
+      "path": "STAGE_CONFIGURATION.json",
+      "sha256": "95a75b7846142b436415b95400f67ca3ce2870953980e5ae6327107adfec1104"
+    },
+    {
+      "path": "clean-a1/R23_NATIVE_RECEIPT.json",
+      "sha256": "e86c9cad7b444219398de62c9f9e651e861d67705123325bc06007b65084c438"
+    },
+    {
+      "path": "clean-a1/CLEAN_BUILD.json",
+      "sha256": "19dd00c27bda3e8cf06efb5319dac97fcc229cce983d74e85aea4c6eee48b3c1"
+    },
+    {
+      "path": "clean-a1/AXIOM_AUDIT.json",
+      "sha256": "cf92486846aaf23643a13cfb967c27c7aa83dc0b1662c3db2b406a0106d8f95f"
+    },
+    {
+      "path": "clean-a1/DEPENDENCY_AUDIT.json",
+      "sha256": "3d5b463c29cf2ac8f4f6e785acecb79a6d2aa96fa4835b8488d90c40ce234b28"
+    },
+    {
+      "path": "clean-a1/DEPENDENCY_OBJECTS.json",
+      "sha256": "7b64937be137ba357521baf86ce8700857537c5cc2580b9c767671655a199db1"
+    },
+    {
+      "path": "clean-a1/FRESH_PROOF_REPLAY.json",
+      "sha256": "83c702f4daaf165e843cf9a27e2a8e47039a87ee52d31bd4a620b30b530cc2fe"
+    },
+    {
+      "path": "clean-a1/CONTROLS_RECEIPT.json",
+      "sha256": "ae6f6735d6a2e9f47fee298ccaab882397c50f98e2a3081a3ab83029a08a0832"
+    },
+    {
+      "path": "clean-a1/upstream/UPSTREAM_OVERLAY.json",
+      "sha256": "149be62231b93ec15145cd87e0d34255cff80c1d89826c0c85773f6ff2330d78"
+    },
+    {
+      "path": "evidence/BASELINE_PRESERVATION_LOCAL.json",
+      "sha256": "898c02c4acc69e64213302d98f2945e80efe30d5568bdb27f71bdfc785ac7a87"
+    },
+    {
+      "path": "evidence/BASELINE_PRESERVATION_NATIVE.json",
+      "sha256": "e764fa566be22f3e07dbca369f280987c8354ee6920a1f5ecf15366a3e480425"
+    },
+    {
+      "path": "evidence/MATHEMATICAL_REVIEW_RU.txt",
+      "sha256": "5ffd6dc671b3e145fded033ffe733ccb607d0abdb0ba0685a2ccc62c6db0e6aa"
+    },
+    {
+      "path": "evidence/NEXT_STEP_RU.txt",
+      "sha256": "7533cb64ee585b1ba31ac231092461e831df4a916ea75b2964c7b4d0bade22a4"
+    },
+    {
+      "path": "evidence/CLEANUP.json",
+      "sha256": "1e3b5d5f263e811e543859d4fb3db7a7ad05a88e2eb79c357c95b773967cb2d5"
+    },
+    {
+      "path": "evidence/DEPENDENCY_REVIEW.json",
+      "sha256": "af7e657a9f12a73f28ac12da0167cad3f6ca1e33d7aaa69b671835a474c9e298"
+    },
+    {
+      "path": "program/PROGRAM.json",
+      "sha256": "3ba8c9f8f1d7fe4b5fd4f673ba4a671d3ea51713a2a716e90dd2ad6100167ef3"
+    },
+    {
+      "path": "program/PROGRAM_RU.txt",
+      "sha256": "d529b7a90e19f711ad4adb93eff86bc2bd3d1d987c76cbc804a1ad332e136e00"
+    },
+    {
+      "path": "prerequisites/R22_ACCEPTANCE.json",
+      "sha256": "60b8d4487fd97a48307083d5ac1559a91a8f825f20add8c1225b8683cb8f18ad"
+    }
+  ]
+}

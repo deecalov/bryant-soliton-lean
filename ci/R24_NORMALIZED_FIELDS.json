@@ -1,0 +1,318 @@
+{
+  "schema": "r24-normalized-fields-development-v1",
+  "pass": true,
+  "r24_complete": false,
+  "global_approximate_rotations_proved": false,
+  "global_correctors_proved": false,
+  "actual_uniform_quotient_estimate_proved": false,
+  "general_intertwiner_proved": false,
+  "compact_vector_dirichlet_existence_proved": false,
+  "whole_stage_cold_build": false,
+  "new_cold_modules": 12,
+  "byte_matched_parent_modules": 379,
+  "additional_pinned_native_cold_modules": [
+    {
+      "module": "DifferentialGeometry.Geometry.Connection.Laplacian.Scaling",
+      "source_sha256": "bf2f9a885be11db01cf78b0bed1cbec646b12e34aff416999316c9718efe29ec",
+      "olean_sha256": "7fc564c198c6fe4db4e63e992751d5f04598d3908d4f2e571faf5ac18e8dcbc5",
+      "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+    },
+    {
+      "module": "DifferentialGeometry.Geometry.Connection.Laplacian.Musical",
+      "source_sha256": "2c99eb387337c0c84ab40479f3899e3fb9d13d0b59fc1eeb417092a84a8d5972",
+      "olean_sha256": "496777efab338c76af06514282ba752a7f847d1e04c4d737dce6ee64cca6f947",
+      "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+    }
+  ],
+  "integrated_modules": 391,
+  "negative_controls": 5,
+  "official_empty_environment_replay": true,
+  "independent_kernel": false,
+  "kernel_roots": 4153,
+  "replayed_declarations": 139428,
+  "axioms": [
+    "Quot.sound",
+    "Classical.choice",
+    "propext"
+  ],
+  "inputs_sha256": "218beb170d4ae1a23b4ee87025cf4e5e96d859204cc377080255a09552bd9c50",
+  "proof_audit_sha256": "d45e2231de7dab095766a014c086ce4e726a4484dac7360bfec90a770f696771",
+  "checks_sha256": "fabf9a7225392573e409b397d657cdfc082c72a8f638111d97f13f42b6f05fe3",
+  "parent_unchanged": true,
+  "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+  "actual_normalized_fields_constructed": true,
+  "source_operator_covariance_proved": true,
+  "actual_normalized_vector_pde_proved": true,
+  "actual_axial_bracket_identity_proved": true,
+  "actual_generator_covariant_identity_proved": true,
+  "exact_cylinder_scale_contraction_proved": true,
+  "whole_level_deviation_transfer_conditional_on_uniform_limit": true,
+  "normalized_field_compactness_proved": false,
+  "axial_invariance_of_soliton_blowdown_proved": false,
+  "time_potential_scale_matching_proved": false,
+  "geometric_scale_improvement_proved": false,
+  "user_objective_complete": false,
+  "larger_r24_objective_complete": false,
+  "code_commit": "6bf1c3b29ca25295f43ef90d0d54e9d0afda902e",
+  "proof_inputs": {
+    "schema": "project-proof-inputs-v1",
+    "sha256": "4351cd4deaeaa31ac13fd0cc11e715dabc13eaf3d6be4cdea7299fa3700912ad",
+    "files": 5190
+  },
+  "checkpoint_pass": true,
+  "release_pass": false,
+  "status": "normalized_field_identities_proved_compactness_open",
+  "official_proof_audit": "evidence/native/PROOF_AUDIT.json",
+  "fresh_legacy_audit": "evidence/legacy/RECEIPT.json",
+  "baseline_commit": "88ff7b985dafc7bccee4e43e37fb4fbbbaa47d3f",
+  "branch": "main",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "DifferentialGeometry": "7a48598d35109aa99d1cc678e2724c213cdf4ff3",
+  "new_modules": [
+    {
+      "module": "BryantSymmetry.DriftHeatBracket",
+      "path": "src/BryantSymmetry/DriftHeatBracket.lean",
+      "origin": "r24-normalized-fields-20261108",
+      "sha256": "7af91759538f7a26cde3fe7a9a5367371934bd16b13fc9f6c5d5a30b04f3fd09"
+    },
+    {
+      "module": "BryantSymmetry.VectorPullbackGeometry",
+      "path": "src/BryantSymmetry/VectorPullbackGeometry.lean",
+      "origin": "r24-normalized-fields-20261108",
+      "sha256": "cd93778867d388294319569056651883cf6926a15177ea93532d37ff4ed1e557"
+    },
+    {
+      "module": "BryantSymmetry.VectorPullbackLaplacian",
+      "path": "src/BryantSymmetry/VectorPullbackLaplacian.lean",
+      "origin": "r24-normalized-fields-20261108",
+      "sha256": "b699e6b45ccaa38b1a511706c70fec1af45142a9b8875950b420acf976861764"
+    },
+    {
+      "module": "BryantSymmetry.VectorHeatNaturality",
+      "path": "src/BryantSymmetry/VectorHeatNaturality.lean",
+      "origin": "r24-normalized-fields-20261108",
+      "sha256": "c19dce80ea502dd402a1bdb378afd8fbf229832d0cf110ce347bccfefa102720"
+    },
+    {
+      "module": "BryantSymmetry.SolitonNormalizedFields",
+      "path": "src/BryantSymmetry/SolitonNormalizedFields.lean",
+      "origin": "r24-normalized-fields-20261108",
+      "sha256": "56fd8ab7841637f98e445e6b4822d74ab2dbceea966933486a5549560f4c1419"
+    },
+    {
+      "module": "BryantSymmetry.SolitonPotentialWindows",
+      "path": "src/BryantSymmetry/SolitonPotentialWindows.lean",
+      "origin": "r24-normalized-fields-20261108",
+      "sha256": "e0ea537f0882e0c7278974fc650710c8fc820b4ded14c524e3a0afd024a13b14"
+    },
+    {
+      "module": "BryantSymmetry.FlowVectorRegularity",
+      "path": "src/BryantSymmetry/FlowVectorRegularity.lean",
+      "origin": "r24-normalized-fields-20261108",
+      "sha256": "c163d5e5fa31c72b051cc538282e0f42f831c27fe5ee29f07f4d193c87e6ac52"
+    },
+    {
+      "module": "BryantSymmetry.FlowDifferentialRegularity",
+      "path": "src/BryantSymmetry/FlowDifferentialRegularity.lean",
+      "origin": "r24-normalized-fields-20261108",
+      "sha256": "f2909b703a02d4180b849c16f6a79b7c18090499ff0abf086e791caf379d9d0c"
+    },
+    {
+      "module": "BryantSymmetry.SolitonVectorEvolution",
+      "path": "src/BryantSymmetry/SolitonVectorEvolution.lean",
+      "origin": "r24-normalized-fields-20261108",
+      "sha256": "9ed821148c0f6397f4224a33331b939a902e31a9719b3ec22d451c55749cff51"
+    },
+    {
+      "module": "BryantSymmetry.SolitonAxisDefect",
+      "path": "src/BryantSymmetry/SolitonAxisDefect.lean",
+      "origin": "r24-normalized-fields-20261108",
+      "sha256": "1c93f67a62169dee4c0fa5822d108c69f1b72667a7ed8c869885f3b0030936a7"
+    },
+    {
+      "module": "BryantSymmetry.LevelVectorDeviation",
+      "path": "src/BryantSymmetry/LevelVectorDeviation.lean",
+      "origin": "r24-normalized-fields-20261108",
+      "sha256": "cb866da1339fca316ed80a4c32db0c1058605d5f0252fc4266ba1dd82f8fdf60"
+    },
+    {
+      "module": "BryantSymmetry.CylinderScaleContraction",
+      "path": "src/BryantSymmetry/CylinderScaleContraction.lean",
+      "origin": "r24-normalized-fields-20261108",
+      "sha256": "12dbc2b52dd3639b6db35721d8e71ca9196b37d68c75feaecae126eab61418cd"
+    }
+  ],
+  "public_declarations_by_kind": {
+    "theorem": 41,
+    "def": 10,
+    "abbrev": 1
+  },
+  "additional_axioms_or_changes_to_soliton_input": false,
+  "open_obligations": [
+    "Derive uniform interior regularity of the actual vector system from C0 field/source bounds, extract fields and pass the PDE.",
+    "Derive axial invariance of the actual limit, using the proved axial identity and convergence of actual generators.",
+    "Identify curvature, time and potential scales and obtain the actual geometric scale improvement.",
+    "Compact Dirichlet existence, global correctors, approximate rotations, tensor rigidity and the original classification."
+  ],
+  "primary_verification": {
+    "schema": "r24-normalized-fields-checkpoint-v1",
+    "pass": true,
+    "r24_complete": false,
+    "global_approximate_rotations_proved": false,
+    "global_correctors_proved": false,
+    "actual_uniform_quotient_estimate_proved": false,
+    "general_intertwiner_proved": false,
+    "compact_vector_dirichlet_existence_proved": false,
+    "whole_stage_cold_build": false,
+    "new_cold_modules": 12,
+    "byte_matched_parent_modules": 379,
+    "additional_pinned_native_cold_modules": [
+      {
+        "module": "DifferentialGeometry.Geometry.Connection.Laplacian.Scaling",
+        "source_sha256": "bf2f9a885be11db01cf78b0bed1cbec646b12e34aff416999316c9718efe29ec",
+        "olean_sha256": "7fc564c198c6fe4db4e63e992751d5f04598d3908d4f2e571faf5ac18e8dcbc5",
+        "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+      },
+      {
+        "module": "DifferentialGeometry.Geometry.Connection.Laplacian.Musical",
+        "source_sha256": "2c99eb387337c0c84ab40479f3899e3fb9d13d0b59fc1eeb417092a84a8d5972",
+        "olean_sha256": "496777efab338c76af06514282ba752a7f847d1e04c4d737dce6ee64cca6f947",
+        "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+      }
+    ],
+    "integrated_modules": 391,
+    "negative_controls": 5,
+    "official_empty_environment_replay": true,
+    "independent_kernel": false,
+    "kernel_roots": 4153,
+    "replayed_declarations": 139428,
+    "axioms": [
+      "Quot.sound",
+      "Classical.choice",
+      "propext"
+    ],
+    "inputs_sha256": "218beb170d4ae1a23b4ee87025cf4e5e96d859204cc377080255a09552bd9c50",
+    "proof_audit_sha256": "d45e2231de7dab095766a014c086ce4e726a4484dac7360bfec90a770f696771",
+    "checks_sha256": "fabf9a7225392573e409b397d657cdfc082c72a8f638111d97f13f42b6f05fe3",
+    "parent_unchanged": true,
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "actual_normalized_fields_constructed": true,
+    "source_operator_covariance_proved": true,
+    "actual_normalized_vector_pde_proved": true,
+    "actual_axial_bracket_identity_proved": true,
+    "actual_generator_covariant_identity_proved": true,
+    "exact_cylinder_scale_contraction_proved": true,
+    "whole_level_deviation_transfer_conditional_on_uniform_limit": true,
+    "normalized_field_compactness_proved": false,
+    "axial_invariance_of_soliton_blowdown_proved": false,
+    "time_potential_scale_matching_proved": false,
+    "geometric_scale_improvement_proved": false,
+    "user_objective_complete": false,
+    "larger_r24_objective_complete": false,
+    "receipt_sha256": "32281841a023e87ffd3bd650666f5b5196beffc01beacf9e6422402af8c490af",
+    "native_checks_sha256": "b176b075f5d63de5c89fdfa2c3618e57f4209b29c39a307837243281e9e220bf",
+    "replay_milliseconds": 897379,
+    "elapsed_milliseconds": 1297301
+  },
+  "legacy_verification": {
+    "pass": true,
+    "proof_inputs": {
+      "schema": "project-proof-inputs-v1",
+      "sha256": "4351cd4deaeaa31ac13fd0cc11e715dabc13eaf3d6be4cdea7299fa3700912ad",
+      "files": 5190
+    },
+    "legacy_sources_unchanged": true,
+    "reused_legacy_objects": true,
+    "axiom_claims": 1278,
+    "negative_summary": {
+      "controls": 157,
+      "expect_error": 155,
+      "expect_ok": 2,
+      "pass": 157,
+      "fail": 0,
+      "invalid": 0,
+      "abort": 0,
+      "baselines": 91,
+      "baselines_pass": 91
+    },
+    "runtime": "Lean (version 4.34.0-rc1, x86_64-unknown-linux-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+    "axiom_receipt_sha256": "474d73e796e70fe7e208140d0d6deb9f2c821d41f4fbb776fcf914073a2511d7",
+    "negative_receipt_sha256": "34db231a930b4bf46beeafcdd3539f7274addf1be9c04515bc1bc1fec0f4e2a5"
+  },
+  "second_host_calculation": {
+    "pass_value": true,
+    "model_only": true,
+    "general_theorem_proved": false,
+    "metric": "cigar x R; exact nonconstant inverse differential",
+    "checks": {
+      "steady-00": true,
+      "steady-01": true,
+      "steady-02": true,
+      "steady-10": true,
+      "steady-11": true,
+      "steady-12": true,
+      "steady-20": true,
+      "steady-21": true,
+      "steady-22": true,
+      "drift-heat-bracket-0": true,
+      "drift-heat-bracket-1": true,
+      "drift-heat-bracket-2": true,
+      "actual-normalized-pde-0": true,
+      "inverse-differential-time-0": true,
+      "actual-axis-bracket-0": true,
+      "actual-normalized-pde-1": true,
+      "inverse-differential-time-1": true,
+      "actual-axis-bracket-1": true,
+      "actual-normalized-pde-2": true,
+      "inverse-differential-time-2": true,
+      "actual-axis-bracket-2": true,
+      "actual-axis-covariant-00": true,
+      "actual-axis-covariant-01": true,
+      "actual-axis-covariant-02": true,
+      "actual-axis-covariant-10": true,
+      "actual-axis-covariant-11": true,
+      "actual-axis-covariant-12": true,
+      "actual-axis-covariant-20": true,
+      "actual-axis-covariant-21": true,
+      "actual-axis-covariant-22": true,
+      "actual-vector-norm": true,
+      "actual-source-norm": true,
+      "c0-source-does-not-bound-third-derivative": true
+    },
+    "mutations_rejected": {
+      "wrong-source-sign": "-172/9",
+      "wrong-axial-scale": "1/6",
+      "wrong-generator-factor": "-576/157"
+    },
+    "regularity_observation": "u_n=sin(nx)/n^(5/2), source sup=n^(-1/2), abs third derivative at zero=sqrt(n); no uniform C-infinity inference",
+    "host": "DESKTOP-9CSTM9U",
+    "python": "3.12.8",
+    "sympy": "1.14.0",
+    "source_sha256": "caaa01cfbb4574f018b691a5e7e3b3db40a497c91abfa3ac9d1f6153d0386fa9",
+    "seconds": 1.531,
+    "pass": true,
+    "fresh_rerun": true,
+    "exact_source_bytes_executed": true,
+    "mcp": "gpu2-ssh",
+    "execution_id": "367d2d24-490e-416d-b511-0f58142cce70"
+  },
+  "infrastructure_tests": {
+    "host": "Windows",
+    "pass": true,
+    "tests": 32
+  },
+  "production_operations_performed": false,
+  "earlier_acceptance_receipts_relabelled": false,
+  "checkpoint_archive": {
+    "path": ".lake/r24-normalized-fields/R24_NORMALIZED_FIELDS.zip",
+    "sha256": "23000accb7cd1ffed4b769de1c784c5ed9bb1080fb2c5592cd48c953e0d4de62",
+    "bytes": 3380974,
+    "files": 742,
+    "full_R24_acceptance": false,
+    "whole_stage_cold_build": false
+  },
+  "finished_utc": "2026-11-08T01:17:38.050030+00:00"
+}

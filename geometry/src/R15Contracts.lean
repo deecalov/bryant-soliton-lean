@@ -1,0 +1,113 @@
+import BryantEternalFlow
+set_option pp.fullNames true
+
+#check @BryantVerification.EternalFlow.EternalRicciFlow.complete
+#check @BryantVerification.EternalFlow.ordinary_rotational_eternal_ricciFlow
+#check @BryantVerification.EternalFlow.EternalRicciFlow
+#check @BryantVerification.EternalFlow.EternalRicciFlow.phi_generator
+#check @BryantVerification.EternalFlow.EternalRicciFlow.equation
+#check @BryantVerification.EternalFlow.EternalRicciFlow.metric_pullback
+#check @DifferentialGeometry.Geometry.gradientRicciSoliton_exists_globalIntegralCurve_potential
+#check @DifferentialGeometry.Geometry.gradientRicciSoliton_potential_gradient_linear_growth
+#check @DifferentialGeometry.PDE.RicciFlow.Soliton.canonicalFlowMap_diffeomorph
+#check @DifferentialGeometry.PDE.RicciFlow.Soliton.canonicalFlowMap_contMDiffAt
+#check @DifferentialGeometry.PDE.RicciFlow.Soliton.canonicalMetricFamily_ricciFlow
+#check @DifferentialGeometry.PDE.RicciFlow.Soliton.canonicalMetricFamily_complete
+#check @DifferentialGeometry.PDE.RicciFlow.Soliton.canonicalSolutionOn_isSolutionOn
+#check @DifferentialGeometry.PDE.RicciFlow.Soliton.canonicalSolutionOn_complete
+
+#print axioms BryantVerification.UpstreamAdapter.smoothMetric
+#print axioms BryantVerification.UpstreamAdapter.smoothMetric_inner
+#print axioms BryantVerification.UpstreamAdapter.Model
+#print axioms BryantVerification.UpstreamAdapter.modelIndexEquiv
+#print axioms BryantVerification.UpstreamAdapter.upstreamBasis
+#print axioms BryantVerification.UpstreamAdapter.basisConjugacy
+#print axioms BryantVerification.UpstreamAdapter.basisConjugacy_single
+#print axioms BryantVerification.UpstreamAdapter.basisDiffeomorph
+#print axioms BryantVerification.UpstreamAdapter.model
+#print axioms BryantVerification.UpstreamAdapter.upstreamBasis_apply
+#print axioms BryantVerification.UpstreamAdapter.basisDiffeomorph_mfderiv
+#print axioms BryantVerification.UpstreamAdapter.basisDiffeomorph_symm_mfderiv
+#print axioms BryantVerification.UpstreamAdapter.coordinateMetric
+#print axioms BryantVerification.UpstreamAdapter.conjugatedMetric
+#print axioms BryantVerification.UpstreamAdapter.conjugatedMetric_inner
+#print axioms BryantVerification.UpstreamAdapter.model_chartBasisVec
+#print axioms BryantVerification.UpstreamAdapter.conjugated_chartGram
+#print axioms BryantVerification.UpstreamAdapter.pderiv_comp_basisConjugacy
+#print axioms BryantVerification.UpstreamAdapter.conjugated_gramMatrix
+#print axioms BryantVerification.UpstreamAdapter.conjugated_invGram
+#print axioms BryantVerification.UpstreamAdapter.model_chartGram_contDiff
+#print axioms BryantVerification.UpstreamAdapter.conjugated_partialGram
+#print axioms BryantVerification.UpstreamAdapter.coordinateMetric_symm
+#print axioms BryantVerification.UpstreamAdapter.conjugated_christoffel
+#print axioms BryantVerification.UpstreamAdapter.model_christoffel_contDiff
+#print axioms BryantVerification.UpstreamAdapter.conjugated_partialChristoffel
+#print axioms BryantVerification.UpstreamAdapter.conjugated_riemann
+#print axioms BryantVerification.UpstreamAdapter.conjugated_chartRicci
+#print axioms BryantVerification.UpstreamAdapter.conjugated_ricci_basis
+#print axioms BryantVerification.UpstreamAdapter.pullback_conjugatedMetric
+#print axioms BryantVerification.UpstreamAdapter.ricciTensor_coordinate
+#print axioms BryantVerification.UpstreamAdapter.conjugatedPotential
+#print axioms BryantVerification.UpstreamAdapter.conjugatedPotential_apply
+#print axioms BryantVerification.UpstreamAdapter.smoothPotential_contDiff
+#print axioms BryantVerification.UpstreamAdapter.conjugated_partialPotential
+#print axioms BryantVerification.UpstreamAdapter.conjugated_secondPartialPotential
+#print axioms BryantVerification.UpstreamAdapter.model_scalarOnE
+#print axioms BryantVerification.UpstreamAdapter.conjugated_chartHessian
+#print axioms BryantVerification.UpstreamAdapter.conjugated_hessian_basis
+#print axioms BryantVerification.UpstreamAdapter.pullback_conjugatedPotential
+#print axioms BryantVerification.UpstreamAdapter.hessFun_coordinate
+#print axioms BryantVerification.UpstreamAdapter.coordinate_steady_to_intrinsic
+#print axioms BryantVerification.UpstreamAdapter.metricRicciAt_coordinate
+#print axioms BryantVerification.UpstreamAdapter.hessianSec_coordinate
+#print axioms BryantVerification.UpstreamAdapter.intrinsic_steady_tensor_equation
+#print axioms BryantVerification.UpstreamAdapter.coordinateMetric_pullback
+#print axioms BryantVerification.UpstreamAdapter.diffeomorph_normalDifferential_injective
+#print axioms BryantVerification.UpstreamAdapter.ricciTensor_normalCoordinates
+#print axioms BryantVerification.UpstreamAdapter.hessFun_normalCoordinates
+#print axioms BryantVerification.UpstreamAdapter.ordinary_steady_with_global_chart
+#print axioms BryantVerification.UpstreamAdapter.ordinary_rotational_steady_adapter
+#print axioms BryantVerification.UpstreamAdapter.ordinary_rotational_steady_tensor_equation
+#print axioms BryantVerification.CartesianChart.coefficientData_norm_deriv
+#print axioms BryantVerification.curvature_coefficients_of_radial_profile
+#print axioms BryantVerification.EternalFlow.smoothMetric_edist
+#print axioms BryantVerification.EternalFlow.smoothMetric_complete
+#print axioms BryantVerification.EternalFlow.eternalTime
+#print axioms BryantVerification.EternalFlow.EternalRicciFlow
+#print axioms BryantVerification.EternalFlow.steady_time
+#print axioms BryantVerification.EternalFlow.steadyPhi
+#print axioms BryantVerification.EternalFlow.steadyMetric
+#print axioms BryantVerification.EternalFlow.steadyPhi_apply
+#print axioms BryantVerification.EternalFlow.steadyPhi_zero
+#print axioms BryantVerification.EternalFlow.steadyPhi_symm
+#print axioms BryantVerification.EternalFlow.steadyPhi_add
+#print axioms BryantVerification.EternalFlow.steadyPhi_smooth
+#print axioms BryantVerification.EternalFlow.steadyPhi_generator
+#print axioms BryantVerification.EternalFlow.steadyMetric_pullback
+#print axioms BryantVerification.EternalFlow.steadyMetric_equation
+#print axioms BryantVerification.EternalFlow.steadyMetric_zero
+#print axioms BryantVerification.EternalFlow.steadyEternalRicciFlow
+#print axioms BryantVerification.EternalFlow.sigmaCompact_of_global_chart
+#print axioms BryantVerification.EternalFlow.ordinary_rotational_eternal_ricciFlow
+#print axioms BryantVerification.EternalFlow.EternalRicciFlow.mk
+#print axioms BryantVerification.EternalFlow.EternalRicciFlow.solution
+#print axioms BryantVerification.EternalFlow.EternalRicciFlow.isSolution
+#print axioms BryantVerification.EternalFlow.EternalRicciFlow.initial
+#print axioms BryantVerification.EternalFlow.EternalRicciFlow.phi
+#print axioms BryantVerification.EternalFlow.EternalRicciFlow.phi_zero
+#print axioms BryantVerification.EternalFlow.EternalRicciFlow.phi_add
+#print axioms BryantVerification.EternalFlow.EternalRicciFlow.phi_symm
+#print axioms BryantVerification.EternalFlow.EternalRicciFlow.phi_smooth
+#print axioms BryantVerification.EternalFlow.EternalRicciFlow.phi_generator
+#print axioms BryantVerification.EternalFlow.EternalRicciFlow.metric_pullback
+#print axioms BryantVerification.EternalFlow.EternalRicciFlow.equation
+#print axioms BryantVerification.EternalFlow.EternalRicciFlow.sigmaCompact
+#print axioms BryantVerification.EternalFlow.EternalRicciFlow.complete
+#print axioms DifferentialGeometry.Geometry.gradientRicciSoliton_exists_globalIntegralCurve_potential
+#print axioms DifferentialGeometry.Geometry.gradientRicciSoliton_potential_gradient_linear_growth
+#print axioms DifferentialGeometry.PDE.RicciFlow.Soliton.canonicalFlowMap_diffeomorph
+#print axioms DifferentialGeometry.PDE.RicciFlow.Soliton.canonicalFlowMap_contMDiffAt
+#print axioms DifferentialGeometry.PDE.RicciFlow.Soliton.canonicalMetricFamily_ricciFlow
+#print axioms DifferentialGeometry.PDE.RicciFlow.Soliton.canonicalMetricFamily_complete
+#print axioms DifferentialGeometry.PDE.RicciFlow.Soliton.canonicalSolutionOn_isSolutionOn
+#print axioms DifferentialGeometry.PDE.RicciFlow.Soliton.canonicalSolutionOn_complete

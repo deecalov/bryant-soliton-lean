@@ -1,0 +1,131 @@
+{
+  "claim": "Ric + Hess f for g = dr^2 + varphi^2 g_{S^{n-1}} equals the radial and spherical components used by BryantVerification/SolitonReduction.lean",
+  "definitions_used": [
+    "christoffel-second-kind",
+    "ricci-contraction",
+    "hessian-with-connection"
+  ],
+  "dimensions": [
+    {
+      "all_match": true,
+      "coordinates": [
+        "r",
+        "th1",
+        "th2"
+      ],
+      "diagonal_entries_matched": 3,
+      "metric_diagonal": [
+        "Integer(1)",
+        "Pow(Function('varphi')(Symbol('r', real=True)), Integer(2))",
+        "Mul(Pow(Function('varphi')(Symbol('r', real=True)), Integer(2)), Pow(sin(Symbol('th1', real=True)), Integer(2)))"
+      ],
+      "mismatches": [],
+      "n": 3,
+      "offdiagonal_entries_checked_zero": 6,
+      "radial_component": "Add(Mul(Function('varphi')(Symbol('r', real=True)), Derivative(Function('f')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(2)))), Mul(Integer(-1), Integer(2), Derivative(Function('varphi')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(2)))))",
+      "spherical_component": "Add(Mul(Function('varphi')(Symbol('r', real=True)), Derivative(Function('f')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(1))), Derivative(Function('varphi')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(1)))), Mul(Integer(-1), Function('varphi')(Symbol('r', real=True)), Derivative(Function('varphi')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(2)))), Mul(Integer(-1), Pow(Derivative(Function('varphi')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(1))), Integer(2))), Integer(1))"
+    },
+    {
+      "all_match": true,
+      "coordinates": [
+        "r",
+        "th1",
+        "th2",
+        "th3"
+      ],
+      "diagonal_entries_matched": 4,
+      "metric_diagonal": [
+        "Integer(1)",
+        "Pow(Function('varphi')(Symbol('r', real=True)), Integer(2))",
+        "Mul(Pow(Function('varphi')(Symbol('r', real=True)), Integer(2)), Pow(sin(Symbol('th1', real=True)), Integer(2)))",
+        "Mul(Pow(Function('varphi')(Symbol('r', real=True)), Integer(2)), Pow(sin(Symbol('th1', real=True)), Integer(2)), Pow(sin(Symbol('th2', real=True)), Integer(2)))"
+      ],
+      "mismatches": [],
+      "n": 4,
+      "offdiagonal_entries_checked_zero": 12,
+      "radial_component": "Add(Mul(Function('varphi')(Symbol('r', real=True)), Derivative(Function('f')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(2)))), Mul(Integer(-1), Integer(3), Derivative(Function('varphi')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(2)))))",
+      "spherical_component": "Add(Mul(Function('varphi')(Symbol('r', real=True)), Derivative(Function('f')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(1))), Derivative(Function('varphi')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(1)))), Mul(Integer(-1), Function('varphi')(Symbol('r', real=True)), Derivative(Function('varphi')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(2)))), Mul(Integer(-1), Integer(2), Pow(Derivative(Function('varphi')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(1))), Integer(2))), Integer(2))"
+    },
+    {
+      "all_match": true,
+      "coordinates": [
+        "r",
+        "th1",
+        "th2",
+        "th3",
+        "th4"
+      ],
+      "diagonal_entries_matched": 5,
+      "metric_diagonal": [
+        "Integer(1)",
+        "Pow(Function('varphi')(Symbol('r', real=True)), Integer(2))",
+        "Mul(Pow(Function('varphi')(Symbol('r', real=True)), Integer(2)), Pow(sin(Symbol('th1', real=True)), Integer(2)))",
+        "Mul(Pow(Function('varphi')(Symbol('r', real=True)), Integer(2)), Pow(sin(Symbol('th1', real=True)), Integer(2)), Pow(sin(Symbol('th2', real=True)), Integer(2)))",
+        "Mul(Pow(Function('varphi')(Symbol('r', real=True)), Integer(2)), Pow(sin(Symbol('th1', real=True)), Integer(2)), Pow(sin(Symbol('th2', real=True)), Integer(2)), Pow(sin(Symbol('th3', real=True)), Integer(2)))"
+      ],
+      "mismatches": [],
+      "n": 5,
+      "offdiagonal_entries_checked_zero": 20,
+      "radial_component": "Add(Mul(Function('varphi')(Symbol('r', real=True)), Derivative(Function('f')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(2)))), Mul(Integer(-1), Integer(4), Derivative(Function('varphi')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(2)))))",
+      "spherical_component": "Add(Mul(Function('varphi')(Symbol('r', real=True)), Derivative(Function('f')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(1))), Derivative(Function('varphi')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(1)))), Mul(Integer(-1), Function('varphi')(Symbol('r', real=True)), Derivative(Function('varphi')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(2)))), Mul(Integer(-1), Integer(3), Pow(Derivative(Function('varphi')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(1))), Integer(2))), Integer(3))"
+    },
+    {
+      "all_match": true,
+      "coordinates": [
+        "r",
+        "th1",
+        "th2",
+        "th3",
+        "th4",
+        "th5"
+      ],
+      "diagonal_entries_matched": 6,
+      "metric_diagonal": [
+        "Integer(1)",
+        "Pow(Function('varphi')(Symbol('r', real=True)), Integer(2))",
+        "Mul(Pow(Function('varphi')(Symbol('r', real=True)), Integer(2)), Pow(sin(Symbol('th1', real=True)), Integer(2)))",
+        "Mul(Pow(Function('varphi')(Symbol('r', real=True)), Integer(2)), Pow(sin(Symbol('th1', real=True)), Integer(2)), Pow(sin(Symbol('th2', real=True)), Integer(2)))",
+        "Mul(Pow(Function('varphi')(Symbol('r', real=True)), Integer(2)), Pow(sin(Symbol('th1', real=True)), Integer(2)), Pow(sin(Symbol('th2', real=True)), Integer(2)), Pow(sin(Symbol('th3', real=True)), Integer(2)))",
+        "Mul(Pow(Function('varphi')(Symbol('r', real=True)), Integer(2)), Pow(sin(Symbol('th1', real=True)), Integer(2)), Pow(sin(Symbol('th2', real=True)), Integer(2)), Pow(sin(Symbol('th3', real=True)), Integer(2)), Pow(sin(Symbol('th4', real=True)), Integer(2)))"
+      ],
+      "mismatches": [],
+      "n": 6,
+      "offdiagonal_entries_checked_zero": 30,
+      "radial_component": "Add(Mul(Function('varphi')(Symbol('r', real=True)), Derivative(Function('f')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(2)))), Mul(Integer(-1), Integer(5), Derivative(Function('varphi')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(2)))))",
+      "spherical_component": "Add(Mul(Function('varphi')(Symbol('r', real=True)), Derivative(Function('f')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(1))), Derivative(Function('varphi')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(1)))), Mul(Integer(-1), Function('varphi')(Symbol('r', real=True)), Derivative(Function('varphi')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(2)))), Mul(Integer(-1), Integer(4), Pow(Derivative(Function('varphi')(Symbol('r', real=True)), Tuple(Symbol('r', real=True), Integer(1))), Integer(2))), Integer(4))"
+    }
+  ],
+  "negative_control": {
+    "dimension": 3,
+    "mutations_rejected": [
+      {
+        "mutation": "radial: (n-1) -> (n-2)",
+        "reason": "diagonal (0,0) does not match",
+        "rejected": true
+      },
+      {
+        "mutation": "radial: sign of the varphi'' term",
+        "reason": "diagonal (0,0) does not match",
+        "rejected": true
+      },
+      {
+        "mutation": "spherical: (n-2) -> (n-1)",
+        "reason": "diagonal (1,1) does not match",
+        "rejected": true
+      },
+      {
+        "mutation": "spherical: drop the +1 (the sphere's own curvature)",
+        "reason": "diagonal (1,1) does not match",
+        "rejected": true
+      },
+      {
+        "mutation": "spherical: drop the potential term",
+        "reason": "diagonal (1,1) does not match",
+        "rejected": true
+      }
+    ]
+  },
+  "not_kernel_checked": "this Mathlib has no curvature tensor, so the identification of these formulas with Ric is external by construction",
+  "schema": "warped-soliton-reduction-audit/1",
+  "sympy_version": "1.14.0"
+}

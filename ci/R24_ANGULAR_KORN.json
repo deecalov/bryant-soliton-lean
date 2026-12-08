@@ -1,0 +1,247 @@
+{
+  "schema": "r24-angular-korn-development-v1",
+  "status": "in_progress",
+  "checkpoint_pass": true,
+  "release_pass": false,
+  "r24_complete": false,
+  "user_objective_complete": false,
+  "angular_korn_and_spectral_smoothing_complete": true,
+  "smooth_heat_output_uniform_pointwise_bound_proved": true,
+  "arbitrary_L2_smooth_representative_constructed": false,
+  "vector_cylinder_pde_splitting_proved": false,
+  "full_vector_cylinder_estimate_proved": false,
+  "geometric_scale_improvement_proved": false,
+  "compact_vector_dirichlet_existence_proved": false,
+  "global_correctors_proved": false,
+  "baseline_commit": "83318dc3da02f0b0c71064a416133fa0ec090479",
+  "code_commit": "4431c58c85bcfaf9bdd4437a780305669e919246",
+  "branch": "main",
+  "proof_inputs": {
+    "schema": "project-proof-inputs-v1",
+    "sha256": "0743b5a7b6459cfb4f4ac942962683b4b7c8a10e5ffc6c4a45e7a5c7241ef85e",
+    "files": 5154
+  },
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "DifferentialGeometry": "7a48598d35109aa99d1cc678e2724c213cdf4ff3",
+  "new_modules": [
+    {
+      "module": "BryantSymmetry.AngularCovariantIdentities",
+      "path": "src/BryantSymmetry/AngularCovariantIdentities.lean",
+      "origin": "r24-angular-korn-20261107",
+      "sha256": "46d16871085b04c5e8e16baee3d1e48bb7cc5190a6bdbfcf4513b071f154ea20"
+    },
+    {
+      "module": "BryantSymmetry.KornDivergence",
+      "path": "src/BryantSymmetry/KornDivergence.lean",
+      "origin": "r24-angular-korn-20261107",
+      "sha256": "0394ff46fb34de9f9f9faafe71c25010067ce34c306ebaf73379b9273be4f9fb"
+    },
+    {
+      "module": "BryantSymmetry.ConformalKorn",
+      "path": "src/BryantSymmetry/ConformalKorn.lean",
+      "origin": "r24-angular-korn-20261107",
+      "sha256": "8eb2b2133dd853b517fce48932055337559e82d5d6e5447d48d955e2a9d4ad8a"
+    },
+    {
+      "module": "BryantSymmetry.AngularOperatorEnergy",
+      "path": "src/BryantSymmetry/AngularOperatorEnergy.lean",
+      "origin": "r24-angular-korn-20261107",
+      "sha256": "10fcab8eea87ecae5c37b72e04aea29455cc3ac35d857edc890795e2e592a2d1"
+    },
+    {
+      "module": "BryantSymmetry.CovectorKorn",
+      "path": "src/BryantSymmetry/CovectorKorn.lean",
+      "origin": "r24-angular-korn-20261107",
+      "sha256": "eb4de862cbf33ad502803b484f92f751aa392b4ddf320999b5dad713272b2b52"
+    },
+    {
+      "module": "BryantSymmetry.AngularSpectralEnergy",
+      "path": "src/BryantSymmetry/AngularSpectralEnergy.lean",
+      "origin": "r24-angular-korn-20261107",
+      "sha256": "ba85d18c947b76281284321591e00324d291c22887ff139ba78e4c0ff1fefe1a"
+    },
+    {
+      "module": "BryantSymmetry.AngularHeatSmoothing",
+      "path": "src/BryantSymmetry/AngularHeatSmoothing.lean",
+      "origin": "r24-angular-korn-20261107",
+      "sha256": "7512ba18b94765e6a53ec0d42c366ade7b658dcae55eac7d71ed84262d53c85f"
+    },
+    {
+      "module": "BryantSymmetry.AngularPointwiseSmoothing",
+      "path": "src/BryantSymmetry/AngularPointwiseSmoothing.lean",
+      "origin": "r24-angular-korn-20261107",
+      "sha256": "280b49da3ac4295023f64f89a88f38c74acd4979f6c7719b8b2c1147bd287fc1"
+    },
+    {
+      "module": "BryantSymmetry.RoundAngularHeat",
+      "path": "src/BryantSymmetry/RoundAngularHeat.lean",
+      "origin": "r24-angular-korn-20261107",
+      "sha256": "bc826c07cb4f53075fb21ab038c17dfd180a895401f9d6d91ec98b44366cb555"
+    }
+  ],
+  "public_declarations_by_kind": {
+    "theorem": 45,
+    "def": 10,
+    "abbrev": 2
+  },
+  "additional_axioms_or_changes_to_soliton_input": false,
+  "precise_scope": {
+    "geometry": "Actual closed two-dimensional Einstein Ric=g, specialized to the actual unit round S2.",
+    "korn": "Integral <(-roughDelta-Id)W,W> = 2 integral |sym0 nabla W|^2, derived from actual LC derivatives and divergence theorem.",
+    "spectral_bridge": "Actual covector sharp/flat and covGrad agreement give H1 energy >= 2 L2 energy; native connection eigenvalues >= 1.",
+    "semigroup": "exp(t) times the native connection heat semigroup on full rank-one covector TensorHs spaces.",
+    "uniform_smoothing": "For a<=b, 0<delta<=1 and t>delta: H^a->H^b norm <= exp(delta)*sqrt(C_smooth(b-a))*delta^(-(b-a)/2).",
+    "kernel": "Every coefficient with connection eigenvalue 1 is preserved; the entire corresponding spectral subspace is fixed.",
+    "pointwise": "For every smooth representative S of the actual shifted L2 heat output and every t>=1: |S(x)|^2 <= C^2 ||U||_L2^2, C independent of t,U,S,x.",
+    "arbitrary_L2_smooth_representative_constructed": false,
+    "kernel_dimension_classified_in_Lean": false
+  },
+  "open_obligations": [
+    "Actual vector cylinder PDE splitting, fixed-metric musical map and identification with angular heat flow.",
+    "Combine tangential bound with actual axial oscillation and the physical shrinking norm.",
+    "Vector blow-down compactness, axial invariance and transfer on entire potential levels.",
+    "Uniform geometric A_m scale improvement; scalar recurrence iteration already proved earlier.",
+    "Compact vector Dirichlet existence, exhaustion-independent regularity and global correctors.",
+    "Approximate rotations, tensor-kernel rigidity and original nonsymmetric classification."
+  ],
+  "primary_verification": {
+    "schema": "r24-angular-korn-checkpoint-v1",
+    "pass": true,
+    "r24_complete": false,
+    "global_approximate_rotations_proved": false,
+    "global_correctors_proved": false,
+    "actual_uniform_quotient_estimate_proved": false,
+    "general_intertwiner_proved": false,
+    "compact_vector_dirichlet_existence_proved": false,
+    "whole_stage_cold_build": false,
+    "new_cold_modules": 9,
+    "byte_matched_parent_modules": 346,
+    "integrated_modules": 355,
+    "negative_controls": 4,
+    "official_empty_environment_replay": true,
+    "independent_kernel": false,
+    "kernel_roots": 3540,
+    "replayed_declarations": 138734,
+    "axioms": [
+      "Quot.sound",
+      "Classical.choice",
+      "propext"
+    ],
+    "inputs_sha256": "d3499ef41e7dbc9ed37eec3bd063bd90bffbaa98c29262d9126a4b899d96401e",
+    "proof_audit_sha256": "3a125fe0e50cf3ee61a8d85417ffae0829c880f3b10a9929fbf26d7a87fce0c1",
+    "checks_sha256": "44c92777a2cb532d2b1f256964dc131ee0469cab762fccf902a9df6bdedcdd76",
+    "parent_unchanged": true,
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "actual_conformal_korn_identity_proved": true,
+    "actual_angular_operator_nonnegative_proved": true,
+    "actual_connection_spectral_lower_bound_proved": true,
+    "full_space_uniform_spectral_smoothing_proved": true,
+    "smooth_heat_output_uniform_pointwise_bound_proved": true,
+    "zero_modes_preserved": true,
+    "actual_round_sphere_specialization_proved": true,
+    "arbitrary_L2_smooth_representative_constructed": false,
+    "vector_cylinder_pde_splitting_proved": false,
+    "full_vector_cylinder_estimate_proved": false,
+    "geometric_scale_improvement_proved": false,
+    "original_nonsymmetric_classification_proved": false,
+    "user_objective_complete": false,
+    "receipt_sha256": "d3e1364e07e760ad043a068038c8ce7d8a9c421ebadd62a16c72a98cf29d7290",
+    "replay_milliseconds": 890685,
+    "elapsed_milliseconds": 1276059
+  },
+  "legacy_verification": {
+    "pass": true,
+    "proof_inputs": {
+      "schema": "project-proof-inputs-v1",
+      "sha256": "0743b5a7b6459cfb4f4ac942962683b4b7c8a10e5ffc6c4a45e7a5c7241ef85e",
+      "files": 5154
+    },
+    "legacy_sources_unchanged": true,
+    "reused_legacy_objects": true,
+    "axiom_claims": 1278,
+    "negative_summary": {
+      "controls": 157,
+      "expect_error": 155,
+      "expect_ok": 2,
+      "pass": 157,
+      "fail": 0,
+      "invalid": 0,
+      "abort": 0,
+      "baselines": 91,
+      "baselines_pass": 91
+    },
+    "runtime": "Lean (version 4.34.0-rc1, x86_64-unknown-linux-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+    "axiom_receipt_sha256": "4336d257555c32d692367aa60b3c6d814851c7d9b38e5ee3bc8347c3ec16d995",
+    "negative_receipt_sha256": "a5c86883c4a288a07378a6e97463553bbc9e76ee9feb0e9591344a838b2344c1"
+  },
+  "second_host_calculation": {
+    "checks": {
+      "actual_round_conformal_korn_density": true,
+      "actual_round_divergence_korn_identity": true,
+      "conformal_korn_pointwise_algebra": true,
+      "l1_0_grad_B_eigenvalue_0": true,
+      "l1_0_grad_shrinking_vector_pde": true,
+      "l1_0_rot_B_eigenvalue_0": true,
+      "l1_0_rot_shrinking_vector_pde": true,
+      "l1_1_grad_B_eigenvalue_0": true,
+      "l1_1_grad_shrinking_vector_pde": true,
+      "l1_1_rot_B_eigenvalue_0": true,
+      "l1_1_rot_shrinking_vector_pde": true,
+      "l1_2_grad_B_eigenvalue_0": true,
+      "l1_2_grad_shrinking_vector_pde": true,
+      "l1_2_rot_B_eigenvalue_0": true,
+      "l1_2_rot_shrinking_vector_pde": true,
+      "l2_0_grad_B_eigenvalue_4": true,
+      "l2_0_grad_shrinking_vector_pde": true,
+      "l2_0_rot_B_eigenvalue_4": true,
+      "l2_0_rot_shrinking_vector_pde": true,
+      "l2_1_grad_B_eigenvalue_4": true,
+      "l2_1_grad_shrinking_vector_pde": true,
+      "l2_1_rot_B_eigenvalue_4": true,
+      "l2_1_rot_shrinking_vector_pde": true,
+      "l2_2_grad_B_eigenvalue_4": true,
+      "l2_2_grad_shrinking_vector_pde": true,
+      "l2_2_rot_B_eigenvalue_4": true,
+      "l2_2_rot_shrinking_vector_pde": true,
+      "l2_3_grad_B_eigenvalue_4": true,
+      "l2_3_grad_shrinking_vector_pde": true,
+      "l2_3_rot_B_eigenvalue_4": true,
+      "l2_3_rot_shrinking_vector_pde": true,
+      "l2_4_grad_B_eigenvalue_4": true,
+      "l2_4_grad_shrinking_vector_pde": true,
+      "l2_4_rot_B_eigenvalue_4": true,
+      "l2_4_rot_shrinking_vector_pde": true
+    },
+    "coordinate_domain": "-1<z<1; phi local angle; smooth ambient polynomial modes",
+    "full_spectral_decomposition_proved": false,
+    "geometric_scale_improvement_proved": false,
+    "model_only": true,
+    "nonsymmetric_soliton_proof": false,
+    "source_sha256": "c572aeec5b82c3f6b0209ad375cbd0f6b97e3393518b610a42f86de186e45e6c",
+    "sympy": "1.14.0",
+    "uniform_vector_smoothing_proved": false,
+    "mcp": "gpu2-ssh",
+    "fresh_rerun": true,
+    "duration_ms": 9046,
+    "exit_code": 0,
+    "execution_id": "da52f32e-ef5f-451b-ac4d-07f47c5c6bb8"
+  },
+  "infrastructure_tests": {
+    "host": "Windows",
+    "pass": true,
+    "tests": 32
+  },
+  "production_operations_performed": false,
+  "earlier_acceptance_receipts_relabelled": false,
+  "checkpoint_archive": {
+    "path": ".lake/r24-angular-korn/R24_ANGULAR_KORN.zip",
+    "sha256": "dda90219af7e0ee0903a6a29e80d973c5db6ffb197ce99ae764502bdb5c2dc20",
+    "bytes": 3936404,
+    "files": 942,
+    "full_R24_acceptance": false,
+    "whole_stage_cold_build": false
+  },
+  "finished_utc": "2026-11-07T20:46:13.839816+00:00"
+}

@@ -1,0 +1,313 @@
+{
+  "pass": true,
+  "status": "compatible_ordinary_O_N_and_R14_bridge_verified",
+  "original_nonsymmetric_objective_complete": false,
+  "R24_complete": false,
+  "scope": "Original ordinary rotational assumptions; genuine O(N) group action plus direct pairwise homothety",
+  "generated_utc": "2026-11-04T18:48:21.220667+00:00",
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "trust": 0,
+  "new_modules_rebuilt_without_prior_new_objects": 39,
+  "accepted_R23_objects_reused": 266,
+  "whole_stage_cold_build": false,
+  "source_inputs": {
+    "project/BryantVerification/RadialSmoothSlope.lean": "3c068e4a7d8845f4e0d8469fa544c4192c3a6c835c6d5ca7b7a58f1de760c975",
+    "project/BryantVerification/RadialEvenSquareExtension.lean": "6e24861c47785a39874c0f7991172b0c91f093d2715cdc2e2d12dc74b0f262cf",
+    "project/BryantVerification/RadialRegularSquareCoefficients.lean": "66a2c90b52aa066c0d08205283dfd8721ab282aabd585e720557073e75705af2",
+    "project/BryantVerification/RadialOrdinaryRegularCoefficients.lean": "9689313bb9b9b3edc2e88fb12d6e092cebfedb6969abe8402eba6473c0ee459e",
+    "project/BryantVerification/BryantProfileStrict.lean": "8596ed3677ff0767df71b9f7805217a9352db33105b28a35315b50b407ae43a7",
+    "project/BryantVerification/GeometricSolitonSigns.lean": "7ca01d5ea2be7e6c39bf650c56676c3b5ab03e643e0db30de206884c7b36e395",
+    "project/BryantVerification/GeometricSolitonUnbounded.lean": "90e34a56e5e6adc99f0154c026c8160425547616ee7a73e74a8c407be682878d",
+    "project/BryantVerification/GeometricSolitonAutomatic.lean": "c98f2f5624aa753b2fd986ee5675010af97ea4bc9410d8eae8b5dfeca9489b6d",
+    "project/BryantVerification/GeometricSolitonUnscaled.lean": "70100e2d367eb85d1edf9aa4de0c37bfc26b9194f774f942e3cf7ca4db37657d",
+    "project/BryantVerification/CoordinateDilation.lean": "0d6a9ec412ab2cd37e2220352c301ab04425fbbcb66114c09b6bb84a937baf97",
+    "project/BryantVerification/CartesianDilation.lean": "a07d4c69e5be4e80fbf1afd58f6d3373e231eb2d2f62502b6bf9af8b621a92e4",
+    "project/BryantVerification/GeometricSolitonNormalize.lean": "243401ac0a7c1255fddfd730a5d72cc4e8788239973b6e06690040199a2d8c18",
+    "project/BryantVerification/CartesianPathLength.lean": "dc0e9994964d086447b956dc67f6cf2ad79e229e89066740c3ba52baf3165609",
+    "project/BryantVerification/CartesianDistance.lean": "8563c174d9863cbe57b4868862b4c614c0965a12f42f56c3cce180c7794e2e3e",
+    "project/BryantVerification/CartesianDilationDistance.lean": "c10287828c62b785b02c72f4af5cb199b1122648a3fb23fdc7a14a3ec0dfb8b8",
+    "project/BryantVerification/GeometricSolitonHomothety.lean": "1071b92aff1d5c3679912a76fcaab84d559866d3708dcf653c5f5bf33a71a3b8",
+    "project/BryantVerification/RadialOrdinaryR7Adapter.lean": "7c66cb37c4b715e1c0c03d5ac1c475d672061df9253cc580b1f2965bca8ad312",
+    "project/BryantVerification/RadialModelDifferential.lean": "8c0f993691f177995c04468d560a8ec6bb6fc96720908c7f275b4884cd059c9f",
+    "project/BryantVerification/RadialSolitonPresentation.lean": "2a27ae3fd2890d0d6549a99ca7b342986ba88e46bb33a85b60417be087d66c13",
+    "project/BryantVerification/RadialPresentationHomothety.lean": "cde3fc3fc4ccfb32888341024bac1ee2202ed8fd5d0c93e5ed0e6ebfb28f1fc0",
+    "project/BryantVerification/GeometricScalarProfile.lean": "b3d223c79a363cb5e81c15866bb0b7217eef41983eac1053c96fc081ede21488",
+    "project/BryantVerification/TipRegularization.lean": "cf83b7c242061b9fec441619762057a928a3bd1b1b311ba51b18dfb73ba1de9b",
+    "project/BryantVerification/TipUniqueness.lean": "0872dbbc46195803e9a0fb6dac49c0616d9c08edffc1156bb43c3aee496add4e",
+    "project/BryantVerification/ODEBridge.lean": "16f2ee2a03e6669dfae989d690471465fda2edd710f4bcf7f321031795fb629d",
+    "project/BryantVerification/BryantODE.lean": "b23a8df858776f8fccd602583136521cb8e6dba8487a9f7af467145b2a4d2010",
+    "project/BryantVerification/GlobalContinuation.lean": "3934c736f109d213488ef24e9da2dba223e1f4586bfa4eef637edad794cc1cf8",
+    "project/BryantVerification/ScalarTipGerm.lean": "ff9b33e9af00ddc26460432fe4c6ba8955fcf923ec35424162900f6fb09fc3a7",
+    "project/BryantVerification/ScalarSmoothTip.lean": "27c049e2f0249eba1717c9a9816f288f8f3271c34a6be05cd38577c00f22c378",
+    "project/BryantVerification/SmoothLocalExtension.lean": "5422a6b6662827e2fcb2bb12258d4e1a32f6e25cd45da67f9b7135c7f7a7a85f",
+    "project/BryantVerification/GeometricScalarTipGerm.lean": "dba5941cf5409ed68d2eaf16165bdfe00f9480e07174431c68cb946e9bde5d7d",
+    "project/BryantVerification/RadialOrdinarySmoothRepresentative.lean": "44e87f8c68e6e8f9e7b0e7745e07ad82098343ed42823b3debc74e7382ebdcba",
+    "project/BryantVerification/ScalarDirectUniqueness.lean": "5da4e926d4ccce192938c156028ebf8dde36e9eb33a9dfcb12d0efef70999c83",
+    "project/BryantVerification/GeometricDirectUniqueness.lean": "72ecd649f420e62d5d8d952ea1790a91ed6debd77db05d358ec0c329ecba6373",
+    "project/BryantVerification/GeometricDirectHomothety.lean": "fa5814ba424cd6e10ab3070057033d4caee5868ac51af27bf24dabb944ca9097",
+    "project/BryantVerification/RadialOrdinaryDirectHomothety.lean": "032d918e8fb147cfb83f9d606cb094de7e86ea8c35d4855f50f6144e94ca7b6d",
+    "project/BryantSymmetry/GlobalOrthogonalAction.lean": "c3f85db052c314cca02f7a7ff41adc144dd3c7b9e9e41a9b2cd96d5169517d76",
+    "project/BryantSymmetry/OrdinaryOrthogonalAction.lean": "8ba54a3b5b6cdc747eadb037f5dfdab3d49fea794f16a80ae53549e357df1c3a",
+    "project/BryantSymmetry/DirectClassification.lean": "e740d33edc0db9becdc860a3c40a851950763c65d88b0884c847d054f574b3e4",
+    "project/BryantSymmetry/CompatibilityContracts.lean": "791934201b78bc0825235dd3c110773c674cc05bd4060913e9673bcd304980ae",
+    "ci/build.sh": "5868cb8e85894a8e0c2bd8f8dfdd99c3f78f2afa381e31863443136e19ef8824",
+    "ci/build_port.py": "f03b5ac3af9fe4901e2a9b15d7464c01ce670d2f62eebc0e097682a89a7f4593",
+    "ci/proof_audit.lean": "92d23944eec439b49a42b211252e9b01fb85c4f10ecd30d2c38e712fc3beb883",
+    "ci/verify_compat.py": "4731b14946ea898d4a532845f15fd68750ad20e6cf731bf401e6377bb4d19b15",
+    "PORT_PROVENANCE.json": "db233023344981dbd181f0ad504a6453a98c590fff1b560d0e659e0d3254dcd1"
+  },
+  "modules": [
+    {
+      "module": "BryantVerification.RadialSmoothSlope",
+      "source": "3c068e4a7d8845f4e0d8469fa544c4192c3a6c835c6d5ca7b7a58f1de760c975",
+      "object": "7472fa175598be9e17b19bfbe3c0753f2f1b8cfadf04492a0f5834383fe759d0",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.RadialEvenSquareExtension",
+      "source": "6e24861c47785a39874c0f7991172b0c91f093d2715cdc2e2d12dc74b0f262cf",
+      "object": "035c6299c5fb74c99a0796de8525e4581392ad0cb272910a205c91c3e29ca95e",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.RadialRegularSquareCoefficients",
+      "source": "66a2c90b52aa066c0d08205283dfd8721ab282aabd585e720557073e75705af2",
+      "object": "aefef341510b85dbfee2beee16826047e5c500a66ca9a4398f382e88f9685837",
+      "log": "e345f8a3612ed06a1c3c49ade2cfb8ecbe9f17dc58767324d4c98e499bf6d164"
+    },
+    {
+      "module": "BryantVerification.RadialOrdinaryRegularCoefficients",
+      "source": "9689313bb9b9b3edc2e88fb12d6e092cebfedb6969abe8402eba6473c0ee459e",
+      "object": "826ebf6d0b89beeea21831a88e3b0a492ff2976e8211cdb921c7b272cf78fa2d",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.BryantProfileStrict",
+      "source": "8596ed3677ff0767df71b9f7805217a9352db33105b28a35315b50b407ae43a7",
+      "object": "a354718075a59ac9ab2a8b7f62d827a36595e2a6778d1b01c4e8968a082ccdf8",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.GeometricSolitonSigns",
+      "source": "7ca01d5ea2be7e6c39bf650c56676c3b5ab03e643e0db30de206884c7b36e395",
+      "object": "22b241d402df941d85ebf48c4a81e751dc15f95f9704542f7f71f3e26f177405",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.GeometricSolitonUnbounded",
+      "source": "90e34a56e5e6adc99f0154c026c8160425547616ee7a73e74a8c407be682878d",
+      "object": "e65900e9c1e9d23a8ca5d713d6c43eeced3f8662b53fd748d86de149ae3404de",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.GeometricSolitonAutomatic",
+      "source": "c98f2f5624aa753b2fd986ee5675010af97ea4bc9410d8eae8b5dfeca9489b6d",
+      "object": "e117acde59bcb5ba24d3306f2a055823de73282af2360a3605d173d290d9576c",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.GeometricSolitonUnscaled",
+      "source": "70100e2d367eb85d1edf9aa4de0c37bfc26b9194f774f942e3cf7ca4db37657d",
+      "object": "a0e2e6ed11567667e1a71cfa81b3cdb250190fb2b2c07bef6cba5dc5a0c64635",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.CoordinateDilation",
+      "source": "0d6a9ec412ab2cd37e2220352c301ab04425fbbcb66114c09b6bb84a937baf97",
+      "object": "245ae4836aab43379c1392f0fca6c71b176ccfb2814b73e2c096b33e702b7ad2",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.CartesianDilation",
+      "source": "a07d4c69e5be4e80fbf1afd58f6d3373e231eb2d2f62502b6bf9af8b621a92e4",
+      "object": "032b13570d7a77fafb95f743da038327790dec4a996f8852a052763f85e08cdc",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.GeometricSolitonNormalize",
+      "source": "243401ac0a7c1255fddfd730a5d72cc4e8788239973b6e06690040199a2d8c18",
+      "object": "9d8cf45885a6285c2782a9762b8183f3c70b54856880f45c28faa1a80ff48354",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.CartesianPathLength",
+      "source": "dc0e9994964d086447b956dc67f6cf2ad79e229e89066740c3ba52baf3165609",
+      "object": "9f18055a82548b9d260e9138b72e3c7ad52c40e924da21c272d1966b4428f0cb",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.CartesianDistance",
+      "source": "8563c174d9863cbe57b4868862b4c614c0965a12f42f56c3cce180c7794e2e3e",
+      "object": "fd5b68df21498d376a169d784768730d161e4976a5be5745238f99835e1c5aab",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.CartesianDilationDistance",
+      "source": "c10287828c62b785b02c72f4af5cb199b1122648a3fb23fdc7a14a3ec0dfb8b8",
+      "object": "084bbd68072690877de8ae450605f681d99820b77aac88576283e0655cff8744",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.GeometricSolitonHomothety",
+      "source": "1071b92aff1d5c3679912a76fcaab84d559866d3708dcf653c5f5bf33a71a3b8",
+      "object": "5144ed28979f9ed15d208d5a2f17175d90dc284d8cd41026378736b5fee8c39c",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.RadialOrdinaryR7Adapter",
+      "source": "7c66cb37c4b715e1c0c03d5ac1c475d672061df9253cc580b1f2965bca8ad312",
+      "object": "4bc952a091058e920198188eab161cf3be93851a0913482291646791ceb1730b",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.RadialModelDifferential",
+      "source": "8c0f993691f177995c04468d560a8ec6bb6fc96720908c7f275b4884cd059c9f",
+      "object": "46ed143146b7641dce02be0d5e4b11533c348292f82a422da73a4e7528db5052",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.RadialSolitonPresentation",
+      "source": "2a27ae3fd2890d0d6549a99ca7b342986ba88e46bb33a85b60417be087d66c13",
+      "object": "6a7b5fa3e7178f2dede8b078d34ac6a0857f4c72f370b4da0eccc86308ae8171",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.RadialPresentationHomothety",
+      "source": "cde3fc3fc4ccfb32888341024bac1ee2202ed8fd5d0c93e5ed0e6ebfb28f1fc0",
+      "object": "059bc8be2983bc0ed75ba74f5931c71eb91cb787206a994fcf22f0bfa1e72561",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.GeometricScalarProfile",
+      "source": "b3d223c79a363cb5e81c15866bb0b7217eef41983eac1053c96fc081ede21488",
+      "object": "1d81f4359b7820eb73e8a349f16fad69eabf55245522ed53272f25be1a6340a2",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.TipRegularization",
+      "source": "cf83b7c242061b9fec441619762057a928a3bd1b1b311ba51b18dfb73ba1de9b",
+      "object": "d886f75d283533b40666b075e951d004d3a33bcd82dd23e90811d6bb62445853",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.TipUniqueness",
+      "source": "0872dbbc46195803e9a0fb6dac49c0616d9c08edffc1156bb43c3aee496add4e",
+      "object": "bfa4776b70172532739590ee9f80b687ea2d8858acccbac8411ec5828c61b43a",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.ODEBridge",
+      "source": "16f2ee2a03e6669dfae989d690471465fda2edd710f4bcf7f321031795fb629d",
+      "object": "a14485db011b8f6809382a55aa9f468f6a580715643522fd5c01fab1ad9e5f30",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.BryantODE",
+      "source": "b23a8df858776f8fccd602583136521cb8e6dba8487a9f7af467145b2a4d2010",
+      "object": "a8d5598f695e2b7ef9540297e77799af37519a98a0fda97d5868a1ce50017da2",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.GlobalContinuation",
+      "source": "3934c736f109d213488ef24e9da2dba223e1f4586bfa4eef637edad794cc1cf8",
+      "object": "ec50ceffef9732ec911788a63956d3b3a0dfa2683fc1b4ee0e2d09585cd3576d",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.ScalarTipGerm",
+      "source": "ff9b33e9af00ddc26460432fe4c6ba8955fcf923ec35424162900f6fb09fc3a7",
+      "object": "2b3701e45cbe1ab6451095cdd09f764fd47e218b7b892fdbd45c79755e883a02",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.ScalarSmoothTip",
+      "source": "27c049e2f0249eba1717c9a9816f288f8f3271c34a6be05cd38577c00f22c378",
+      "object": "b29c52f324ad5a53ee7d1f7bf48f4d05697c1e8c36fd66a5ac367c06bf16218d",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.SmoothLocalExtension",
+      "source": "5422a6b6662827e2fcb2bb12258d4e1a32f6e25cd45da67f9b7135c7f7a7a85f",
+      "object": "ae13ec8f08d4b080b0c74d9b86d52025323794a830b25d8925c8dbac8429f817",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.GeometricScalarTipGerm",
+      "source": "dba5941cf5409ed68d2eaf16165bdfe00f9480e07174431c68cb946e9bde5d7d",
+      "object": "05d3fd0649fbeae47e6f03109571c825d6a15f5fe4465c5022bde478e42d49de",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.RadialOrdinarySmoothRepresentative",
+      "source": "44e87f8c68e6e8f9e7b0e7745e07ad82098343ed42823b3debc74e7382ebdcba",
+      "object": "8de7571ced883a3aec91696b5ce22e0f5073abfde0a7d17df66185311038fece",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.ScalarDirectUniqueness",
+      "source": "5da4e926d4ccce192938c156028ebf8dde36e9eb33a9dfcb12d0efef70999c83",
+      "object": "a1a63f35c5f285d3d51d26adb62d713c6ea33d69eea254884a4d86277af460b9",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.GeometricDirectUniqueness",
+      "source": "72ecd649f420e62d5d8d952ea1790a91ed6debd77db05d358ec0c329ecba6373",
+      "object": "d39d278c1eab24e82b4c50e0d90a55996249e93443194ac09ebe6b0b418fbf07",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.GeometricDirectHomothety",
+      "source": "fa5814ba424cd6e10ab3070057033d4caee5868ac51af27bf24dabb944ca9097",
+      "object": "dab972d5f8973a3b0836827f50c3f9dd60020cd1460836ef8eb4aaa857904b92",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantVerification.RadialOrdinaryDirectHomothety",
+      "source": "032d918e8fb147cfb83f9d606cb094de7e86ea8c35d4855f50f6144e94ca7b6d",
+      "object": "9b8d78f1cd706fd8f50f0cefa58f2b303ff1be06fec4e9f2f159f100d7f42e9e",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantSymmetry.GlobalOrthogonalAction",
+      "source": "c3f85db052c314cca02f7a7ff41adc144dd3c7b9e9e41a9b2cd96d5169517d76",
+      "object": "4863509596505d6d4cf969a4788447cef5ddf2fe165f5064efcca1629b6bb753",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantSymmetry.OrdinaryOrthogonalAction",
+      "source": "8ba54a3b5b6cdc747eadb037f5dfdab3d49fea794f16a80ae53549e357df1c3a",
+      "object": "c9bd5e8fb91bf8eb6571c0cca96988d57504344294cc15d9e0c4ed55aeb1beb5",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantSymmetry.DirectClassification",
+      "source": "e740d33edc0db9becdc860a3c40a851950763c65d88b0884c847d054f574b3e4",
+      "object": "c8393b3669af608499f9f0861f474decc7aefcd5e5eb27ce914bf6d57e01bcba",
+      "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "module": "BryantSymmetry.CompatibilityContracts",
+      "source": "791934201b78bc0825235dd3c110773c674cc05bd4060913e9673bcd304980ae",
+      "object": "2c205c6a1fb8ba750b4f910939f6e27253475d1890dc6f1b550031c52a740c8e",
+      "log": "ae8ab11bc6e8d855489fd03d898cdf98737d446b5b836989837c0ed9ab06c510"
+    }
+  ],
+  "proof_roots": 548,
+  "proof_declarations": 61994,
+  "defining_modules": 2080,
+  "axioms": [
+    "Quot.sound",
+    "Classical.choice",
+    "propext"
+  ],
+  "fresh_empty_environment_proof_closure_replay": true,
+  "whole_import_closure_replayed": false,
+  "independent_kernel_implementation": false,
+  "proof_report_sha256": "cc56543e3e49348c88be75abe341fed73d0b5c1ccfee657fa4c54f5d1cea3f71",
+  "R23_acceptance_sha256": "b9000ac4bb4b5083f44cbe33d45dea2340a71c697131f0f6c96ce0a977690156",
+  "elapsed_seconds": 585.7132436470129,
+  "open": [
+    "Derive the rotational family/action from unchanged SteadyNoncollapsed3 via the unfinished R24 analytic steps",
+    "Complete the native soliton-to-ordinary classification interface without assuming rotational symmetry"
+  ]
+}

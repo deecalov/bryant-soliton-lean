@@ -1,0 +1,17 @@
+{
+  "pdf": "materials/infographic-2026-11-16/bryant-proven-results-en.pdf",
+  "sha256": "45340dc9465d9978e403c1b9164893a75e334b4da3d2ad04d620ab030b9798a5",
+  "pages": 14,
+  "bookmarks": 14,
+  "internal_links": 0,
+  "pdf_language": "en",
+  "canvas": "A3 landscape",
+  "layout_overflows": 0,
+  "rerender_byte_identical": true,
+  "scope": "English rendering of the November snapshot",
+  "november_original_pdf_sha256": "52810732321c1b55d8252a5a95ebbb0902572fccd043e537da67073772feed91",
+  "november_original_qa_sha256": "6291fdee2084113b6fdc63755c64bd44371788fac063e2058648d2b268f204cc",
+  "historical_source_groups": 24,
+  "historical_files_verified": 77,
+  "historical_draft_files_bound": 24
+}

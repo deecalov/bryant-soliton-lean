@@ -1,0 +1,27 @@
+{
+  "generator": "scripts/summarize_gate_log.py",
+  "source_log_sha256": "f3cbc24595730db4c1f563f419c8491f15ad698e8e3fa9fc696aaf681f414df3",
+  "label": "gate-2026-09-05-stage6",
+  "sites": 1973,
+  "by_family": {
+    "Generated/WarpedCurvature": 926,
+    "Generated/DyadicJumpWitnessChunks": 860,
+    "handwritten": 91,
+    "Generated/MPFISelectorGeometryChunks": 54,
+    "Generated/MPFIDomainCoverageChunks": 26,
+    "Generated/DyadicTipWitness": 12,
+    "Generated/ScalarChainAssemblyChunks": 4
+  },
+  "handwritten": {
+    "BryantVerification/BryantTailPoincareHigher.lean :: This simp argument is unused:": 8,
+    "BryantVerification/BryantTailPoincareHigher.lean :: Unused tactic linter: `_` does nothing": 1,
+    "BryantVerification/BryantTailPoincareHigher.lean :: Used `_` where `_` would suffice": 2,
+    "BryantVerification/BryantTailPoincareHigher.lean :: Variable name `_` is not explicitly referenced.": 1,
+    "BryantVerification/BryantTailPoincareHigher.lean :: try 'simp' instead of 'simpa'": 2,
+    "BryantVerification/MPFICenteredBoundaryCompatibilityCore.lean :: This simp argument is unused:": 1,
+    "BryantVerification/MPFICenteredBoundaryCompatibilityCore.lean :: `_` has been deprecated: Use `_` instead": 6,
+    "BryantVerification/MPFISelectorCompleteness.lean :: This simp argument is unused:": 1,
+    "BryantVerification/MPFISelectorGeometryCore.lean :: This simp argument is unused:": 2,
+    "BryantVerification/MPFISelectorGeometryCore.lean :: `_` has been deprecated: Use `_` instead": 67
+  }
+}

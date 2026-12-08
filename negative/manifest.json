@@ -1,0 +1,2057 @@
+{
+  "version": 1,
+  "description": "Negative controls of the Lean development: exact single-occurrence string replacements applied to a module copy, compiled with `lake env lean --trust=0`. `expect: error` mutants must be rejected; `expect: ok` files must compile. Ids are TRUST_BOUNDARY item numbers with a letter.",
+  "controls": [
+    {
+      "id": "T57a_pullback_conclusion_one",
+      "module": "BryantVerification/CovarianceTransfer.lean",
+      "trust_boundary": "57",
+      "description": "soliton_pullback: conclusion Ric + Hess = 1 instead of 0",
+      "replace": [
+        {
+          "old": "            (fun z => f (ψ z)) x σ ν\n      = 0 := by\n  rw [ricci_pullbackMetric hD hRawd hKd hGamF hGamd hJ2d hJ2symm σ ν,",
+          "new": "            (fun z => f (ψ z)) x σ ν\n      = 1 := by\n  rw [ricci_pullbackMetric hD hRawd hKd hGamF hGamd hJ2d hJ2symm σ ν,"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T57b_hess_pullback_wrong_point",
+      "module": "BryantVerification/CovarianceTransfer.lean",
+      "trust_boundary": "57",
+      "description": "hess_pullbackMetric: Hessian of g evaluated at x instead of ψ x",
+      "replace": [
+        {
+          "old": "      = ∑ a, ∑ b, hess g ginv f (ψ x) a b * J x a i * J x b j := by",
+          "new": "      = ∑ a, ∑ b, hess g ginv f x a b * J x a i * J x b j := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T57c_ricci_pullback_same_slot",
+      "module": "BryantVerification/CovarianceTransfer.lean",
+      "trust_boundary": "57",
+      "description": "ricci_pullbackMetric: both Jacobians contracted against σ",
+      "replace": [
+        {
+          "old": "      = ∑ a, ∑ b, ricci g ginv (ψ x) b a * J x a ν * J x b σ := by",
+          "new": "      = ∑ a, ∑ b, ricci g ginv (ψ x) b a * J x a σ * J x b σ := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T58a_shear_christoffel_zero",
+      "module": "BryantVerification/CovarianceWitness.lean",
+      "trust_boundary": "58",
+      "description": "shear_christoffel_eq_two: Γ⁰₁₁ = 0 instead of 2",
+      "replace": [
+        {
+          "old": "        x 0 1 1 = 2 := by",
+          "new": "        x 0 1 1 = 0 := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T58b_shear_linearised",
+      "module": "BryantVerification/CovarianceWitness.lean",
+      "trust_boundary": "58",
+      "description": "psi linearised to x₀ + x₁ while the Jacobian keeps 2·x₁",
+      "replace": [
+        {
+          "old": "  fun c => if c = 0 then x 0 + (x 1) ^ 2 else x 1",
+          "new": "  fun c => if c = 0 then x 0 + x 1 else x 1"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T58c_shear_jacInv_sign",
+      "module": "BryantVerification/CovarianceWitness.lean",
+      "trust_boundary": "58",
+      "description": "jacInv: sign of the off-diagonal entry flipped",
+      "replace": [
+        {
+          "old": "    if c = 0 then (if m = 0 then 1 else (-2) * x 1) else (if m = 0 then 0 else 1)",
+          "new": "    if c = 0 then (if m = 0 then 1 else 2 * x 1) else (if m = 0 then 0 else 1)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T59a_chart_normalisation_zero",
+      "module": "BryantVerification/CartesianChart.lean",
+      "trust_boundary": "59",
+      "description": "ginvCart_mul_gCart: normalisation A + sB = 0",
+      "replace": [
+        {
+          "old": "    (hA : A (sq x) ≠ 0) (hnorm : A (sq x) + sq x * B (sq x) = 1) (m l : Fin N) :",
+          "new": "    (hA : A (sq x) ≠ 0) (hnorm : A (sq x) + sq x * B (sq x) = 0) (m l : Fin N) :"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T59b_chart_inverse_sign",
+      "module": "BryantVerification/CartesianChart.lean",
+      "trust_boundary": "59",
+      "description": "ginvCart: sign of the B-term flipped",
+      "replace": [
+        {
+          "old": "    (1 / A (sq x)) * ((if i = j then 1 else 0) - B (sq x) * (x i * x j))",
+          "new": "    (1 / A (sq x)) * ((if i = j then 1 else 0) + B (sq x) * (x i * x j))"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T59c_ortho_transposed_jacobian",
+      "module": "BryantVerification/CartesianChart.lean",
+      "trust_boundary": "59",
+      "description": "gCart_ortho_invariant: Jacobian replaced by the transposed map",
+      "replace": [
+        {
+          "old": "    pullbackMetric (gCart A B) (orthoMap Q) (fun _ => Q) = gCart A B := by",
+          "new": "    pullbackMetric (gCart A B) (orthoMap Q) (fun _ => Q.transpose) = gCart A B := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T60a_axis_radial_dimension",
+      "module": "BryantVerification/CartesianAxis.lean",
+      "trust_boundary": "60",
+      "description": "axis_radial: (N−1) → (N−2) in the radial contraction",
+      "replace": [
+        {
+          "old": "        + ((N : ℝ) - 1)\n            * ((t * t) * (P (t * t) * P (t * t) + P (t * t) * Q (t * t)",
+          "new": "        + ((N : ℝ) - 2)\n            * ((t * t) * (P (t * t) * P (t * t) + P (t * t) * Q (t * t)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T60b_axis_tangential_Q1_sign",
+      "module": "BryantVerification/CartesianAxis.lean",
+      "trust_boundary": "60",
+      "description": "axis_tangential: sign of the Q₁ term flipped",
+      "replace": [
+        {
+          "old": "              + 2 * Q1 (t * t) - R (t * t))",
+          "new": "              - 2 * Q1 (t * t) - R (t * t))"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T60c_cartesian_soliton_dimension_shift",
+      "module": "BryantVerification/CartesianSoliton.lean",
+      "trust_boundary": "60",
+      "description": "familyResidual_of_cartesianSoliton: familyResidual N → familyResidual (N+1)",
+      "replace": [
+        {
+          "old": "    familyResidual (N : ℝ) ξ h dh ddh = 0 := by\n  obtain ⟨hrad, hsph⟩ := axis_soliton_residuals hΓ hPd hQd hRd hFp hF1d haz",
+          "new": "    familyResidual ((N : ℝ) + 1) ξ h dh ddh = 0 := by\n  obtain ⟨hrad, hsph⟩ := axis_soliton_residuals hΓ hPd hQd hRd hFp hF1d haz"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T61a_householder_coefficient",
+      "module": "BryantVerification/CartesianGlobal.lean",
+      "trust_boundary": "61",
+      "description": "hous: reflection coefficient 2 → 3",
+      "replace": [
+        {
+          "old": "noncomputable def hous (z : Fin N) (x : Fin N → ℝ) : Matrix (Fin N) (Fin N) ℝ :=\n  Matrix.of fun i j => (if i = j then 1 else 0)\n    - 2 * housV z x i * housV z x j / sq (housV z x)",
+          "new": "noncomputable def hous (z : Fin N) (x : Fin N → ℝ) : Matrix (Fin N) (Fin N) ℝ :=\n  Matrix.of fun i j => (if i = j then 1 else 0)\n    - 3 * housV z x i * housV z x j / sq (housV z x)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T61b_householder_axis_radius",
+      "module": "BryantVerification/CartesianGlobal.lean",
+      "trust_boundary": "61",
+      "description": "orthoMap_hous: axis point at |x|² instead of |x|",
+      "replace": [
+        {
+          "old": "    orthoMap (hous z x) x = axisPt z (Real.sqrt (sq x)) := by",
+          "new": "    orthoMap (hous z x) x = axisPt z (sq x) := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T61c_axis_hypothesis_positive_only",
+      "module": "BryantVerification/CartesianGlobal.lean",
+      "trust_boundary": "61",
+      "description": "soliton_global_of_axis: axis hypothesis restricted to t > 0",
+      "replace": [
+        {
+          "old": "    (hsolAxis : ∀ (t : ℝ) (σ ν : Fin N),\n      ricci (gCart A B) (ginvCart A B) (axisPt z t) σ ν",
+          "new": "    (hsolAxis : ∀ (t : ℝ), 0 < t → ∀ (σ ν : Fin N),\n      ricci (gCart A B) (ginvCart A B) (axisPt z t) σ ν"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T62a_converse_bridge_Q_sign",
+      "module": "BryantVerification/CartesianConverse.lean",
+      "trust_boundary": "62",
+      "description": "axis_components_of_residuals: sign in the Q bridge relation",
+      "replace": [
+        {
+          "old": "    (hQ : t ^ 3 * Q (t * t) = t - φv * φ1v)",
+          "new": "    (hQ : t ^ 3 * Q (t * t) = t + φv * φ1v)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T62b_converse_residuals_positive_only",
+      "module": "BryantVerification/CartesianConverse.lean",
+      "trust_boundary": "62",
+      "description": "soliton_everywhere_of_residuals: residuals assumed only for t > 0",
+      "replace": [
+        {
+          "old": "    (hres : ∀ t : ℝ, t ≠ 0 →\n      warpedRadialResidual (N : ℝ) (φf t) (φ2f t) (f2f t) = 0",
+          "new": "    (hres : ∀ t : ℝ, 0 < t →\n      warpedRadialResidual (N : ℝ) (φf t) (φ2f t) (f2f t) = 0"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T62c_converse_dimension_shift",
+      "module": "BryantVerification/CartesianConverse.lean",
+      "trust_boundary": "62",
+      "description": "soliton_everywhere_of_residuals: residuals of dimension N+1",
+      "replace": [
+        {
+          "old": "      warpedRadialResidual (N : ℝ) (φf t) (φ2f t) (f2f t) = 0\n      ∧ warpedSphericalResidual (N : ℝ) (φf t) (φ1f t) (φ2f t) (f1f t) = 0)",
+          "new": "      warpedRadialResidual ((N : ℝ) + 1) (φf t) (φ2f t) (f2f t) = 0\n      ∧ warpedSphericalResidual ((N : ℝ) + 1) (φf t) (φ1f t) (φ2f t) (f1f t) = 0)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T63a_coeffP1_numerator_sign",
+      "module": "BryantVerification/CartesianCoefficients.lean",
+      "trust_boundary": "63",
+      "description": "coeffP1: sign in the quotient-rule numerator",
+      "replace": [
+        {
+          "old": "  fun s => (A2 s * A s - A1 s * A1 s) / A s ^ 2",
+          "new": "  fun s => (A2 s * A s + A1 s * A1 s) / A s ^ 2"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T63b_obligation_missing_A",
+      "module": "BryantVerification/CartesianCoefficients.lean",
+      "trust_boundary": "63",
+      "description": "soliton_everywhere_of_profileData: clearing factor A dropped from the first obligation",
+      "replace": [
+        {
+          "old": "      t ^ 2 * φf t * A1 (t * t) = (t * φ1f t - φf t) * A (t * t)",
+          "new": "      t ^ 2 * φf t * A1 (t * t) = (t * φ1f t - φf t)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T63c_coeffR_sign",
+      "module": "BryantVerification/CartesianCoefficients.lean",
+      "trust_boundary": "63",
+      "description": "coeffR: sign in the defining relation",
+      "replace": [
+        {
+          "old": "  fun s => B1 s - 2 * (A1 s * B s / A s)",
+          "new": "  fun s => B1 s + 2 * (A1 s * B s / A s)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T64a_defined_f2_coefficient",
+      "module": "BryantVerification/ConverseReduction.lean",
+      "trust_boundary": "64",
+      "description": "residuals_of_scalarData: f'' = (n+1)·h' instead of (n−1)·h'",
+      "replace": [
+        {
+          "old": "    (hf2 : f2v = (n - 1) * dh) :",
+          "new": "    (hf2 : f2v = (n + 1) * dh) :"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T64b_coupling_2xh",
+      "module": "BryantVerification/ConverseReduction.lean",
+      "trust_boundary": "64",
+      "description": "hasDerivAt_definedPotentialDeriv: coupling Xd² = 2ξh instead of 4ξh",
+      "replace": [
+        {
+          "old": "    (hsq : Xd r₀ ^ 2 = 4 * X r₀ * h (X r₀))",
+          "new": "    (hsq : Xd r₀ ^ 2 = 2 * X r₀ * h (X r₀))"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T64c_consistency_target_coefficient",
+      "module": "BryantVerification/ConverseReduction.lean",
+      "trust_boundary": "64",
+      "description": "hasDerivAt_definedPotentialDeriv: target (n−2)·p instead of (n−1)·p",
+      "replace": [
+        {
+          "old": "      ((n - 1) * p (X r₀)) r₀ := by",
+          "new": "      ((n - 2) * p (X r₀)) r₀ := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T65a_radius_derivative_doubled",
+      "module": "BryantVerification/ReconstructionRadius.lean",
+      "trust_boundary": "65",
+      "description": "reconRadius_hasDerivAt: derivative value doubled",
+      "replace": [
+        {
+          "old": "    HasDerivAt (reconRadius h) (reconIntegrand h ξ₀) ξ₀ := by",
+          "new": "    HasDerivAt (reconRadius h) (2 * reconIntegrand h ξ₀) ξ₀ := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T65b_tip_bound_constant",
+      "module": "BryantVerification/ReconstructionRadius.lean",
+      "trust_boundary": "65",
+      "description": "reconRadius_le_sqrt: bound tightened by a factor 2",
+      "replace": [
+        {
+          "old": "    reconRadius h ξ ≤ Real.sqrt ξ / Real.sqrt c := by",
+          "new": "    reconRadius h ξ ≤ Real.sqrt ξ / (2 * Real.sqrt c) := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T66a_inverse_derivative_without_two",
+      "module": "BryantVerification/ReconstructionInverse.lean",
+      "trust_boundary": "66",
+      "description": "reconInv_hasDerivAt: derivative of the inverse without the factor 2",
+      "replace": [
+        {
+          "old": "      (2 * Real.sqrt (reconInv h r * h (reconInv h r))) r := by",
+          "new": "      (Real.sqrt (reconInv h r * h (reconInv h r))) r := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T67a_Xd_derivative_sign",
+      "module": "BryantVerification/ReconstructionConsistency.lean",
+      "trust_boundary": "67",
+      "description": "reconXd_hasDerivAt: sign in (Xd)'",
+      "replace": [
+        {
+          "old": "      (2 * (h (reconInv h r) + reconInv h r * p (reconInv h r))) r := by",
+          "new": "      (2 * (h (reconInv h r) - reconInv h r * p (reconInv h r))) r := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T67b_potentialDeriv_coefficient",
+      "module": "BryantVerification/ReconstructionConsistency.lean",
+      "trust_boundary": "67",
+      "description": "reconInv_potentialDeriv: (n−2) instead of (n−1)",
+      "replace": [
+        {
+          "old": "      ((n - 1) * p (reconInv h r₀)) r₀ := by",
+          "new": "      ((n - 2) * p (reconInv h r₀)) r₀ := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T68a_sqrt_analytic_at_zero",
+      "module": "BryantVerification/AnalyticTools.lean",
+      "trust_boundary": "68",
+      "description": "analyticAt_sqrt: hypothesis weakened to 0 ≤ a",
+      "replace": [
+        {
+          "old": "theorem analyticAt_sqrt {a : ℝ} (ha : 0 < a) : AnalyticAt ℝ Real.sqrt a := by",
+          "new": "theorem analyticAt_sqrt {a : ℝ} (ha : 0 ≤ a) : AnalyticAt ℝ Real.sqrt a := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T68b_tip_expansion_W0",
+      "module": "BryantVerification/ReconstructionTip.lean",
+      "trust_boundary": "68",
+      "description": "exists_tip_expansion: W 0 = 2",
+      "replace": [
+        {
+          "old": "    ∃ W : ℝ → ℝ, AnalyticAt ℝ W 0 ∧ W 0 = 1 ∧",
+          "new": "    ∃ W : ℝ → ℝ, AnalyticAt ℝ W 0 ∧ W 0 = 2 ∧"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T68c_tip_expansion_degree",
+      "module": "BryantVerification/ReconstructionTip.lean",
+      "trust_boundary": "68",
+      "description": "exists_tip_expansion: r·W instead of r²·W",
+      "replace": [
+        {
+          "old": "      ∃ ε > 0, ∀ r, 0 ≤ r → r < ε → reconInv h r = r ^ 2 * W (r ^ 2) := by",
+          "new": "      ∃ ε > 0, ∀ r, 0 ≤ r → r < ε → reconInv h r = r * W (r ^ 2) := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T69a_expGlue_second_coefficient",
+      "module": "BryantVerification/GlueTools.lean",
+      "trust_boundary": "69",
+      "description": "expGlue_match: wrong second-order glue coefficient",
+      "replace": [
+        {
+          "old": "    expGlue w₀ (w₁ / w₀) ((w₂ * w₀ - w₁ ^ 2) / w₀ ^ 2) c c = w₀\n    ∧ expGlue1 w₀ (w₁ / w₀) ((w₂ * w₀ - w₁ ^ 2) / w₀ ^ 2) c c = w₁\n    ∧ expGlue2 w₀ (w₁ / w₀) ((w₂ * w₀ - w₁ ^ 2) / w₀ ^ 2) c c = w₂ := by",
+          "new": "    expGlue w₀ (w₁ / w₀) ((w₂ * w₀ + w₁ ^ 2) / w₀ ^ 2) c c = w₀\n    ∧ expGlue1 w₀ (w₁ / w₀) ((w₂ * w₀ + w₁ ^ 2) / w₀ ^ 2) c c = w₁\n    ∧ expGlue2 w₀ (w₁ / w₀) ((w₂ * w₀ + w₁ ^ 2) / w₀ ^ 2) c c = w₂ := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T69b_expGlue_pos_weak",
+      "module": "BryantVerification/GlueTools.lean",
+      "trust_boundary": "69",
+      "description": "expGlue_pos: 0 ≤ w₀ instead of 0 < w₀",
+      "replace": [
+        {
+          "old": "lemma expGlue_pos {w₀ : ℝ} (hw : 0 < w₀) (a₁ a₂ c s : ℝ) : 0 < expGlue w₀ a₁ a₂ c s := by",
+          "new": "lemma expGlue_pos {w₀ : ℝ} (hw : 0 ≤ w₀) (a₁ a₂ c s : ℝ) : 0 < expGlue w₀ a₁ a₂ c s := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T69c_R1_factor_two",
+      "module": "BryantVerification/ReconstructionCoefficients.lean",
+      "trust_boundary": "69",
+      "description": "sfar_R1: factor 2 in the first structural relation",
+      "replace": [
+        {
+          "old": "    sfarA h s + s * sfarA1 h s\n      = Real.sqrt (sfarA h s) * Real.sqrt (h (s * sfarA h s)) := by",
+          "new": "    sfarA h s + s * sfarA1 h s\n      = 2 * Real.sqrt (sfarA h s) * Real.sqrt (h (s * sfarA h s)) := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T69d_R3_coefficient_four",
+      "module": "BryantVerification/ReconstructionCoefficients.lean",
+      "trust_boundary": "69",
+      "description": "sfar_R3: coefficient 4 instead of 5",
+      "replace": [
+        {
+          "old": "        - 5 * Real.sqrt (sfarA h s) * Real.sqrt (h (s * sfarA h s))",
+          "new": "        - 4 * Real.sqrt (sfarA h s) * Real.sqrt (h (s * sfarA h s))"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T69e_coefficient_A0_two",
+      "module": "BryantVerification/ReconstructionCoefficients.lean",
+      "trust_boundary": "69",
+      "description": "exists_coefficientData_of_profile: A 0 = 2",
+      "replace": [
+        {
+          "old": "      ∧ (∀ s, 0 < A s) ∧ AnalyticAt ℝ A 0 ∧ A 0 = 1",
+          "new": "      ∧ (∀ s, 0 < A s) ∧ AnalyticAt ℝ A 0 ∧ A 0 = 2"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T70a_slope_derivative_coefficient",
+      "module": "BryantVerification/ReconstructionPotential.lean",
+      "trust_boundary": "70",
+      "description": "reconSlope_hasDerivAt: (n−2) instead of (n−1)",
+      "replace": [
+        {
+          "old": "    HasDerivAt (reconSlope n h p) ((n - 1) * p (reconInv h r)) r := by",
+          "new": "    HasDerivAt (reconSlope n h p) ((n - 2) * p (reconInv h r)) r := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T71a_obligation_degree",
+      "module": "BryantVerification/ReconstructionCapstone.lean",
+      "trust_boundary": "71",
+      "description": "cart_obligations: t³ instead of t² in the first obligation",
+      "replace": [
+        {
+          "old": "    t ^ 2 * cartPhi A t * A1 (t * t) = (t * cartPhi1 h A t - cartPhi A t) * A (t * t)",
+          "new": "    t ^ 3 * cartPhi A t * A1 (t * t) = (t * cartPhi1 h A t - cartPhi A t) * A (t * t)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T71b_radial_identity_coefficient",
+      "module": "BryantVerification/ReconstructionCapstone.lean",
+      "trust_boundary": "71",
+      "description": "core_f2: (n−2) instead of (n−1) in the radial identity",
+      "replace": [
+        {
+          "old": "    2 * F1 s + 4 * s * F2 s = (n - 1) * p (s * A s) := by",
+          "new": "    2 * F1 s + 4 * s * F2 s = (n - 2) * p (s * A s) := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T71c_capstone_A0_zero",
+      "module": "BryantVerification/ReconstructionCapstone.lean",
+      "trust_boundary": "71",
+      "description": "exists_bryantCartesianSoliton_data: A 0 = 0 in the conclusion",
+      "replace": [
+        {
+          "old": "      A 0 = 1 ∧ (∀ s, 0 < A s) ∧ Continuous A ∧ Continuous B ∧\n      (∀ s, A s + s * B s = 1) ∧\n      (∃ s, A s ≠ 1) ∧",
+          "new": "      A 0 = 0 ∧ (∀ s, 0 < A s) ∧ Continuous A ∧ Continuous B ∧\n      (∀ s, A s + s * B s = 1) ∧\n      (∃ s, A s ≠ 1) ∧"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T71d_nonflat_forall",
+      "module": "BryantVerification/ReconstructionCapstone.lean",
+      "trust_boundary": "75",
+      "description": "exists_bryantCartesianSoliton_data: ∀ s, A s ≠ 1 instead of ∃",
+      "replace": [
+        {
+          "old": "      (∃ s, A s ≠ 1) ∧\n      (∀ x v : Fin N → ℝ, v ≠ 0 →",
+          "new": "      (∀ s, A s ≠ 1) ∧\n      (∀ x v : Fin N → ℝ, v ≠ 0 →"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T72a_posdef_without_normalisation",
+      "module": "BryantVerification/CartesianPositive.lean",
+      "trust_boundary": "72",
+      "description": "gCart_posdef: normalisation hypothesis dropped",
+      "replace": [
+        {
+          "old": "theorem gCart_posdef {A B : ℝ → ℝ} (hApos : ∀ s, 0 < A s)\n    (hnorm : ∀ s, A s + s * B s = 1) (x v : Fin N → ℝ) (hv : v ≠ 0) :",
+          "new": "theorem gCart_posdef {A B : ℝ → ℝ} (hApos : ∀ s, 0 < A s)\n    (x v : Fin N → ℝ) (hv : v ≠ 0) :"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T72b_posdef_nonneg_A",
+      "module": "BryantVerification/CartesianPositive.lean",
+      "trust_boundary": "72",
+      "description": "gCart_posdef: 0 ≤ A instead of 0 < A",
+      "replace": [
+        {
+          "old": "theorem gCart_posdef {A B : ℝ → ℝ} (hApos : ∀ s, 0 < A s)",
+          "new": "theorem gCart_posdef {A B : ℝ → ℝ} (hApos : ∀ s, 0 ≤ A s)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T73a_radial_split_without_normalisation",
+      "module": "BryantVerification/CartesianComplete.lean",
+      "trust_boundary": "73",
+      "description": "gCart_radial_split: normalisation hypothesis dropped",
+      "replace": [
+        {
+          "old": "lemma gCart_radial_split {A B : ℝ → ℝ} (hnorm : ∀ s, A s + s * B s = 1)\n    (x v : Fin N → ℝ) (hx : sq x ≠ 0) :",
+          "new": "lemma gCart_radial_split {A B : ℝ → ℝ}\n    (x v : Fin N → ℝ) (hx : sq x ≠ 0) :"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T73b_radial_inequality_reversed",
+      "module": "BryantVerification/CartesianComplete.lean",
+      "trust_boundary": "73",
+      "description": "radial_le_speed: inequality reversed",
+      "replace": [
+        {
+          "old": "    (∑ i, x i * v i) / Real.sqrt (sq x)\n      ≤ Real.sqrt (∑ i, ∑ j, gCart A B x i j * v i * v j) := by",
+          "new": "    (∑ i, x i * v i) / Real.sqrt (sq x)\n      ≥ Real.sqrt (∑ i, ∑ j, gCart A B x i j * v i * v j) := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T73c_radius_derivative_doubled",
+      "module": "BryantVerification/CartesianComplete.lean",
+      "trust_boundary": "73",
+      "description": "hasDerivAt_curveNorm: extra factor 2 in the derivative of the radius",
+      "replace": [
+        {
+          "old": "      ((∑ i, γ t i * V t i) / Real.sqrt (sq (γ t))) t := by",
+          "new": "      (2 * (∑ i, γ t i * V t i) / Real.sqrt (sq (γ t))) t := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T73d_length_bound_plus",
+      "module": "BryantVerification/CartesianComplete.lean",
+      "trust_boundary": "73",
+      "description": "curve_length_ge_radial_increment: + instead of − in the radial increment",
+      "replace": [
+        {
+          "old": "    Real.sqrt (sq (γ b)) - Real.sqrt (sq (γ a))\n      ≤ ∫ t in a..b,",
+          "new": "    Real.sqrt (sq (γ b)) + Real.sqrt (sq (γ a))\n      ≤ ∫ t in a..b,"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T73e_metric_predicate_A0_two",
+      "module": "BryantVerification/BryantSolitonMetric.lean",
+      "trust_boundary": "73",
+      "description": "BryantCartesianSolitonMetric: A 0 = 2 in the predicate",
+      "replace": [
+        {
+          "old": "  A 0 = 1 ∧\n  (∀ s, 0 < A s) ∧\n  (∀ s, A s + s * B s = 1) ∧",
+          "new": "  A 0 = 2 ∧\n  (∀ s, 0 < A s) ∧\n  (∀ s, A s + s * B s = 1) ∧"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T74a_bridge_nonneg_A",
+      "module": "BryantVerification/CartesianRiemannian.lean",
+      "trust_boundary": "74",
+      "description": "cartRiemannianMetric: 0 ≤ A instead of 0 < A",
+      "replace": [
+        {
+          "old": "noncomputable def cartRiemannianMetric {A B : ℝ → ℝ} (hApos : ∀ s, 0 < A s)",
+          "new": "noncomputable def cartRiemannianMetric {A B : ℝ → ℝ} (hApos : ∀ s, 0 ≤ A s)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T74b_radial_edist_reversed",
+      "module": "BryantVerification/CartesianDistance.lean",
+      "trust_boundary": "74",
+      "description": "ofReal_radial_le_riemannianEDist: inequality reversed",
+      "replace": [
+        {
+          "old": "    ENNReal.ofReal (Real.sqrt (sq y) - Real.sqrt (sq x))\n      ≤ Manifold.riemannianEDist 𝓘(ℝ, Fin N → ℝ) x y := by",
+          "new": "    ENNReal.ofReal (Real.sqrt (sq y) - Real.sqrt (sq x))\n      ≥ Manifold.riemannianEDist 𝓘(ℝ, Fin N → ℝ) x y := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T74c_segment_bound_without_M",
+      "module": "BryantVerification/CartesianDistance.lean",
+      "trust_boundary": "74",
+      "description": "riemannianEDist_le_segment: eigenvalue factor √M dropped",
+      "replace": [
+        {
+          "old": "      ≤ ENNReal.ofReal (Real.sqrt M * Real.sqrt (sq (y - x))) := by",
+          "new": "      ≤ ENNReal.ofReal (Real.sqrt (sq (y - x))) := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T75a_length_bound_without_hxy",
+      "module": "BryantVerification/CartesianDistance.lean",
+      "trust_boundary": "75",
+      "description": "exists_length_lower_bound: hypothesis x ≠ y dropped",
+      "replace": [
+        {
+          "old": "{x y : Fin N → ℝ} (hxy : x ≠ y) :\n    ∃ c : ℝ, 0 < c ∧ ∀ γ : ℝ → (Fin N → ℝ), ContDiff ℝ 1 γ → γ 0 = x → γ 1 = y →",
+          "new": "{x y : Fin N → ℝ} :\n    ∃ c : ℝ, 0 < c ∧ ∀ γ : ℝ → (Fin N → ℝ), ContDiff ℝ 1 γ → γ 0 = x → γ 1 = y →"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T75b_speed_bound_factor_two",
+      "module": "BryantVerification/CartesianDistance.lean",
+      "trust_boundary": "75",
+      "description": "sqrt_mul_norm_le_speed: factor 2 in the lower speed bound",
+      "replace": [
+        {
+          "old": "    Real.sqrt m * ‖v‖ ≤ Real.sqrt (∑ i, ∑ j, gCart A B z i j * v i * v j) := by\n  have hlow",
+          "new": "    2 * Real.sqrt m * ‖v‖ ≤ Real.sqrt (∑ i, ∑ j, gCart A B z i j * v i * v j) := by\n  have hlow"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T75c_exit_radius_two",
+      "module": "BryantVerification/CartesianDistance.lean",
+      "trust_boundary": "75",
+      "description": "exists_length_lower_bound: exit radius capped at 2 instead of 1/2",
+      "replace": [
+        {
+          "old": "set ρ : ℝ := min (‖y - x‖ / 2) (1 / 2) with hρ",
+          "new": "set ρ : ℝ := min (‖y - x‖ / 2) 2 with hρ"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T75d_flat_negation_exists",
+      "module": "BryantVerification/BryantSolitonComplete.lean",
+      "trust_boundary": "75",
+      "description": "flat_not_bryantSolitonData: ¬∃ instead of ¬∀",
+      "replace": [
+        {
+          "old": "    ¬ ∀ s, d.A s = 1 := fun hflat =>",
+          "new": "    ¬ ∃ s, d.A s = 1 := fun hflat =>"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "P75_flat_satisfies_old_predicate",
+      "file": "negative/FlatWitnessOldPredicate.lean",
+      "trust_boundary": "75",
+      "description": "positive control: flat space satisfies the old public predicate BryantCartesianSolitonMetric, which is why BryantSolitonData is the public object",
+      "expect": "ok"
+    },
+    {
+      "id": "T78a_profile_unique_without_tip_value",
+      "module": "BryantVerification/BryantProfileUniqueness.lean",
+      "trust_boundary": "78",
+      "description": "NormalizedBryantProfile.unique_on_Ici: the hypothesis u 0 = 1 is dropped",
+      "replace": [
+        {
+          "old": "    (hu0 : u 0 = 1) :\n    (∀ ξ, 0 ≤ ξ → u ξ = h ξ) ∧ (∀ ξ, 0 < ξ → v ξ = p ξ) := by",
+          "new": "    :\n    (∀ ξ, 0 ≤ ξ → u ξ = h ξ) ∧ (∀ ξ, 0 < ξ → v ξ = p ξ) := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T78b_profile_unique_negative_ray",
+      "module": "BryantVerification/BryantProfileUniqueness.lean",
+      "trust_boundary": "78",
+      "description": "NormalizedBryantProfile.unique_on_Ici: the conclusion is claimed for every ξ, not only ξ ≥ 0",
+      "replace": [
+        {
+          "old": "    (∀ ξ, 0 ≤ ξ → u ξ = h ξ) ∧ (∀ ξ, 0 < ξ → v ξ = p ξ) := by",
+          "new": "    (∀ ξ, u ξ = h ξ) ∧ (∀ ξ, 0 < ξ → v ξ = p ξ) := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T78c_profile_unique_without_second_order",
+      "module": "BryantVerification/BryantProfileUniqueness.lean",
+      "trust_boundary": "78",
+      "description": "NormalizedBryantProfile.unique_on_Ici: the competitor need not solve the second-order equation",
+      "replace": [
+        {
+          "old": "    (huq : ∀ ξ, 0 < ξ → ∃ q : ℝ, HasDerivAt v q ξ ∧ familyResidual n ξ (u ξ) (v ξ) q = 0)\n    (huphys",
+          "new": "    (huq : ∀ ξ, 0 < ξ → ∃ q : ℝ, HasDerivAt v q ξ)\n    (huphys"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T79a_curvature_clause_vanishing",
+      "module": "BryantVerification/ReconstructionCapstone.lean",
+      "trust_boundary": "79",
+      "description": "exists_bryantCartesianSoliton_data: the curvature clause asserts a vanishing diagonal Ricci component",
+      "replace": [
+        {
+          "old": "      ∃ (x : Fin N → ℝ) (σ : Fin N), ricci (gCart A B) (ginvCart A B) x σ σ ≠ 0 := by",
+          "new": "      ∃ (x : Fin N → ℝ) (σ : Fin N), ricci (gCart A B) (ginvCart A B) x σ σ = 0 := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T79b_curvature_slope_bound_dropped",
+      "module": "BryantVerification/ReconstructionCapstone.lean",
+      "trust_boundary": "79",
+      "description": "exists_bryantCartesianSoliton_data: the strict slope bound p 1 ≤ -1e-6 is weakened to p 1 ≤ 0",
+      "replace": [
+        {
+          "old": "    have hp1 : p 1 ≤ -(1 / 1000000 : ℝ) := hpbound 1 ⟨by norm_num, by norm_num⟩",
+          "new": "    have hp1 : p 1 ≤ 0 := (hsign 1 one_pos).2.1"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T79c_curved_field_forall",
+      "module": "BryantVerification/BryantSolitonComplete.lean",
+      "trust_boundary": "79",
+      "description": "BryantSolitonData.curved: ∀ instead of ∃ over the points and directions",
+      "replace": [
+        {
+          "old": "  curved : ∃ (x : Fin N → ℝ) (σ : Fin N), ricci (gCart A B) (ginvCart A B) x σ σ ≠ 0",
+          "new": "  curved : ∀ (x : Fin N → ℝ) (σ : Fin N), ricci (gCart A B) (ginvCart A B) x σ σ ≠ 0"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T79d_ricci_ne_zero_exists",
+      "module": "BryantVerification/BryantSolitonComplete.lean",
+      "trust_boundary": "79",
+      "description": "BryantSolitonData.ricci_ne_zero: ¬∃ instead of ¬∀",
+      "replace": [
+        {
+          "old": "    ¬ ∀ (x : Fin N → ℝ) (σ : Fin N), ricci (gCart d.A d.B) (ginvCart d.A d.B) x σ σ = 0 :=",
+          "new": "    ¬ ∃ (x : Fin N → ℝ) (σ : Fin N), ricci (gCart d.A d.B) (ginvCart d.A d.B) x σ σ = 0 :="
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T80a_coefficient_negative_ray",
+      "module": "BryantVerification/BryantSolitonUniqueness.lean",
+      "trust_boundary": "80",
+      "description": "A_eqOn is incorrectly extended to unused negative squared radii",
+      "replace": [
+        {
+          "old": "theorem A_eqOn : EqOn d₁.A d₂.A (Ici 0) := by",
+          "new": "theorem A_eqOn : EqOn d₁.A d₂.A univ := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T80b_radial_missing_normalization",
+      "module": "BryantVerification/BryantSolitonUniqueness.lean",
+      "trust_boundary": "80",
+      "description": "The second metric arclength normalization is replaced by a duplicate of the first",
+      "replace": [
+        {
+          "old": "    have h₂ := d₂.metric.2.2.1 s",
+          "new": "    have h₂ := d₁.metric.2.2.1 s"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T80c_potential_constant_dropped",
+      "module": "BryantVerification/BryantSolitonUniqueness.lean",
+      "trust_boundary": "80",
+      "description": "Potential equality incorrectly removes the additive tip constant",
+      "replace": [
+        {
+          "old": "    d₁.Fp s - d₂.Fp s = d₁.Fp 0 - d₂.Fp 0 := by",
+          "new": "    d₁.Fp s - d₂.Fp s = 0 := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T80d_distance_doubled",
+      "module": "BryantVerification/BryantSolitonUniqueness.lean",
+      "trust_boundary": "80",
+      "description": "Equal reconstructed metrics are incorrectly claimed to have distances differing by a factor of two",
+      "replace": [
+        {
+          "old": "theorem distance_eq : cartPathInf (N := N) d₁.A d₁.B = cartPathInf d₂.A d₂.B := by",
+          "new": "theorem distance_eq : cartPathInf (N := N) d₁.A d₁.B =\n    (fun x y => 2 * cartPathInf d₂.A d₂.B x y) := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T81a_height_strict_at_tip",
+      "module": "BryantVerification/BryantProfileStrict.lean",
+      "trust_boundary": "81",
+      "description": "Strict height bound is incorrectly extended to xi=0, where h=1",
+      "replace": [
+        {
+          "old": "theorem height_lt_one (hn : 2 < n) {ξ : ℝ} (hξ : 0 < ξ) : h ξ < 1 := by",
+          "new": "theorem height_lt_one (hn : 2 < n) {ξ : ℝ} (hξ : 0 ≤ ξ) : h ξ < 1 := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T81b_slope_sign_reversed",
+      "module": "BryantVerification/BryantProfileStrict.lean",
+      "trust_boundary": "81",
+      "description": "The slope is incorrectly claimed to be positive",
+      "replace": [
+        {
+          "old": "theorem slope_neg (hn : 2 < n) {ξ : ℝ} (hξ : 0 < ξ) : p ξ < 0 := by",
+          "new": "theorem slope_neg (hn : 2 < n) {ξ : ℝ} (hξ : 0 < ξ) : 0 < p ξ := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T81c_flat_dimension_two",
+      "module": "BryantVerification/BryantProfileStrict.lean",
+      "trust_boundary": "81",
+      "description": "Strict negativity of the normalized tip slope incorrectly includes dimension two",
+      "replace": [
+        {
+          "old": "theorem normalizedTipSlope_neg {n : ℝ} (hn : 2 < n)",
+          "new": "theorem normalizedTipSlope_neg {n : ℝ} (hn : 2 ≤ n)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T82a_riemann_radial_sign",
+      "module": "BryantVerification/CartesianRiemann.lean",
+      "trust_boundary": "82",
+      "description": "The radial correction in the full Riemann tensor has the wrong sign",
+      "replace": [
+        {
+          "old": "      + curvatureE P P1 R (sq x) * x σ *\n        ((if ρ = ν then 1 else 0) * x μ",
+          "new": "      - curvatureE P P1 R (sq x) * x σ *\n        ((if ρ = ν then 1 else 0) * x μ"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T82b_ricci_trace_multiplicity",
+      "module": "BryantVerification/CartesianRiemann.lean",
+      "trust_boundary": "82",
+      "description": "The Ricci trace incorrectly uses N instead of N-1",
+      "replace": [
+        {
+          "old": "      (((N : ℝ) - 1) * curvatureC P Q (sq x) + curvatureD Q Q1 R (sq x) * sq x)",
+          "new": "      ((N : ℝ) * curvatureC P Q (sq x) + curvatureD Q Q1 R (sq x) * sq x)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T83a_area_without_independence",
+      "module": "BryantVerification/CartesianPlaneAlgebra.lean",
+      "trust_boundary": "83",
+      "description": "Positive plane area is incorrectly asserted for a dependent pair",
+      "replace": [
+        {
+          "old": "(huv : LinearIndependent ℝ ![u, v])",
+          "new": "(huv : True)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T83b_radial_area_bound_reversed",
+      "module": "BryantVerification/CartesianPlaneAlgebra.lean",
+      "trust_boundary": "83",
+      "description": "The Gram determinant bound for the radial plane weight is reversed",
+      "replace": [
+        {
+          "old": "    radialPlaneWeight x u v ≤ sq x * planeAreaSq u v := by",
+          "new": "    sq x * planeAreaSq u v ≤ radialPlaneWeight x u v := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T84a_tip_scale_two",
+      "module": "BryantVerification/CartesianCurvatureCoefficients.lean",
+      "trust_boundary": "84",
+      "description": "The tip slope conversion incorrectly uses factor two instead of three",
+      "replace": [
+        {
+          "old": "    a = 3 * A1 0 := by",
+          "new": "    a = 2 * A1 0 := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T84b_radial_curvature_doubled",
+      "module": "BryantVerification/CartesianCurvatureCoefficients.lean",
+      "trust_boundary": "84",
+      "description": "The radial curvature reconstructed from the profile is incorrectly doubled",
+      "replace": [
+        {
+          "old": "= -p (s * A s) ∧",
+          "new": "= -2 * p (s * A s) ∧"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T85a_metric_gram_sign",
+      "module": "BryantVerification/CartesianSectional.lean",
+      "trust_boundary": "85",
+      "description": "The metric Gram determinant has a plus instead of a minus",
+      "replace": [
+        {
+          "old": "  metricPair g x u u * metricPair g x v v - metricPair g x u v ^ 2",
+          "new": "  metricPair g x u u * metricPair g x v v + metricPair g x u v ^ 2"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T85b_sectional_numerator_sign",
+      "module": "BryantVerification/CartesianSectional.lean",
+      "trust_boundary": "85",
+      "description": "The sectional numerator g(R(u,v)v,u) is given the wrong sign",
+      "replace": [
+        {
+          "old": "  metricPair g x u (curvatureVector g ginv x u v)",
+          "new": "  -metricPair g x u (curvatureVector g ginv x u v)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T86a_sectional_degenerate_plane",
+      "module": "BryantVerification/BryantPositiveCurvature.lean",
+      "trust_boundary": "86",
+      "description": "The certified sectional positivity theorem incorrectly includes degenerate planes",
+      "replace": [
+        {
+          "old": "(huv : LinearIndependent ℝ ![u, v])",
+          "new": "(huv : True)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T86b_ricci_zero_vector",
+      "module": "BryantVerification/BryantPositiveCurvature.lean",
+      "trust_boundary": "86",
+      "description": "The certified Ricci positivity theorem incorrectly includes the zero vector",
+      "replace": [
+        {
+          "old": "(hv : v ≠ 0)",
+          "new": "(hv : True)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T87a_acceleration_sign",
+      "module": "BryantVerification/BryantProfileSmooth.lean",
+      "trust_boundary": "87",
+      "description": "The regular ODE acceleration has its sign reversed",
+      "replace": [
+        {
+          "old": "HasDerivAt p (bryantAcceleration n t (h t) (p t)) t := by",
+          "new": "HasDerivAt p (-bryantAcceleration n t (h t) (p t)) t := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T87b_bootstrap_at_singular_tip",
+      "module": "BryantVerification/BryantProfileSmooth.lean",
+      "trust_boundary": "87",
+      "description": "The regular ODE bootstrap is incorrectly extended to the singular endpoint",
+      "replace": [
+        {
+          "old": "ContDiffOn ℝ k h (Ioi 0) ∧ ContDiffOn ℝ k p (Ioi 0) := by",
+          "new": "ContDiffOn ℝ k h (Ici 0) ∧ ContDiffOn ℝ k p (Ici 0) := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T88a_negative_squared_radii",
+      "module": "BryantVerification/ReconstructionSmooth.lean",
+      "trust_boundary": "88",
+      "description": "Smooth representatives are incorrectly certified at arbitrary negative squared radii",
+      "replace": [
+        {
+          "old": "(hs : 0 ≤ s) : ContDiffAt ℝ ∞ A s ∧ ContDiffAt ℝ ∞ B s := by",
+          "new": "(hs : True) : ContDiffAt ℝ ∞ A s ∧ ContDiffAt ℝ ∞ B s := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T89a_tip_germ_as_global_analyticity",
+      "module": "BryantVerification/ReconstructionPotential.lean",
+      "trust_boundary": "89",
+      "description": "A local analytic germ is incorrectly promoted to global analyticity of the glued extension",
+      "replace": [
+        {
+          "old": "∧ AnalyticAt ℝ Fp 0 := by",
+          "new": "∧ AnalyticOnNhd ℝ Fp Set.univ := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T90a_untruncated_displacement",
+      "module": "BryantVerification/CartesianDistance.lean",
+      "trust_boundary": "90",
+      "description": "The first-exit estimate incorrectly claims a global untruncated lower comparison",
+      "replace": [
+        {
+          "old": "c * min (‖y - x‖ / 2) (1 / 2) ≤\n        ∫",
+          "new": "c * (‖y - x‖ / 2) ≤\n        ∫"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T91a_potential_constant_discarded",
+      "module": "BryantVerification/BryantSolitonSmooth.lean",
+      "trust_boundary": "91",
+      "description": "Reconstruction incorrectly discards the freely chosen additive constant of the potential",
+      "replace": [
+        {
+          "old": "∀ s, 0 ≤ s → d.Fp s = F s + (d.Fp 0 - F 0) := by",
+          "new": "∀ s, 0 ≤ s → d.Fp s = F s := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T91b_smooth_negative_extension",
+      "module": "BryantVerification/BryantSolitonSmooth.lean",
+      "trust_boundary": "91",
+      "description": "Geometric smoothness is incorrectly replaced by global smoothness of arbitrary scalar extensions",
+      "replace": [
+        {
+          "old": "(∀ s, 0 ≤ s → ContDiffAt ℝ ∞ A s) ∧",
+          "new": "(∀ s, ContDiffAt ℝ ∞ A s) ∧"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T92a_noninverse_coordinate_map",
+      "module": "BryantVerification/CartesianTopology.lean",
+      "trust_boundary": "92",
+      "description": "The inverse of the coordinate homeomorphism is incorrectly made constant",
+      "replace": [
+        {
+          "old": "  invFun := ofPoint",
+          "new": "  invFun := fun _ => ofPoint 0"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T92b_distance_scale",
+      "module": "BryantVerification/CartesianTopology.lean",
+      "trust_boundary": "92",
+      "description": "The ordinary distance is incorrectly twice the finite extended distance",
+      "replace": [
+        {
+          "old": "dist x y = (cartPathInf d.A d.B x.toPoint y.toPoint).toReal := rfl",
+          "new": "dist x y = 2 * (cartPathInf d.A d.B x.toPoint y.toPoint).toReal := rfl"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T93a_continuity_as_smoothness",
+      "module": "BryantVerification/CoordinateSmooth.lean",
+      "trust_boundary": "93",
+      "description": "Continuity alone is incorrectly claimed to ensure smooth partial derivatives",
+      "replace": [
+        {
+          "old": "(hF : ContDiff ℝ ∞ F) (i : Fin N)",
+          "new": "(hF : Continuous F) (i : Fin N)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T94a_unboundedness_discarded",
+      "module": "BryantVerification/GeometricAreaCoordinate.lean",
+      "trust_boundary": "94",
+      "description": "Surjectivity is incorrectly claimed with no area-unboundedness assumption; this tests the proof dependency, not necessity for every possible classification route.",
+      "replace": [
+        {
+          "old": "  unbounded : Tendsto X atTop atTop",
+          "new": "  unbounded : True"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T94b_wrong_monotone_branch",
+      "module": "BryantVerification/GeometricAreaCoordinate.lean",
+      "trust_boundary": "94",
+      "description": "A nowhere-zero coordinate derivative is incorrectly used as if it were positive.",
+      "replace": [
+        {
+          "old": "  slope_pos : ∀ s, 0 ≤ s → 0 < M s",
+          "new": "  slope_pos : ∀ s, 0 ≤ s → M s ≠ 0"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T95a_tip_factor_three_lost",
+      "module": "BryantVerification/GeometricSolitonCompetitor.lean",
+      "trust_boundary": "95",
+      "description": "The geometric tip profile slope is incorrectly A1(0) instead of 3*A1(0).",
+      "replace": [
+        {
+          "old": "theorem profileSlope_zero : radialProfileSlope c.A c.A1 c.A2 0 = 3 * c.A1 0 := by",
+          "new": "theorem profileSlope_zero : radialProfileSlope c.A c.A1 c.A2 0 = c.A1 0 := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T96a_second_derivative_discarded",
+      "module": "BryantVerification/GeometricSolitonReduction.lean",
+      "trust_boundary": "96",
+      "description": "The scalar second derivative is incorrectly replaced by zero in the reverse reduction.",
+      "replace": [
+        {
+          "old": "      (deriv (radialProfileSlope c.A c.A1 c.A2) s / radialAreaSlope c.A c.A1 s) = 0 := by",
+          "new": "      0 = 0 := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T97a_wrong_tip_integral_level",
+      "module": "BryantVerification/GeometricProfileTip.lean",
+      "trust_boundary": "97",
+      "description": "The normalized geometric tip is incorrectly claimed to have first-integral limit three.",
+      "replace": [
+        {
+          "old": "      (𝓝[>] (0 : ℝ)) (𝓝 1) := by",
+          "new": "      (𝓝[>] (0 : ℝ)) (𝓝 3) := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T98a_wrong_global_integral_level",
+      "module": "BryantVerification/GeometricScalarProfile.lean",
+      "trust_boundary": "98",
+      "description": "The derived global first integral is incorrectly claimed to equal three.",
+      "replace": [
+        {
+          "old": "    bryantFirstIntegral (N : ℝ) ξ (c.scalarHeight ξ) (c.scalarSlope ξ) = 1 := by",
+          "new": "    bryantFirstIntegral (N : ℝ) ξ (c.scalarHeight ξ) (c.scalarSlope ξ) = 3 := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T99a_negative_extensions_identified",
+      "module": "BryantVerification/GeometricSolitonUniqueness.lean",
+      "trust_boundary": "99",
+      "description": "Equality of geometric coefficients is incorrectly extended to unused negative squared radii.",
+      "replace": [
+        {
+          "old": "theorem A_eqOn : EqOn c.A d.A (Ici 0) := by",
+          "new": "theorem A_eqOn : EqOn c.A d.A Set.univ := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T99b_potential_constant_discarded",
+      "module": "BryantVerification/GeometricSolitonUniqueness.lean",
+      "trust_boundary": "99",
+      "description": "The freely chosen additive constant of the competitor potential is incorrectly discarded.",
+      "replace": [
+        {
+          "old": "    c.Fp s - d.Fp s = c.Fp 0 - d.Fp 0 := by",
+          "new": "    c.Fp s - d.Fp s = 0 := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T99c_distance_scale_changed",
+      "module": "BryantVerification/GeometricSolitonUniqueness.lean",
+      "trust_boundary": "99",
+      "description": "Equal metrics are incorrectly claimed to give twice the certified path distance.",
+      "replace": [
+        {
+          "old": "theorem distance_eq : cartPathInf (N := N) c.A c.B = cartPathInf d.A d.B := by",
+          "new": "theorem distance_eq : cartPathInf (N := N) c.A c.B = 2 * cartPathInf d.A d.B := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T100a_reconstruction_slope_sign",
+      "module": "BryantVerification/GeometricSolitonWitness.lean",
+      "trust_boundary": "100",
+      "description": "The constructed geometric radial concavity is incorrectly attached to the opposite scalar slope.",
+      "replace": [
+        {
+          "old": "    radialProfileSlope A A1 A2 s = p (s * A s) := by",
+          "new": "    radialProfileSlope A A1 A2 s = -p (s * A s) := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T101a_unbounded_dimension_two",
+      "module": "BryantVerification/GeometricSolitonUnbounded.lean",
+      "trust_boundary": "101",
+      "description": "The strict dimension gap n>2 in the geometric unboundedness theorem is weakened to n>=2.",
+      "replace": [
+        {
+          "old": "    {n : ℝ} (hn : 2 < n) {φ u v K : ℝ → ℝ}",
+          "new": "    {n : ℝ} (hn : 2 ≤ n) {φ u v K : ℝ → ℝ}"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T102a_first_zero_nonnegative_tip",
+      "module": "BryantVerification/GeometricFirstZero.lean",
+      "trust_boundary": "102",
+      "description": "A nonnegative initial value is substituted for the strictly positive first-zero seed.",
+      "replace": [
+        {
+          "old": "    (hc : Continuous f) (h0 : 0 < f 0)",
+          "new": "    (hc : Continuous f) (h0 : 0 ≤ f 0)"
+        },
+        {
+          "old": "    hc.continuousOn ⟨hfb, h0.le⟩",
+          "new": "    hc.continuousOn ⟨hfb, h0⟩"
+        },
+        {
+          "old": "      hc.continuousOn ⟨le_of_not_gt hfy, h0.le⟩",
+          "new": "      hc.continuousOn ⟨le_of_not_gt hfy, h0⟩"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T103a_radial_equation_only_continuous",
+      "module": "BryantVerification/GeometricSolitonUnbounded.lean",
+      "trust_boundary": "103",
+      "description": "Continuity of the potential slope is substituted for the radial differential equation.",
+      "replace": [
+        {
+          "old": "    (hv : ∀ r, 0 < r → HasDerivAt v ((n - 1) * K r) r)",
+          "new": "    (hv : ∀ r, 0 < r → ContinuousAt v r)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T104a_potential_comparison_wrong_sign",
+      "module": "BryantVerification/GeometricSolitonUnbounded.lean",
+      "trust_boundary": "104",
+      "description": "The potential comparison is given the opposite sign, invalidating its nonnegative derivative.",
+      "replace": [
+        {
+          "old": "    let Q : ℝ → ℝ := fun r => v r - (n - 1) / a * u r",
+          "new": "    let Q : ℝ → ℝ := fun r => v r + (n - 1) / a * u r"
+        },
+        {
+          "old": "    let DQ : ℝ → ℝ := fun r => (n - 1) * K r - (n - 1) / a * (φ r * K r)",
+          "new": "    let DQ : ℝ → ℝ := fun r => (n - 1) * K r + (n - 1) / a * (φ r * K r)"
+        },
+        {
+          "old": "      exact (hv r (by linarith)).sub ((hu r (by linarith)).const_mul ((n - 1) / a))",
+          "new": "      exact (hv r (by linarith)).add ((hu r (by linarith)).const_mul ((n - 1) / a))"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T105a_regular_bootstrap_coefficient_sign",
+      "module": "BryantVerification/GeometricSolitonRegular.lean",
+      "trust_boundary": "105",
+      "description": "The algebraic recovery of A2 from the curvature coefficient has the wrong sign of 4*A*A1.",
+      "replace": [
+        {
+          "old": "    (c.A t ^ 2 * radialProfileSlope c.A c.A1 c.A2 t - 4 * c.A t * c.A1 t +",
+          "new": "    (c.A t ^ 2 * radialProfileSlope c.A c.A1 c.A2 t + 4 * c.A t * c.A1 t +"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T106a_regular_uniqueness_constant_discarded",
+      "module": "BryantVerification/GeometricSolitonAutomatic.lean",
+      "trust_boundary": "106",
+      "description": "The weaker geometric uniqueness interface incorrectly fixes the free additive potential constant.",
+      "replace": [
+        {
+          "old": "    ∃ k : ℝ, ∀ x : Fin N → ℝ, c.Fp (sq x) = d.Fp (sq x) + k :=",
+          "new": "    ∀ x : Fin N → ℝ, c.Fp (sq x) = d.Fp (sq x) :="
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T107a_dilation_chain_factor",
+      "module": "BryantVerification/CoordinateDilation.lean",
+      "trust_boundary": "107",
+      "description": "The first derivative under a coordinate dilation loses its required factor a.",
+      "replace": [
+        {
+          "old": "    pderiv i (fun y => f (a • y)) x = a * pderiv i f (a • x) := by",
+          "new": "    pderiv i (fun y => f (a • y)) x = pderiv i f (a • x) := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T108a_cartesian_B_scale",
+      "module": "BryantVerification/CartesianDilation.lean",
+      "trust_boundary": "108",
+      "description": "The rank-one B coefficient loses the a^2 factor in the metric scaling law.",
+      "replace": [
+        {
+          "old": "    gCart (N := N) (fun s => A (a ^ 2 * s)) (fun s => a ^ 2 * B (a ^ 2 * s)) =",
+          "new": "    gCart (N := N) (fun s => A (a ^ 2 * s)) (fun s => B (a ^ 2 * s)) ="
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T109a_distance_square_factor",
+      "module": "BryantVerification/CartesianDilationDistance.lean",
+      "trust_boundary": "109",
+      "description": "The distance is incorrectly scaled by a^2 instead of a.",
+      "replace": [
+        {
+          "old": "    cartPathInf A B (a • x) (a • y) = ENNReal.ofReal a *",
+          "new": "    cartPathInf A B (a • x) (a • y) = ENNReal.ofReal (a ^ 2) *"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T110a_normalization_inverse_ratio",
+      "module": "BryantVerification/GeometricSolitonNormalize.lean",
+      "trust_boundary": "110",
+      "description": "The normalization factor uses the inverse tip-slope ratio.",
+      "replace": [
+        {
+          "old": "  Real.sqrt (normalizedTipSlope (N : ℝ) / (3 * c.A1 0))",
+          "new": "  Real.sqrt ((3 * c.A1 0) / normalizedTipSlope (N : ℝ))"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T111a_homothety_potential_constant",
+      "module": "BryantVerification/GeometricSolitonHomothety.lean",
+      "trust_boundary": "111",
+      "description": "The model comparison discards the free additive potential constant.",
+      "replace": [
+        {
+          "old": "      d.Fp (sq x) + (c.Fp 0 - d.Fp 0) := by",
+          "new": "      d.Fp (sq x) := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T112a_unscaled_tip_wrong_sign",
+      "module": "BryantVerification/GeometricSolitonHomothety.lean",
+      "trust_boundary": "112",
+      "description": "The arbitrary negative-tip construction is incorrectly required to realize a positive slope.",
+      "replace": [
+        {
+          "old": "    ∃ c : UnscaledGeometricSoliton N, 3 * c.A1 0 = t := by",
+          "new": "    ∃ c : UnscaledGeometricSoliton N, 3 * c.A1 0 = -t := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T113a_singleton_fiber_only_nonempty",
+      "module": "BryantVerification/RadialGlobalInverse.lean",
+      "trust_boundary": "113",
+      "description": "The degree-one argument is given only a nonempty tip fiber instead of a singleton.",
+      "replace": [
+        {
+          "old": "    (hp : ∃! x : E, f x = p) : Bijective f := by",
+          "new": "    (hp : ∃ x : E, f x = p) : Bijective f := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T114a_radial_hessian_only_nonnegative",
+      "module": "BryantVerification/RadialPotentialGrowth.lean",
+      "trust_boundary": "114",
+      "description": "A merely nonnegative radial Hessian cannot force a positive growth slope.",
+      "replace": [
+        {
+          "old": "  strict_convexity : ∀ r, 0 < r → 0 < second r",
+          "new": "  strict_convexity : ∀ r, 0 < r → 0 ≤ second r"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T115a_potential_growth_reversed",
+      "module": "BryantVerification/RadialProperness.lean",
+      "trust_boundary": "115",
+      "description": "An upper estimate for the potential replaces the lower coercive estimate.",
+      "replace": [
+        {
+          "old": "    (hg : ∀ x, c * ‖x‖ - C ≤ U (f x))",
+          "new": "    (hg : ∀ x, U (f x) ≤ c * ‖x‖ - C)",
+          "count": 2
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T116a_orbit_rank_may_drop",
+      "module": "BryantVerification/RadialOrbitRank.lean",
+      "trust_boundary": "116",
+      "description": "The orbit dimension is allowed to drop, so a normal differential may lose angular directions.",
+      "replace": [
+        {
+          "old": "(hrank : finrank ℝ A.range = finrank ℝ B.range)",
+          "new": "(hrank : finrank ℝ B.range ≤ finrank ℝ A.range)",
+          "count": 2
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T117a_rotation_orbit_dimension_N",
+      "module": "BryantVerification/RadialRotationAlgebra.lean",
+      "trust_boundary": "117",
+      "description": "The standard angular orbit is incorrectly assigned dimension N instead of N-1.",
+      "replace": [
+        {
+          "old": "    finrank ℝ (rotationTangent x).range = N - 1 := by",
+          "new": "    finrank ℝ (rotationTangent x).range = N := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T118a_radial_potential_square_argument",
+      "module": "BryantVerification/RadialNormalCoordinates.lean",
+      "trust_boundary": "118",
+      "description": "The radial potential is evaluated at radius squared rather than radius.",
+      "replace": [
+        {
+          "old": "    c.potential (c.normal x) = c.radial.value (Real.sqrt (sq x)) := by",
+          "new": "    c.potential (c.normal x) = c.radial.value (CartesianChart.sq x) := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T119a_radial_unit_length_two",
+      "module": "BryantVerification/RadialStandardGeometry.lean",
+      "trust_boundary": "119",
+      "description": "The derived radial arclength gauge is incorrectly given squared length two.",
+      "replace": [
+        {
+          "old": "      (normalDifferential c.globalChart x ((Real.sqrt (sq x))⁻¹ • x)) = 1 := by",
+          "new": "      (normalDifferential c.globalChart x ((Real.sqrt (sq x))⁻¹ • x)) = 2 := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T120a_witness_second_jet_zero",
+      "module": "BryantVerification/RadialChartWitness.lean",
+      "trust_boundary": "120",
+      "description": "The quadratic geometric witness has an inconsistent vanishing second derivative.",
+      "replace": [
+        {
+          "old": "  second _ := 2",
+          "new": "  second _ := 0"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T121a_geodesic_initial_velocity_scaled",
+      "module": "BryantVerification/CoordinateGeodesic.lean",
+      "trust_boundary": "121",
+      "description": "Local existence must preserve the prescribed initial velocity.",
+      "replace": [
+        {
+          "old": "γ t₀ = x ∧ velocity t₀ = v ∧",
+          "new": "γ t₀ = x ∧ velocity t₀ = 2 • v ∧"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T122a_negative_potential_wrong_Ricci_sign",
+      "module": "BryantVerification/CoordinateGeodesicPotential.lean",
+      "trust_boundary": "122",
+      "description": "The second derivative of the negative steady potential has the positive Ricci sign.",
+      "replace": [
+        {
+          "old": "      (tensorEvaluation (ricci g gi (γ t)) (velocity t) (velocity t)) t := by",
+          "new": "      (-tensorEvaluation (ricci g gi (γ t)) (velocity t) (velocity t)) t := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T123a_geodesic_energy_derivative_one",
+      "module": "BryantVerification/CoordinateGeodesicEnergy.lean",
+      "trust_boundary": "123",
+      "description": "Geodesic energy has zero derivative.",
+      "replace": [
+        {
+          "old": "    HasDerivAt (fun s => tensorEvaluation (g (γ s)) (velocity s) (velocity s)) 0 t := by",
+          "new": "    HasDerivAt (fun s => tensorEvaluation (g (γ s)) (velocity s) (velocity s)) 1 t := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T124a_odd_potential_tip_critical",
+      "module": "BryantVerification/RadialGeodesicProfile.lean",
+      "trust_boundary": "124",
+      "description": "Odd symmetry does not force a zero differential at the tip.",
+      "replace": [
+        {
+          "old": "(heven : ∀ x, F (-x) = F x)",
+          "new": "(heven : ∀ x, F (-x) = -F x)",
+          "count": 3
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T125a_identity_tangent_action_critical",
+      "module": "BryantVerification/RadialTipCritical.lean",
+      "trust_boundary": "125",
+      "description": "The identity tangent action cannot replace the central reflection.",
+      "replace": [
+        {
+          "old": "      -ContinuousLinearMap.id ℝ E) :",
+          "new": "      ContinuousLinearMap.id ℝ E) :"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T126a_endpoint_without_completeness",
+      "module": "BryantVerification/RadialGeodesicEndpoint.lean",
+      "trust_boundary": "126",
+      "description": "A bounded-speed curve need not have an endpoint in an incomplete manifold.",
+      "replace": [
+        {
+          "old": "exists_position_limit_of_complete_bounded_speed [CompleteSpace M]",
+          "new": "exists_position_limit_of_complete_bounded_speed"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T127a_complete_geodesic_without_completeness",
+      "module": "BryantVerification/RadialGeodesicComplete.lean",
+      "trust_boundary": "127",
+      "description": "Global geodesic extension uses metric completeness.",
+      "replace": [
+        {
+          "old": "[MetricSpace M] [CompleteSpace M]",
+          "new": "[MetricSpace M]"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T128a_smooth_flow_wrong_initial_value",
+      "module": "BryantVerification/RadialSmoothLocalFlow.lean",
+      "trust_boundary": "128",
+      "description": "The constructed smooth flow preserves the actual initial state.",
+      "replace": [
+        {
+          "old": "∀ x ∈ ball x₀ r, Φ (x, 0) = x ∧",
+          "new": "∀ x ∈ ball x₀ r, Φ (x, 0) = -x ∧"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T129a_normal_family_wrong_initial_velocity",
+      "module": "BryantVerification/RadialCompleteNormalFamily.lean",
+      "trust_boundary": "129",
+      "description": "The complete normal family has the prescribed genuine tangent phase.",
+      "replace": [
+        {
+          "old": "(⟨p, v⟩ : TangentBundle 𝓘(ℝ, Fin N → ℝ) M) :=",
+          "new": "(⟨p, 2 • v⟩ : TangentBundle 𝓘(ℝ, Fin N → ℝ) M) :="
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T130a_intrinsic_Gauss_wrong_sign",
+      "module": "BryantVerification/RadialExponentialGauss.lean",
+      "trust_boundary": "130",
+      "description": "Intrinsic Gauss preserves the initial inner product with its actual sign.",
+      "replace": [
+        {
+          "old": "v w) = inner ℝ v w := by",
+          "new": "v w) = -inner ℝ v w := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T131a_isotropy_off_diagonal_one",
+      "module": "BryantVerification/RadialTensorIsotropy.lean",
+      "trust_boundary": "131",
+      "description": "Reflection invariance forces zero off-diagonal coefficients.",
+      "replace": [
+        {
+          "old": "(hij : i ≠ j) : G (axisPt z r) i j = 0 := by",
+          "new": "(hij : i ≠ j) : G (axisPt z r) i j = 1 := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T132a_angular_barrier_wrong_dimension",
+      "module": "BryantVerification/RadialAngularNoncollapse.lean",
+      "trust_boundary": "132",
+      "description": "The noncollapse barrier needs the strict dimension threshold n>2.",
+      "replace": [
+        {
+          "old": "(hn : 2 < n)",
+          "new": "(hn : 1 < n)",
+          "count": 2
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T132b_Ricci_wrong_initial_branch",
+      "module": "BryantVerification/RadialOrdinaryRicciPositive.lean",
+      "trust_boundary": "132",
+      "description": "The positive Ricci conclusion uses the negative initial radius jet.",
+      "replace": [
+        {
+          "old": "(hbranch : deriv (deriv (normalAngularRadiusProfile (N := N) p z a)) 0 < 0)\n    (x v",
+          "new": "(hbranch : 0 < deriv (deriv (normalAngularRadiusProfile (N := N) p z a)) 0)\n    (x v",
+          "count": 2
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T133a_actual_orbit_rank_wrong_dimension",
+      "module": "BryantVerification/RadialOrdinaryOrbitRank.lean",
+      "trust_boundary": "133",
+      "description": "The actual orbit differential has rank N-1, not N.",
+      "replace": [
+        {
+          "old": "(R.orbitParameter x) 0).toLinearMap.range = N - 1 := by",
+          "new": "(R.orbitParameter x) 0).toLinearMap.range = N := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T133b_tip_branch_nonnegative",
+      "module": "BryantVerification/RadialOrdinaryTipBranch.lean",
+      "trust_boundary": "133",
+      "description": "A zero tip Ricci component does not select the strict positive branch.",
+      "replace": [
+        {
+          "old": "(htip : 0 < tensorEvaluation",
+          "new": "(htip : 0 ≤ tensorEvaluation"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T133c_global_chart_wrong_exponential_scale",
+      "module": "BryantVerification/RadialOrdinaryGlobalChart.lean",
+      "trust_boundary": "133",
+      "description": "The derived chart is the actual normal endpoint map at the original vector.",
+      "replace": [
+        {
+          "old": "hbranch x = framedNormalMap p x := rfl",
+          "new": "hbranch x = framedNormalMap p (2 • x) := rfl"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T134a_radial_average_wrong_interval",
+      "module": "BryantVerification/RadialSmoothSlope.lean",
+      "trust_boundary": "134",
+      "description": "The actual divided difference uses the unit interval.",
+      "replace": [
+        {
+          "old": "∫ t in (0 : ℝ)..1, f (t * r)",
+          "new": "∫ t in (0 : ℝ)..2, f (t * r)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T134b_squared_radius_tip_wrong_factor",
+      "module": "BryantVerification/RadialEvenSquareExtension.lean",
+      "trust_boundary": "134",
+      "description": "The true tip derivative has the factor one half.",
+      "replace": [
+        {
+          "old": "= deriv (deriv a) 0 / 2 := by",
+          "new": "= deriv (deriv a) 0 / 3 := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T134c_squared_radius_without_evenness",
+      "module": "BryantVerification/RadialEvenSquareExtension.lean",
+      "trust_boundary": "134",
+      "description": "Smoothness in r alone does not imply regularity in r squared.",
+      "replace": [
+        {
+          "old": "(heven : ∀ r, a (-r) = a r) :\n    ContDiffOn ℝ ∞",
+          "new": "(heven : ∀ r, a (-r) = a (-r)) :\n    ContDiffOn ℝ ∞"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T135a_longitudinal_wrong_sign",
+      "module": "BryantVerification/RadialRegularSquareCoefficients.lean",
+      "trust_boundary": "135",
+      "description": "The gauge determines the negative divided difference.",
+      "replace": [
+        {
+          "old": "  -dslope A 0 s",
+          "new": "  dslope A 0 s"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T135b_longitudinal_tip_zero",
+      "module": "BryantVerification/RadialRegularSquareCoefficients.lean",
+      "trust_boundary": "135",
+      "description": "The longitudinal coefficient at the tip is the negative angular derivative.",
+      "replace": [
+        {
+          "old": "regularLongitudinalCoefficient A 0 = -deriv A 0",
+          "new": "regularLongitudinalCoefficient A 0 = 0"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T136a_original_metric_wrong_radius",
+      "module": "BryantVerification/RadialOrdinaryRegularCoefficients.lean",
+      "trust_boundary": "136",
+      "description": "The reconstructed coefficient metric equals the actual normal pullback at the same point.",
+      "replace": [
+        {
+          "old": "gCart (regularNormalA p z a) (regularNormalB p z a) x := by",
+          "new": "gCart (regularNormalA p z a) (regularNormalB p z a) (2 • x) := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T136b_adapter_nonstrict_branch",
+      "module": "BryantVerification/RadialOrdinaryR7Adapter.lean",
+      "trust_boundary": "136",
+      "description": "The adapter must select the strict nonflat initial branch.",
+      "replace": [
+        {
+          "old": "(hbranch : deriv (deriv (normalAngularRadiusProfile (N := N) p z a)) 0 < 0)",
+          "new": "(hbranch : deriv (deriv (normalAngularRadiusProfile (N := N) p z a)) 0 ≤ 0)",
+          "count": 2
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T137a_model_differential_chain_reversed",
+      "module": "BryantVerification/RadialModelDifferential.lean",
+      "trust_boundary": "137",
+      "description": "The actual manifold differential obeys the ordered chain rule.",
+      "replace": [
+        {
+          "old": "(modelDifferential (N := N) G (F x)).comp (modelDifferential (N := N) F x)",
+          "new": "(modelDifferential (N := N) F x).comp (modelDifferential (N := N) G (F x))"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T137b_presentation_metric_wrong_scale",
+      "module": "BryantVerification/RadialSolitonPresentation.lean",
+      "trust_boundary": "137",
+      "description": "The derived presentation retains the original metric without an extra factor.",
+      "replace": [
+        {
+          "old": "gCLM coefficients.A coefficients.B x v w",
+          "new": "2 * gCLM coefficients.A coefficients.B x v w"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T137c_intrinsic_metric_linear_factor",
+      "module": "BryantVerification/RadialPresentationHomothety.lean",
+      "trust_boundary": "137",
+      "description": "A positive homothety scales the metric tensor by the square.",
+      "replace": [
+        {
+          "old": "a ^ 2 * intrinsicMetric q v w",
+          "new": "a * intrinsicMetric q v w"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T137d_tip_potential_constant_reversed",
+      "module": "BryantVerification/RadialPresentationHomothety.lean",
+      "trust_boundary": "137",
+      "description": "The potential constant has the actual ordered difference of tip values.",
+      "replace": [
+        {
+          "old": "f' q + (f p - f' p')",
+          "new": "f' q + (f' p' - f p)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T137e_uncertified_dimension_seven",
+      "module": "BryantVerification/RadialOrdinaryHomothety.lean",
+      "trust_boundary": "137",
+      "description": "The unconditional classification uses the certified dimensions 3 through 6.",
+      "replace": [
+        {
+          "old": "(hN : SupportedBryantDimension (N : ℝ))",
+          "new": "(hN : SupportedBryantDimension (N : ℝ) ∨ (N : ℝ) = 7)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T138a_unequal_tip_values",
+      "module": "BryantVerification/ScalarDirectUniqueness.lean",
+      "trust_boundary": "138",
+      "description": "Direct local comparison requires equal normalized tip values.",
+      "replace": [
+        {
+          "old": "(hk : ClassicalScalarTipGerm n k a)",
+          "new": "(hk : ClassicalScalarTipGerm n k (a + 1))"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T138b_wrong_height_at_tip",
+      "module": "BryantVerification/ScalarTipGerm.lean",
+      "trust_boundary": "138",
+      "description": "Restoring h=1+xi*u must use the actual regular tip height.",
+      "replace": [
+        {
+          "old": "(hH0 : H 0 = 1)",
+          "new": "(hH0 : H 0 = 2)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T139a_wrong_arclength_identity",
+      "module": "BryantVerification/GeometricDirectUniqueness.lean",
+      "trust_boundary": "139",
+      "description": "The common scalar profile reconstructs the original arclength, with its exact factor.",
+      "replace": [
+        {
+          "old": "reconRadius c.scalarHeight (radialArea c.A (r ^ 2)) = r := by",
+          "new": "reconRadius c.scalarHeight (radialArea c.A (r ^ 2)) = 2 * r := by"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T139b_erased_potential_constant",
+      "module": "BryantVerification/GeometricDirectUniqueness.lean",
+      "trust_boundary": "139",
+      "description": "The two potentials retain their independent additive constants.",
+      "replace": [
+        {
+          "old": "c.Fp s - e.Fp s = c.Fp 0 - e.Fp 0 := by\n  rcases",
+          "new": "c.Fp s - e.Fp s = 0 := by\n  rcases"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T140a_wrong_scale_ratio",
+      "module": "BryantVerification/GeometricDirectHomothety.lean",
+      "trust_boundary": "140",
+      "description": "The comparison scale is the ratio of the two normalization factors.",
+      "replace": [
+        {
+          "old": "let a := c.normalizationFactor / e.normalizationFactor",
+          "new": "let a := c.normalizationFactor * e.normalizationFactor"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T140b_nonstrict_original_branch",
+      "module": "BryantVerification/RadialOrdinaryDirectHomothety.lean",
+      "trust_boundary": "140",
+      "description": "The public all-dimensional theorem still requires the nonflat positive tip branch.",
+      "replace": [
+        {
+          "old": "(htip : 0 < tensorEvaluation",
+          "new": "(htip : 0 ≤ tensorEvaluation"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T140c_dimension_two_extension",
+      "module": "BryantVerification/RadialOrdinaryDirectHomothety.lean",
+      "trust_boundary": "140",
+      "description": "The all-dimensional result has the stated lower dimension bound N>=3.",
+      "replace": [
+        {
+          "old": "(hN : 3 ≤ N)",
+          "new": "(hN : 2 ≤ N)"
+        }
+      ],
+      "expect": "error"
+    },
+    {
+      "id": "T140d_dimension_seven_direct",
+      "file": "negative/R14DimensionSeven.lean",
+      "trust_boundary": "140",
+      "description": "The ordinary N=7 interface compiles without a certified model or SupportedBryantDimension.",
+      "expect": "ok"
+    }
+  ]
+}

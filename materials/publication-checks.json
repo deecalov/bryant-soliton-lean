@@ -1,0 +1,193 @@
+{
+  "schema": "bryant-public-source-edition-v2",
+  "edition": "English",
+  "verified_utc": "2026-12-08T08:17:06.055505+00:00",
+  "baseline_public_commit": "57acd922665db228b78f2d436f598fbb2985105a",
+  "review_snapshot_record": "materials/review-snapshot-2026-12-05.json",
+  "prior_public_record": {
+    "path": "materials/provenance/public-edition-57acd92.json",
+    "sha256": "0d38a530938c03cac2805792a8feaaa14f212b096c85840f1d308f1aad4df6c4"
+  },
+  "scientific_sources": {
+    "lean_files": 5840,
+    "byte_identical_to_prior_edition": 5837,
+    "files_with_translated_comments": 3,
+    "translated_comment_blocks": 15,
+    "comment_correspondence": "materials/english-source-map.json",
+    "comment_correspondence_sha256": "143c69983cc4f78b0283a4085360850b3c787c2e1eff645d51d5673ef6bfa707",
+    "geometry_registry": {
+      "path": "geometry/provenance/SOURCES.json",
+      "sha256": "83b70fc4bbc664799bc895a937fbe40c549ad9f3f6cab9587e4c6203a87e8a59",
+      "modules": 1045,
+      "rows_with_translated_comments": 2,
+      "historical_registry": {
+        "path": "materials/provenance/geometry-sources-20261203.json",
+        "sha256": "f69f31c09f86afa158a4867c106b7e76ad3b75092215ca2c08163ec1e8442a3e"
+      }
+    }
+  },
+  "classification": {
+    "local_modules": 1557,
+    "historical_source_hash": "0a93c173ee102b7168bc9be338b877fca48f2731d3ac449fdbdbacd33c9dd58a",
+    "english_source_hash": "ce5a2625e3d2d7a61fd4cba2198814400e388eaa4345d9d995e97f30acf7f285",
+    "translated_closure_modules": [
+      "BryantVerification.CovarianceTransfer"
+    ],
+    "fresh_modules": [
+      "BryantVerification.CovarianceTransfer",
+      "BryantSymmetry.Classification",
+      "BryantModelComparison",
+      "BryantModelMembership",
+      "BryantModelClassification"
+    ],
+    "prior_objects_reused": 1552,
+    "trust": 0,
+    "leanchecker_exit_code": 0,
+    "objects": {
+      "BryantVerification.CovarianceTransfer": "2b18d2e1c53ebdc7c7c151320e6c76c0a7e946e41f55c89450a95c57555c725a",
+      "BryantSymmetry.Classification": "9b33a3aca8e45215fb454a7bfce0461354644f0b9eccf4daa6fb7302d5aa2245",
+      "BryantModelComparison": "94b46d55e57dab041e8bfb16a865168ac8093bd99e8415abec84133f0ffabd46",
+      "BryantModelMembership": "a1ae32b1d3c5f762ddf1944fd985e53287a96bacbe714f33d7e319049b5b1842",
+      "BryantModelClassification": "2f80adb0f0e9b0c130ace1dc52bafe43d1fcd1e23df683785b3e2fe19596b547"
+    },
+    "axioms": {
+      "BryantVerification.Symmetry.steady_noncollapsed_faithful_action": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BryantVerification.Symmetry.steady_noncollapsed_homothetic_bryant": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BryantVerification.Symmetry.certifiedBryantModel3_membership": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "standalone_module": "BryantSymmetry.SolitonTensorCylinderLimit",
+    "standalone_olean_sha256": "7029548c1156d524e0f6056c3039ef24ddc82e4ea8b9c2a697a5162b7f002265",
+    "standalone_leanchecker_exit_code": 0
+  },
+  "numerical_registry": {
+    "binding": {
+      "schema": "project-proof-inputs-v1",
+      "sha256": "1281566fc78ce86729a7e133b9b72931af00ce581378fc0699da301b6779cee2",
+      "files": 5894
+    },
+    "claims": 1306,
+    "controls": {
+      "controls": 157,
+      "expect_error": 155,
+      "expect_ok": 2,
+      "pass": 157,
+      "fail": 0,
+      "invalid": 0,
+      "abort": 0,
+      "baselines": 91,
+      "baselines_pass": 91
+    },
+    "axiom_record_sha256": "b093d83580e6baa84a8c075e843aebbbdc21b4f58c81927d14fc75428d47d8b8",
+    "controls_record_sha256": "7498ede5ced2a7a99eced2c62efb1e0d3e9061cf4baf1f4d47d51404a4fe3ddc",
+    "numerical_covariance_source_rechecked_with": "Lean 4.34.0-rc1, --trust=0",
+    "numerical_covariance_olean_sha256": "a5a3b2cfad0474f887fbe6f93e114e376a19282f3f2af9b7bbd63b5f5ec14bc8",
+    "complete_atlas_replay_performed": false,
+    "complete_csv_parse_performed": false
+  },
+  "supplementary_files": {
+    "illustrations": {
+      "2026-11-16": {
+        "pdf": "materials/infographic-2026-11-16/bryant-proven-results-en.pdf",
+        "sha256": "45340dc9465d9978e403c1b9164893a75e334b4da3d2ad04d620ab030b9798a5",
+        "pages": 14,
+        "bookmarks": 14,
+        "internal_links": 0,
+        "pdf_language": "en",
+        "canvas": "A3 landscape",
+        "layout_overflows": 0,
+        "rerender_byte_identical": true
+      },
+      "2026-12-04": {
+        "pdf": "materials/infographic-2026-12-04/bryant-proven-results-en.pdf",
+        "sha256": "a5b75d04f4c112535b95e7148a9aec744cae09d7987b89daea5e1dc3e15e93f3",
+        "pages": 14,
+        "bookmarks": 14,
+        "internal_links": 30,
+        "pdf_language": "en",
+        "canvas": "A3 landscape",
+        "layout_overflows": 0,
+        "rerender_byte_identical": true,
+        "page_images_matching_pdf_pixels": 14,
+        "overview_sha256": "964baea5ea9432e1ea529becb246ebcae785d1264a63ed2b11324a5103e86272"
+      }
+    },
+    "dependency_catalog": {
+      "rows": 14197,
+      "original_csv_sha256": "8a4b28c21b7e09191944897e72c5600d07ccb106aee6ee3036385617ba47eb53",
+      "english_csv_sha256": "759b42638b1b474c8ed83d4b7f383eb60bcf2c645792254490c19938e56072fa",
+      "translated_fields": [
+        "area_label",
+        "branch_label",
+        "domain_label",
+        "role_label",
+        "topic",
+        "topic_label"
+      ],
+      "invariant_fields": [
+        "module",
+        "domain",
+        "area",
+        "subsystem",
+        "topic_basis",
+        "role",
+        "branch",
+        "r13",
+        "lines",
+        "bytes",
+        "proof_commands",
+        "definition_commands",
+        "direct_import_count",
+        "direct_external_count",
+        "direct_users",
+        "transitive_import_count",
+        "transitive_users",
+        "dependency_depth",
+        "source_sha256",
+        "source_url",
+        "title"
+      ],
+      "topic_prefix_preserved": true,
+      "ordered_invariant_values_sha256": "31ce1e2209fbea1ff48fc26e7946fd60f578b7e8bc8d4dee747b8abf13ac5727"
+    }
+  },
+  "reference_outputs_outside_portable_manifest": {
+    "external/mpfi_reproducer/output/precision_128/code/mpfi_spline_certificate.cpp": "c2acd15bc2f140d82b0cb17272c48a281f2de93f04d2e7a286f0c5fae94ab68b",
+    "external/mpfi_reproducer/output/precision_128/results/atlas_data.bin": "6c0e3fcf4a072439e3fa8d2e185df1ee1e770c4366268bae1a6a69dcba049fb8",
+    "external/mpfi_reproducer/output/precision_128/results/mpfi_box_certificate.csv.gz": "38b568dd8ceeb007883aa24d3a4b9a8f909c85679c8e92c4139d0ff5c62a5f41",
+    "external/mpfi_reproducer/output/precision_128/results/mpfi_certificate_summary.json": "c07ac1a35ef18c1d8d0c1739b5a3327913f958f220d78b6dfa21c0869a09f0ea",
+    "external/mpfi_reproducer/output/precision_128/results/MPFI_FIXED_CERTIFICATE_AUDIT.json": "bf20ec45098b48ecd6d9d4815eef47af4389ebe295d557d71d89d721aadfaefc",
+    "external/mpfi_reproducer/output/precision_128/results/seed_boxes.bin": "b6b9a3a36b140f1f8c1a81249ba93b8298ef6120c8f9c44e2a09552c791ed02a",
+    "external/mpfi_reproducer/output/precision_128/results/seed_boxes_original.bin": "dc5816007ccb7f610ee83141c7de6a35f022073b873e5bb5cdeb6223eed47b91",
+    "external/mpfi_reproducer/output/precision_256/code/mpfi_spline_certificate.cpp": "c2acd15bc2f140d82b0cb17272c48a281f2de93f04d2e7a286f0c5fae94ab68b",
+    "external/mpfi_reproducer/output/precision_256/results/atlas_data.bin": "6c0e3fcf4a072439e3fa8d2e185df1ee1e770c4366268bae1a6a69dcba049fb8",
+    "external/mpfi_reproducer/output/precision_256/results/mpfi_box_certificate.csv.gz": "38b568dd8ceeb007883aa24d3a4b9a8f909c85679c8e92c4139d0ff5c62a5f41",
+    "external/mpfi_reproducer/output/precision_256/results/mpfi_certificate_summary.json": "f1f4891b497a0bec51352c0458384c7e0966fea6766a77cea05cd2f0c50069e1",
+    "external/mpfi_reproducer/output/precision_256/results/MPFI_FIXED_CERTIFICATE_AUDIT.json": "cb4eedecb9f74075de11a2ccc3d5c4e21ea87abd7bb0505af921c53bfa6094a4",
+    "external/mpfi_reproducer/output/precision_256/results/seed_boxes.bin": "b6b9a3a36b140f1f8c1a81249ba93b8298ef6120c8f9c44e2a09552c791ed02a",
+    "external/mpfi_reproducer/output/precision_256/results/seed_boxes_original.bin": "dc5816007ccb7f610ee83141c7de6a35f022073b873e5bb5cdeb6223eed47b91",
+    "external/mpfi_reproducer/output/precision_384/code/mpfi_spline_certificate.cpp": "c2acd15bc2f140d82b0cb17272c48a281f2de93f04d2e7a286f0c5fae94ab68b",
+    "external/mpfi_reproducer/output/precision_384/results/atlas_data.bin": "6c0e3fcf4a072439e3fa8d2e185df1ee1e770c4366268bae1a6a69dcba049fb8",
+    "external/mpfi_reproducer/output/precision_384/results/mpfi_box_certificate.csv.gz": "38b568dd8ceeb007883aa24d3a4b9a8f909c85679c8e92c4139d0ff5c62a5f41",
+    "external/mpfi_reproducer/output/precision_384/results/mpfi_certificate_summary.json": "ac8f3fecf3448907b89344d6757683be878c0fb95d5d643743293b63c54b3881",
+    "external/mpfi_reproducer/output/precision_384/results/MPFI_FIXED_CERTIFICATE_AUDIT.json": "cb4eedecb9f74075de11a2ccc3d5c4e21ea87abd7bb0505af921c53bfa6094a4",
+    "external/mpfi_reproducer/output/precision_384/results/seed_boxes.bin": "b6b9a3a36b140f1f8c1a81249ba93b8298ef6120c8f9c44e2a09552c791ed02a",
+    "external/mpfi_reproducer/output/precision_384/results/seed_boxes_original.bin": "dc5816007ccb7f610ee83141c7de6a35f022073b873e5bb5cdeb6223eed47b91"
+  }
+}

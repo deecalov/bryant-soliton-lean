@@ -1,0 +1,314 @@
+[
+  {
+    "name": "BryantVerification.Killing.weighted_laplacian_nonpos_at_localMax",
+    "file": "project/BryantSymmetry/DriftMaximum.lean",
+    "line": 19,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.weighted_strict_maximum",
+    "file": "project/BryantSymmetry/DriftMaximum.lean",
+    "line": 33,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.weighted_weak_maximum",
+    "file": "project/BryantSymmetry/DriftMaximum.lean",
+    "line": 49,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.SmoothVectorField",
+    "file": "project/BryantSymmetry/KillingCorrection.lean",
+    "line": 18,
+    "kind": "abbrev"
+  },
+  {
+    "name": "BryantVerification.Killing.killingDeformation",
+    "file": "project/BryantSymmetry/KillingCorrection.lean",
+    "line": 23,
+    "kind": "def"
+  },
+  {
+    "name": "BryantVerification.Killing.killingFields",
+    "file": "project/BryantSymmetry/KillingCorrection.lean",
+    "line": 36,
+    "kind": "def"
+  },
+  {
+    "name": "BryantVerification.Killing.potentialGradientSection",
+    "file": "project/BryantSymmetry/KillingCorrection.lean",
+    "line": 39,
+    "kind": "def"
+  },
+  {
+    "name": "BryantVerification.Killing.correctedRotation",
+    "file": "project/BryantSymmetry/KillingCorrection.lean",
+    "line": 44,
+    "kind": "def"
+  },
+  {
+    "name": "BryantVerification.Killing.correctedRotation_defect",
+    "file": "project/BryantSymmetry/KillingCorrection.lean",
+    "line": 48,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.correctedRotation_isKilling",
+    "file": "project/BryantSymmetry/KillingCorrection.lean",
+    "line": 62,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.paperPotential_laplacian",
+    "file": "project/BryantSymmetry/PotentialDrift.lean",
+    "line": 20,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.vectorDrift_potentialGradient",
+    "file": "project/BryantSymmetry/PotentialDrift.lean",
+    "line": 31,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.correctedRotation_homogeneous",
+    "file": "project/BryantSymmetry/PotentialDrift.lean",
+    "line": 65,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.power_barrier_algebra",
+    "file": "project/BryantSymmetry/PowerBarrier.lean",
+    "line": 16,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.shiftedPotential",
+    "file": "project/BryantSymmetry/PowerBarrier.lean",
+    "line": 35,
+    "kind": "def"
+  },
+  {
+    "name": "BryantVerification.Killing.shiftedPotential_gradient",
+    "file": "project/BryantSymmetry/PowerBarrier.lean",
+    "line": 39,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.shiftedPotential_weighted_laplacian",
+    "file": "project/BryantSymmetry/PowerBarrier.lean",
+    "line": 48,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.positivePower",
+    "file": "project/BryantSymmetry/PowerBarrier.lean",
+    "line": 59,
+    "kind": "def"
+  },
+  {
+    "name": "BryantVerification.Killing.weighted_power_barrier",
+    "file": "project/BryantSymmetry/PowerBarrier.lean",
+    "line": 64,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.steady_power_barrier",
+    "file": "project/BryantSymmetry/PowerBarrier.lean",
+    "line": 79,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.weightedRoughLaplacian_const_smul",
+    "file": "project/BryantSymmetry/TensorDriftOperator.lean",
+    "line": 21,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.tensorDriftComponents",
+    "file": "project/BryantSymmetry/TensorDriftOperator.lean",
+    "line": 57,
+    "kind": "def"
+  },
+  {
+    "name": "BryantVerification.Killing.tensorDriftComponents_Ricci",
+    "file": "project/BryantSymmetry/TensorDriftOperator.lean",
+    "line": 64,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.tensorDriftComponents_smul",
+    "file": "project/BryantSymmetry/TensorDriftOperator.lean",
+    "line": 86,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.tensorDriftComponents_const_Ricci",
+    "file": "project/BryantSymmetry/TensorDriftOperator.lean",
+    "line": 97,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.tensorDriftComponents_add",
+    "file": "project/BryantSymmetry/TensorDriftOperator.lean",
+    "line": 104,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.tensorDriftLinearMap",
+    "file": "project/BryantSymmetry/TensorDriftOperator.lean",
+    "line": 120,
+    "kind": "def"
+  },
+  {
+    "name": "BryantVerification.Killing.tensorDriftKernel",
+    "file": "project/BryantSymmetry/TensorDriftOperator.lean",
+    "line": 127,
+    "kind": "def"
+  },
+  {
+    "name": "BryantVerification.Killing.ricci_span_le_tensorDriftKernel",
+    "file": "project/BryantSymmetry/TensorDriftOperator.lean",
+    "line": 131,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.vectorNormSquared",
+    "file": "project/BryantSymmetry/VectorBochner.lean",
+    "line": 20,
+    "kind": "def"
+  },
+  {
+    "name": "BryantVerification.Killing.vector_norm_laplacian",
+    "file": "project/BryantSymmetry/VectorBochner.lean",
+    "line": 24,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.vector_norm_weighted_laplacian",
+    "file": "project/BryantSymmetry/VectorBochner.lean",
+    "line": 100,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.vector_norm_weighted_lower_bound",
+    "file": "project/BryantSymmetry/VectorBochner.lean",
+    "line": 113,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.vector_norm_gradient_bound",
+    "file": "project/BryantSymmetry/VectorBochner.lean",
+    "line": 122,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.regularizedVectorNorm_apply",
+    "file": "project/BryantSymmetry/VectorBoundaryEstimate.lean",
+    "line": 19,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.vector_boundary_estimate",
+    "file": "project/BryantSymmetry/VectorBoundaryEstimate.lean",
+    "line": 25,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.vector_zero_boundary_unique",
+    "file": "project/BryantSymmetry/VectorBoundaryEstimate.lean",
+    "line": 62,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.vector_dirichlet_unique",
+    "file": "project/BryantSymmetry/VectorBoundaryEstimate.lean",
+    "line": 82,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.lc_roughLap_add",
+    "file": "project/BryantSymmetry/VectorDriftOperator.lean",
+    "line": 19,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.lc_roughLap_smul",
+    "file": "project/BryantSymmetry/VectorDriftOperator.lean",
+    "line": 60,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.vectorDrift",
+    "file": "project/BryantSymmetry/VectorDriftOperator.lean",
+    "line": 70,
+    "kind": "def"
+  },
+  {
+    "name": "BryantVerification.Killing.vectorDriftLinearMap",
+    "file": "project/BryantSymmetry/VectorDriftOperator.lean",
+    "line": 75,
+    "kind": "def"
+  },
+  {
+    "name": "BryantVerification.Killing.vector_correction_homogeneous",
+    "file": "project/BryantSymmetry/VectorDriftOperator.lean",
+    "line": 97,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.regularized_kato_algebra",
+    "file": "project/BryantSymmetry/VectorKato.lean",
+    "line": 15,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.regularizedNormSquare",
+    "file": "project/BryantSymmetry/VectorKato.lean",
+    "line": 33,
+    "kind": "def"
+  },
+  {
+    "name": "BryantVerification.Killing.regularizedNormSquare_pos",
+    "file": "project/BryantSymmetry/VectorKato.lean",
+    "line": 37,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.regularizedVectorNorm",
+    "file": "project/BryantSymmetry/VectorKato.lean",
+    "line": 43,
+    "kind": "def"
+  },
+  {
+    "name": "BryantVerification.Killing.regularizedNormSquare_gradient",
+    "file": "project/BryantSymmetry/VectorKato.lean",
+    "line": 48,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.regularized_vector_kato",
+    "file": "project/BryantSymmetry/VectorKato.lean",
+    "line": 56,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.regularized_vector_kato_source",
+    "file": "project/BryantSymmetry/VectorKato.lean",
+    "line": 81,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.shiftedPotential_sublevel_compact",
+    "file": "project/BryantSymmetry/VectorSublevelEstimate.lean",
+    "line": 18,
+    "kind": "theorem"
+  },
+  {
+    "name": "BryantVerification.Killing.steady_vector_sublevel_estimate",
+    "file": "project/BryantSymmetry/VectorSublevelEstimate.lean",
+    "line": 28,
+    "kind": "theorem"
+  }
+]

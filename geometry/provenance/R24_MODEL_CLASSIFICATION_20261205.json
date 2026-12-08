@@ -1,0 +1,297 @@
+{
+  "schema": "bryant-r24-model-existence-and-uniqueness-v1",
+  "pass": true,
+  "finished_utc": "2026-12-05T00:28:49.584257+00:00",
+  "source_tree_base_commit": "e898c14632eccb4a91405db2a25c8ca8125e1276",
+  "reproduce": "python scripts/build_model_comparison.py --classification",
+  "theorem": "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+  "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "lean_executable_sha256": "af49bacfabaa1fea71332ca0feae0fa1a60912219d5902291adc79f905bffb8d",
+  "leanchecker_executable_sha256": "31b506f83737b7d629fd11699df5aaf88c3b50be23c28219e6b283f0de98f85c",
+  "model_sources": {
+    "local_modules": 1557,
+    "sha256_sorted_compact_json": "0a93c173ee102b7168bc9be338b877fca48f2731d3ac449fdbdbacd33c9dd58a",
+    "historical_subsets_verified": {
+      "BryantModelComparison": {
+        "modules": 1554,
+        "source_manifest_sha256": "c7bd44e96fe883df309d39a0c36c9f5ec0de92b9e6b9045a52dba388cb1b0098"
+      },
+      "BryantModelMembership": {
+        "modules": 1556,
+        "source_manifest_sha256": "7a35a41dfea32dc5a7baa3044a9b191b628c39831c1c9284fd99f2af50450014"
+      }
+    },
+    "geometry_dependency_lock_sha256": "8cdf3d9c1f6fa43d224b3d7d6e2c6570843481e28587ca68988d01f8ad8e2efb",
+    "principal_sources": {
+      "BryantSymmetry.Classification": {
+        "path": "geometry/src/BryantSymmetry/Classification.lean",
+        "sha256": "f8ac885bea676b524491993749b8fb31a69c01925d7301b2063d4f262ba7f454"
+      },
+      "BryantModelComparison": {
+        "path": "geometry/model/BryantModelComparison.lean",
+        "sha256": "8b30eb81c6beb43b8450935a68b76288299dbe5558f1e5063856a2d51f8b5cb0"
+      },
+      "BryantModelMembership": {
+        "path": "geometry/model/BryantModelMembership.lean",
+        "sha256": "ca9f5cb8f6bda960797e44caa1d318d74772fb079552ce0bcbd6a2f72d5cc59c"
+      },
+      "BryantModelClassification": {
+        "path": "geometry/model/BryantModelClassification.lean",
+        "sha256": "db5f996832a566bcd3d23fb57a51724eae768904a9a6d2e4384d4b35f2401e0d"
+      }
+    }
+  },
+  "rebuild": {
+    "trust": 0,
+    "fresh_local_modules": [
+      "BryantSymmetry.Classification",
+      "BryantModelComparison",
+      "BryantModelMembership",
+      "BryantModelClassification"
+    ],
+    "remaining_local_modules_from_prior_build": 1553,
+    "olean_sha256": {
+      "BryantSymmetry.Classification": "9b33a3aca8e45215fb454a7bfce0461354644f0b9eccf4daa6fb7302d5aa2245",
+      "BryantModelComparison": "94b46d55e57dab041e8bfb16a865168ac8093bd99e8415abec84133f0ffabd46",
+      "BryantModelMembership": "a1ae32b1d3c5f762ddf1944fd985e53287a96bacbe714f33d7e319049b5b1842",
+      "BryantModelClassification": "2f80adb0f0e9b0c130ace1dc52bafe43d1fcd1e23df683785b3e2fe19596b547"
+    }
+  },
+  "leanchecker": {
+    "mode": "target modules replayed against their imports",
+    "exit_code": 0,
+    "modules": [
+      "BryantSymmetry.Classification",
+      "BryantModelComparison",
+      "BryantModelMembership",
+      "BryantModelClassification"
+    ]
+  },
+  "axioms": {
+    "BryantVerification.Symmetry.steady_noncollapsed_faithful_action": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BryantVerification.Symmetry.steady_noncollapsed_homothetic_bryant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BryantVerification.Symmetry.certifiedBryantModel3_membership": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "lake": {
+    "pinned_package_checkouts": {
+      "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f",
+      "DifferentialGeometry": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+    },
+    "package_tracked_files_clean": true,
+    "lake_env_source_check_trust": 0,
+    "axioms": {
+      "BryantVerification.Symmetry.steady_noncollapsed_faithful_action": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BryantVerification.Symmetry.steady_noncollapsed_homothetic_bryant": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BryantVerification.Symmetry.certifiedBryantModel3_membership": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "neck_source_sha256": "c050e543616168f05dc154a284cbf0ba90c9edc3a3d890fc9b7542b60861fe77",
+    "neck_axioms": {
+      "BryantVerification.TensorChart.levelRicciDeviation_eq_zero_of_kernel": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BryantVerification.TensorChart.kernel_residual_tendstoUniformlyOn": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "BryantVerification.TensorChart.neckTensorCylinderLimitBefore_of_rigidity": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "proof_dependency_walk": {
+    "witness_paths": {
+      "BryantVerification.bryantSolitonData_dim3": [
+        "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+        "BryantVerification.Symmetry.certifiedBryantModel3",
+        "BryantVerification.bryantSolitonData_dim3"
+      ],
+      "BryantVerification.UpstreamAdapter.coordinate_steady_to_intrinsic": [
+        "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+        "BryantVerification.Symmetry.certifiedBryantKappa3_pos",
+        "BryantVerification.Symmetry.certifiedBryantModel3_steady_noncollapsed",
+        "_private.BryantModelMembership.0.BryantVerification.Symmetry.model_steady",
+        "BryantVerification.UpstreamAdapter.coordinate_steady_to_intrinsic"
+      ],
+      "BryantVerification.Symmetry.steady_noncollapsed_homothetic_bryant": [
+        "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+        "BryantVerification.Symmetry.steady_noncollapsed_homothetic_bryant"
+      ],
+      "BryantVerification.Symmetry.rotationalSymmetryGoal": [
+        "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+        "BryantVerification.Symmetry.steady_noncollapsed_homothetic_bryant",
+        "BryantVerification.Symmetry.steady_noncollapsed_normal_presentation",
+        "BryantVerification.Symmetry.rotationalSymmetryGoal"
+      ],
+      "BryantVerification.Symmetry.certifiedBryantPotential3": [
+        "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+        "BryantVerification.Symmetry.certifiedBryantPotential3"
+      ],
+      "BryantVerification.Symmetry.certifiedBryantModel3_membership": [
+        "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+        "BryantVerification.Symmetry.certifiedBryantModel3_membership"
+      ],
+      "BryantVerification.Symmetry.certifiedBryantModel3": [
+        "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+        "BryantVerification.Symmetry.certifiedBryantModel3"
+      ],
+      "BryantVerification.Symmetry.certifiedBryantMetric3": [
+        "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+        "BryantVerification.Symmetry.certifiedBryantMetric3"
+      ],
+      "BryantVerification.Symmetry.certifiedBryantKappa3": [
+        "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+        "BryantVerification.Symmetry.certifiedBryantKappa3"
+      ],
+      "BryantVerification.Kappa.far_volume_lower": [
+        "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+        "BryantVerification.Symmetry.certifiedBryantKappa3_pos",
+        "BryantVerification.Symmetry.certifiedBryantModel3_steady_noncollapsed",
+        "BryantVerification.Kappa.PositiveRadialPresentation.exists_noncollapsed",
+        "BryantVerification.Kappa.exists_static_noncollapsed",
+        "BryantVerification.Kappa.far_volume_lower"
+      ],
+      "BryantVerification.Kappa.compact_volume_lower": [
+        "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+        "BryantVerification.Symmetry.certifiedBryantKappa3_pos",
+        "BryantVerification.Symmetry.certifiedBryantModel3_steady_noncollapsed",
+        "BryantVerification.Kappa.PositiveRadialPresentation.exists_noncollapsed",
+        "BryantVerification.Kappa.exists_static_noncollapsed",
+        "BryantVerification.Kappa.compact_volume_lower"
+      ],
+      "BryantVerification.Kappa.cap_controlled_radius_bound": [
+        "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+        "BryantVerification.Symmetry.certifiedBryantKappa3_pos",
+        "BryantVerification.Symmetry.certifiedBryantModel3_steady_noncollapsed",
+        "BryantVerification.Kappa.PositiveRadialPresentation.exists_noncollapsed",
+        "BryantVerification.Kappa.exists_static_noncollapsed",
+        "BryantVerification.Kappa.cap_controlled_radius_bound"
+      ],
+      "BryantVerification.Kappa.PositiveRadialPresentation.not_flat": [
+        "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+        "BryantVerification.Symmetry.certifiedBryantKappa3_pos",
+        "BryantVerification.Symmetry.certifiedBryantModel3_steady_noncollapsed",
+        "BryantVerification.Kappa.PositiveRadialPresentation.not_flat"
+      ],
+      "BryantVerification.Kappa.PositiveRadialPresentation.exists_noncollapsed": [
+        "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+        "BryantVerification.Symmetry.certifiedBryantKappa3_pos",
+        "BryantVerification.Symmetry.certifiedBryantModel3_steady_noncollapsed",
+        "BryantVerification.Kappa.PositiveRadialPresentation.exists_noncollapsed"
+      ],
+      "BryantVerification.Generated.DyadicTubeWitnessChunks.N3.Chunk031.c02_data": [
+        "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+        "BryantVerification.Symmetry.certifiedBryantModel3",
+        "BryantVerification.bryantSolitonData_dim3",
+        "BryantVerification.exists_bryantSolitonData",
+        "BryantVerification.exists_bryantCartesianSoliton_data",
+        "BryantVerification.verifiedNormalizedBryantProfile_of_supportedDimension",
+        "BryantVerification.Generated.ScalarChainAssemblyChunks.N3.solitonBounds",
+        "BryantVerification.Generated.ScalarChainAssemblyChunks.N3.dataF",
+        "BryantVerification.Generated.DyadicTubeWitnessChunks.N3.Chunk031.c02_data"
+      ],
+      "BryantVerification.CartesianChart.riemannianEDist_eq_cartPathInf": [
+        "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+        "BryantVerification.Symmetry.certifiedBryantKappa3_pos",
+        "BryantVerification.Symmetry.certifiedBryantModel3_steady_noncollapsed",
+        "_private.BryantModelMembership.0.BryantVerification.Symmetry.model_complete",
+        "BryantVerification.Symmetry.certifiedBryantMetric3_edist",
+        "BryantVerification.CartesianChart.riemannianEDist_eq_cartPathInf"
+      ],
+      "BryantVerification.BryantSpace.instCompleteSpace": [
+        "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+        "BryantVerification.Symmetry.certifiedBryantKappa3_pos",
+        "BryantVerification.Symmetry.certifiedBryantModel3_steady_noncollapsed",
+        "_private.BryantModelMembership.0.BryantVerification.Symmetry.model_complete",
+        "BryantVerification.BryantSpace.instCompleteSpace"
+      ]
+    },
+    "root": "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+    "pass": true,
+    "method": "breadth-first traversal of ConstantInfo.getUsedConstantsAsSet on types and values",
+    "generated_numerical_modules": 504,
+    "generated_module_examples": [
+      "BryantVerification.Generated.DyadicTipWitness",
+      "BryantVerification.Generated.InvariantTube",
+      "BryantVerification.Generated.InvariantTubeAttachment",
+      "BryantVerification.Generated.InvariantTubeRecurrence",
+      "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk000",
+      "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk001",
+      "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk002",
+      "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk003",
+      "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk004",
+      "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk005",
+      "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk006",
+      "BryantVerification.Generated.DyadicJumpWitnessChunks.N3.Chunk007"
+    ],
+    "full_atlas_rows_sound_module_reached": false,
+    "dyadic_tube_witness_reached": true,
+    "defining_modules": 8020,
+    "declarations": 182236,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "driver": {
+      "command": "Set MODEL_PROOF_PATHS to the desired JSON output path; run lake env lean --run ClassificationPaths.lean in the built model project.",
+      "source_utf8_sha256": "f4dc8defcbc075e93ed4a7f216fd8b74bae16b3d51a6118e646cfe9e7dda1fbf",
+      "source_utf8": "import Lean.CoreM\r\nimport Lean.Replay\r\n\r\nopen Lean\r\n\r\ndef witnessPath (parents : Std.HashMap Name Name) (leaf : Name) : Array String := Id.run do\r\n  let mut path := #[leaf.toString]\r\n  let mut current := leaf\r\n  for _ in [:parents.size] do\r\n    let some p := parents[current]? | break\r\n    path := path.push p.toString\r\n    current := p\r\n  return path.reverse\r\n\r\nunsafe def main : IO Unit := do\r\n  initSearchPath (← findSysroot)\r\n  let output ← IO.getEnv \"MODEL_PROOF_PATHS\"\r\n  let dest := output.getD \"ModelProofPaths.json\"\r\n  Lean.withImportModules #[{module := `BryantModelClassification}] {} fun imported => do\r\n    let env := imported.setExporting false\r\n    let root := `BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness\r\n    let mut parents : Std.HashMap Name Name := {}\r\n    let mut seen : NameSet := ({} : NameSet).insert root\r\n    let mut axioms : NameSet := {}\r\n    let mut modules : NameSet := {}\r\n    let mut queue := #[root]\r\n    let mut i := 0\r\n    let mut generated : NameSet := {}\r\n    let mut firstTube : Option Name := none\r\n    while i < queue.size do\r\n      let n := queue[i]!\r\n      i := i+1\r\n      let some d := env.find? n | throw <| IO.userError s!\"missing declaration {n}\"\r\n      if d.isUnsafe || d.isPartial then throw <| IO.userError s!\"unsafe or partial {n}\"\r\n      if let some idx := env.getModuleIdxFor? n then\r\n        let module := env.header.moduleNames[idx.toNat]!\r\n        modules := modules.insert module\r\n        if module == `BryantVerification.MPFIFrozenRowsSound then\r\n          throw <| IO.userError s!\"full atlas obligation reached via {n}\"\r\n        if module.toString.startsWith \"BryantVerification.Generated.\" then\r\n          generated := generated.insert module\r\n        if firstTube.isNone && module.toString.startsWith \"BryantVerification.Generated.DyadicTubeWitnessChunks.\" then\r\n          firstTube := some n\r\n      if let .axiomInfo _ := d then\r\n        unless n == `propext || n == `Classical.choice || n == `Quot.sound do\r\n          throw <| IO.userError s!\"unexpected axiom {n}\"\r\n        axioms := axioms.insert n\r\n      for dep in d.getUsedConstantsAsSet do\r\n        unless seen.contains dep do\r\n          seen := seen.insert dep\r\n          parents := parents.insert dep n\r\n          queue := queue.push dep\r\n    let mut marks := #[`BryantVerification.Symmetry.certifiedBryantModel3_membership,\r\n      `BryantVerification.Symmetry.steady_noncollapsed_homothetic_bryant,\r\n      `BryantVerification.Symmetry.rotationalSymmetryGoal,\r\n      `BryantVerification.Kappa.PositiveRadialPresentation.exists_noncollapsed,\r\n      `BryantVerification.Symmetry.certifiedBryantMetric3,\r\n      `BryantVerification.Symmetry.certifiedBryantPotential3,\r\n      `BryantVerification.Symmetry.certifiedBryantKappa3,\r\n      `BryantVerification.Symmetry.certifiedBryantModel3,\r\n      `BryantVerification.bryantSolitonData_dim3,\r\n      `BryantVerification.UpstreamAdapter.coordinate_steady_to_intrinsic,\r\n      `BryantVerification.CartesianChart.riemannianEDist_eq_cartPathInf,\r\n      `BryantVerification.BryantSpace.instCompleteSpace,\r\n      `BryantVerification.Kappa.cap_controlled_radius_bound,\r\n      `BryantVerification.Kappa.compact_volume_lower,\r\n      `BryantVerification.Kappa.far_volume_lower,\r\n      `BryantVerification.Kappa.PositiveRadialPresentation.not_flat]\r\n    let some tube := firstTube | throw <| IO.userError \"missing dyadic witness\"\r\n    marks := marks.push tube\r\n    let mut paths := #[]\r\n    for target in marks do\r\n      unless seen.contains target do throw <| IO.userError s!\"missing proof dependency {target}\"\r\n      paths := paths.push (target.toString, toJson (witnessPath parents target))\r\n    let report := Json.mkObj [\r\n      (\"pass\",toJson true), (\"root\",toJson root.toString),\r\n      (\"method\",toJson \"breadth-first traversal of ConstantInfo.getUsedConstantsAsSet on types and values\"),\r\n      (\"declarations\",toJson seen.size), (\"defining_modules\",toJson modules.size),\r\n      (\"axioms\",toJson ((axioms.toArray.qsort Name.lt).map Name.toString)),\r\n      (\"generated_numerical_modules\",toJson generated.size),\r\n      (\"generated_module_examples\",toJson (((generated.toArray.qsort Name.lt).extract 0 12).map Name.toString)),\r\n      (\"dyadic_tube_witness_reached\",toJson firstTube.isSome),\r\n      (\"full_atlas_rows_sound_module_reached\",toJson false), (\"witness_paths\",Json.mkObj paths.toList)]\r\n    IO.FS.writeFile dest (report.pretty ++ \"\\n\")\r\n    IO.println s!\"Model proof dependency paths verified over {seen.size} declarations and {modules.size} modules\"\r\n"
+    }
+  },
+  "prior_receipts": {
+    "geometry/provenance/R24_CLASSIFICATION_20261203.json": "58f42eeb335d67f853d1911105b516bbbcb827a703a7978f5b5443a2974a1fa3",
+    "geometry/provenance/R24_MODEL_MEMBERSHIP_20261204.json": "78199f7604204d7f95ac65d67d09aa6a0a7370991a6b74184223ddbbaeb88502",
+    "external/FROZEN_ATLAS_CHECKS_20261203.json": "4fadaad5c1f9ad8b3d7b6d1d25513a7014c4d30cf608ca826f969786f06ff220"
+  },
+  "scope": {
+    "full_atlas_arithmetic_run_in_this_check": false,
+    "full_csv_parse_in_this_check": false
+  }
+}

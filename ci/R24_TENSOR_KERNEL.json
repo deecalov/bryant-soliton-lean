@@ -1,0 +1,174 @@
+{
+  "schema": "r24-tensor-kernel-foundations-development-v1",
+  "status": "in_progress",
+  "checkpoint_pass": true,
+  "release_pass": false,
+  "r24_complete": false,
+  "user_objective_complete": false,
+  "tensor_kernel_rigidity_proved": false,
+  "baseline_commit": "cf765754ed68cd30813fd74ae207e072cc4f4ecb",
+  "branch": "main",
+  "code_commit": "75db78f5051cded73867509ca7a1f03a33bd92dd",
+  "proof_inputs": {
+    "schema": "project-proof-inputs-v1",
+    "sha256": "34a688786b9661fc1d1b62f652aa9c509fc4b98609538486417d483ba96813e0",
+    "files": 5132
+  },
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "DifferentialGeometry": "7a48598d35109aa99d1cc678e2724c213cdf4ff3",
+  "new_modules": [
+    {
+      "module": "BryantSymmetry.AndersonChowAlgebra",
+      "path": "src/BryantSymmetry/AndersonChowAlgebra.lean",
+      "origin": "r24-tensor-kernel-20261105",
+      "sha256": "5a6a26d4ea4df3c0bf0f357ab8d08a8dfc07b0751d9a75a1fc2155c9c0fcf177"
+    },
+    {
+      "module": "BryantSymmetry.TensorDecayClass",
+      "path": "src/BryantSymmetry/TensorDecayClass.lean",
+      "origin": "r24-tensor-kernel-20261105",
+      "sha256": "d9a9dc9bdf24358d6cec86f09b646e1b2e41fe1ac4ff225ccb79c0a191735251"
+    },
+    {
+      "module": "BryantSymmetry.RicciCoefficientGluing",
+      "path": "src/BryantSymmetry/RicciCoefficientGluing.lean",
+      "origin": "r24-tensor-kernel-20261105",
+      "sha256": "7331becd5307df80f83985bdb030f0a0016541fef73c0cb01f15a7f895f53957"
+    },
+    {
+      "module": "BryantSymmetry.AndersonChowPointwise",
+      "path": "src/BryantSymmetry/AndersonChowPointwise.lean",
+      "origin": "r24-tensor-kernel-20261105",
+      "sha256": "49b6800baa1b6886a16ec2eb061df589b715f1d1e61eda00378ec3d3854da5d8"
+    }
+  ],
+  "new_public_theorems": 14,
+  "new_public_definitions": 8,
+  "additional_axioms_or_changes_to_soliton_input": false,
+  "decay_class": {
+    "potential": "u=F-Fmin+1>=1, F=-f",
+    "fields": "smooth symmetric covariant two-tensors",
+    "metric_norm": "sqrt(normSq0S g x 2 (h x))",
+    "bound": "|h|_g<=C*u^(-epsilon), C>=0, epsilon>0",
+    "fixed_rate_space": "decayingSymmetricTensorKernel g f u epsilon",
+    "span_equality_scope": "Implication for any epsilon>0; span equality for the union over rates, or for fixed 0<epsilon<=1."
+  },
+  "proved": {
+    "determinant_sos_including_degenerate_nonnegative_sectionals": true,
+    "pointwise_curvature_comparison_for_actual_symmetric_tensors": true,
+    "tensor_eigenbasis_derived": true,
+    "ricci_nonzero_at_every_anchor_from_original_soliton": true,
+    "global_coefficient_uniqueness": true,
+    "conditional_gluing_of_exact_sublevel_multiples": true
+  },
+  "pointwise_comparison": "|Ric|^2*|h|^2-R*Rm(h,h)>=0; native curvatureAction has the opposite sign to Rm*h.",
+  "global_coefficient": "lambda=<h(q),Ric(q)>/|Ric(q)|^2 for one fixed q.",
+  "gluing_hypothesis": "For every sufficiently large r, there exists a real a_r such that h=a_r Ric on {u<=r}. This remains explicit and has not been derived from Th=0 and decay.",
+  "open_obligations": [
+    "Derive the actual differential Anderson-Chow quotient inequality from Th=0 and the Bochner product rule.",
+    "Prove tensor comparison on compact potential sublevels.",
+    "Prove shrinking-cylinder spectral control modulo Ric and the actual geometric/parabolic blow-down bridges.",
+    "Eliminate the nonzero level defect under O(u^(-epsilon)) decay and derive the local-multiple premise."
+  ],
+  "reference": "https://arxiv.org/pdf/1202.1264, Section 6; the full reference theorem is not yet a Lean theorem here.",
+  "primary_verification": {
+    "schema": "r24-tensor-kernel-foundations-checkpoint-v1",
+    "pass": true,
+    "r24_complete": false,
+    "global_approximate_rotations_proved": false,
+    "global_correctors_proved": false,
+    "actual_uniform_quotient_estimate_proved": false,
+    "general_intertwiner_proved": false,
+    "compact_vector_dirichlet_existence_proved": false,
+    "whole_stage_cold_build": false,
+    "new_cold_modules": 4,
+    "byte_matched_parent_modules": 329,
+    "integrated_modules": 333,
+    "negative_controls": 3,
+    "official_empty_environment_replay": true,
+    "independent_kernel": false,
+    "kernel_roots": 3272,
+    "replayed_declarations": 134252,
+    "axioms": [
+      "Quot.sound",
+      "Classical.choice",
+      "propext"
+    ],
+    "inputs_sha256": "c0eeb1ef0706f39a4c1c9aeffeca242356c0797a426908e95c60bcc36f397ebd",
+    "proof_audit_sha256": "558ebaf989f95e468b9d8ff08759b283d901255866c61da3a3fc16716bb367e2",
+    "checks_sha256": "e42146ef8698ab3943fbc0e47e96b996f6939a68392ce4df600cad1b77f18732",
+    "parent_unchanged": true,
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "tensor_kernel_rigidity_proved": false,
+    "pointwise_anderson_chow_comparison_proved": true,
+    "differential_anderson_chow_inequality_proved": false,
+    "compact_tensor_comparison_proved": false,
+    "shrinking_cylinder_spectral_rigidity_proved": false,
+    "conditional_global_coefficient_gluing_proved": true,
+    "user_objective_complete": false,
+    "receipt_sha256": "f044e0684bdfe7ab56457b5fdf269ef6e47304cf8f4d2ad1dee77a92eff28f91",
+    "replay_milliseconds": 756323,
+    "elapsed_milliseconds": 1196496
+  },
+  "legacy_verification": {
+    "pass": true,
+    "proof_inputs": {
+      "schema": "project-proof-inputs-v1",
+      "sha256": "34a688786b9661fc1d1b62f652aa9c509fc4b98609538486417d483ba96813e0",
+      "files": 5132
+    },
+    "legacy_sources_unchanged": true,
+    "reused_legacy_objects": true,
+    "axiom_claims": 1278,
+    "negative_summary": {
+      "controls": 157,
+      "expect_error": 155,
+      "expect_ok": 2,
+      "pass": 157,
+      "fail": 0,
+      "invalid": 0,
+      "abort": 0,
+      "baselines": 91,
+      "baselines_pass": 91
+    },
+    "runtime": "Lean (version 4.34.0-rc1, x86_64-unknown-linux-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+    "axiom_receipt_sha256": "97264e5650621beb037c742f1e071323fae84acda1ff885288cee2c3af7ddfbd",
+    "negative_receipt_sha256": "f16d551912283721f006b61dee7d67bfad5269317a5476f1e16f9695c85ed949"
+  },
+  "second_host_calculation": {
+    "pass": true,
+    "purpose": "symbolic algebra only",
+    "full_tensor_kernel_rigidity_proved": false,
+    "python": "3.12.8",
+    "sympy": "1.14.0",
+    "script_sha256": "f948412fb34f8a8addb6aa238f4fc4208c16092ccb66a4e6cea32337f104de80",
+    "checks": {
+      "determinant_sos_residual": "0",
+      "quadratic_ldl_residual": "0",
+      "degenerate_rank_one_residual": "0",
+      "wrong_coefficient_residual": "-a*b*c*(a + b + c)**3"
+    },
+    "mcp": "gpu2-ssh",
+    "host": "DESKTOP-9CSTM9U",
+    "seconds": 3.138
+  },
+  "infrastructure_tests": {
+    "host": "Windows",
+    "pass": true,
+    "tests": 32,
+    "subtests": 13
+  },
+  "production_operations_performed": false,
+  "earlier_acceptance_receipts_relabelled": false,
+  "checkpoint_archive": {
+    "path": ".lake/r24-tensor-kernel/R24_TENSOR_KERNEL_FOUNDATIONS.zip",
+    "sha256": "462d1773c2921be4eaa5b73c74f8b3931c405b572425767580c2c1641e3bed8d",
+    "bytes": 3050618,
+    "files": 653,
+    "full_R24_acceptance": false,
+    "whole_stage_cold_build": false
+  },
+  "finished_utc": "2026-11-05T11:59:11.802587+00:00"
+}

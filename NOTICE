@@ -1,0 +1,10 @@
+The three-dimensional Bryant soliton in Lean
+Copyright 2026 Pavel Deecalov
+
+The Lean formalization and accompanying verification materials are by
+Pavel Deecalov. Simon Brendle proved the classical three-dimensional
+uniqueness theorem in "Rotational symmetry of self-similar solutions
+to the Ricci flow" (https://doi.org/10.1007/s00222-013-0457-0).
+
+The formalization uses mathlib and DifferentialGeometry. Their respective
+licenses and attribution notices apply to those dependencies.

@@ -1,0 +1,9 @@
+{
+  "revision": "de5ce8a9a66a4aa68a9bdbb35b63a06d34d9ca11",
+  "sources": {
+    "files": 8855,
+    "sha256": "523f59b8fd237d22c51447dcef47d64d04d4f4f0c82d2937af55b2b414f5d966"
+  },
+  "normalization": "CRLF to LF only",
+  "verified_against": "Upstream Git checkout of the exact revision; offline source tree matched"
+}

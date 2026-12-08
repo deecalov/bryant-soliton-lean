@@ -1,0 +1,1182 @@
+{
+  "order": [
+    "BryantEternalFlow.Defs",
+    "BryantKappa.PartialVolume",
+    "BryantUpstreamAdapter.Basis",
+    "BryantUpstreamAdapter.Metric",
+    "BryantVerification.Geometry",
+    "BryantVerification.RadialGeodesicEndpoint",
+    "BryantVerification.RadialGlobalInverse",
+    "BryantVerification.RadialManifoldCurveDerivative",
+    "BryantVerification.RadialManifoldFlowSmooth",
+    "BryantVerification.RadialManifoldInverse",
+    "BryantVerification.RadialMetricCoercivity",
+    "BryantVerification.RadialOrbitRank",
+    "BryantVerification.RadialPotentialGrowth",
+    "BryantVerification.RadialSmoothImplicit",
+    "BryantEternalFlow.Completeness",
+    "BryantEternalFlow.Steady",
+    "BryantKappa.PartialBall",
+    "BryantVerification.CoordinateCurvature",
+    "BryantVerification.RadialLocalVelocityBounds",
+    "BryantVerification.RadialProperness",
+    "BryantVerification.SolitonReduction",
+    "BryantVerification.CartesianBridge",
+    "BryantVerification.ConverseReduction",
+    "BryantVerification.Covariance",
+    "BryantUpstreamAdapter.Conjugacy",
+    "BryantVerification.CoordinateSmooth",
+    "BryantVerification.CovarianceMatching",
+    "BryantVerification.ReconstructionRadius",
+    "BryantUpstreamAdapter.Coefficients",
+    "BryantVerification.CoordinateGeodesic",
+    "BryantVerification.CovarianceChristoffel",
+    "BryantVerification.ReconstructionInverse",
+    "BryantUpstreamAdapter.Curvature",
+    "BryantVerification.CoordinateGeodesicLocal",
+    "BryantVerification.CoordinateGeodesicPotential",
+    "BryantVerification.CovarianceJacobian",
+    "BryantVerification.GeometricAreaCoordinate",
+    "BryantVerification.RadialFlowLinearization",
+    "BryantVerification.RadialFlowUniqueness",
+    "BryantVerification.RadialODERestart",
+    "BryantUpstreamAdapter.Hessian",
+    "BryantVerification.CoordinateGeodesicEnergy",
+    "BryantVerification.CoordinateGeodesicJacobian",
+    "BryantVerification.CovarianceCurvature",
+    "BryantVerification.RadialMatrixInverseRegularity",
+    "BryantVerification.RadialODEContinuation",
+    "BryantVerification.RadialPathComposition",
+    "BryantUpstreamAdapter.TensorEquation",
+    "BryantVerification.CoordinateGeodesicGerms",
+    "BryantVerification.CoordinateGeodesicLimit",
+    "BryantVerification.CoordinateGeodesicVariation",
+    "BryantVerification.CovarianceTransfer",
+    "BryantVerification.RadialPathIntegral",
+    "BryantVerification.CartesianChart",
+    "BryantVerification.CoordinateGeodesicContinuation",
+    "BryantVerification.CoordinateGeodesicCovariance",
+    "BryantVerification.CoordinateGeodesicCurvatureGerms",
+    "BryantVerification.CoordinateGeodesicGauss",
+    "BryantVerification.CoordinateGeodesicInvertibleGerm",
+    "BryantVerification.RadialSmoothPicardEquation",
+    "BryantVerification.CartesianAxis",
+    "BryantVerification.CartesianPlaneAlgebra",
+    "BryantVerification.CartesianPositive",
+    "BryantVerification.CoordinateGeodesicLocalContinuation",
+    "BryantVerification.CoordinateGeodesicMetricPullback",
+    "BryantVerification.CoordinateGeodesicMixed",
+    "BryantVerification.RadialSmoothLocalFlow",
+    "BryantVerification.CartesianComplete",
+    "BryantVerification.CartesianGlobal",
+    "BryantVerification.CoordinateGeodesicLocalVariation",
+    "BryantVerification.CoordinateGeodesicRicciPullback",
+    "BryantVerification.RadialRiemannianChartMetric",
+    "BryantVerification.RadialSmoothLocalization",
+    "BryantVerification.CartesianConverse",
+    "BryantVerification.CartesianRiemannian",
+    "BryantVerification.CoordinateGeodesicHessianPullback",
+    "BryantVerification.RadialCoordinateReflections",
+    "BryantVerification.RadialRiemannianChartInverse",
+    "BryantVerification.RadialRotationAlgebra",
+    "BryantVerification.CartesianCoefficients",
+    "BryantVerification.RadialCoordinatePermutations",
+    "BryantVerification.RadialNormalCoordinates",
+    "BryantVerification.RadialRiemannianChartContinuation",
+    "BryantVerification.RadialRiemannianChartEnergy",
+    "BryantVerification.RadialRiemannianSmoothGeodesic",
+    "BryantVerification.RadialRotationExponential",
+    "BryantVerification.CartesianRiemann",
+    "BryantVerification.CoefficientNormalization",
+    "BryantVerification.GeometricSolitonCompetitor",
+    "BryantVerification.RadialCoefficientLocalization",
+    "BryantVerification.RadialGeometricChart",
+    "BryantVerification.RadialRiemannianChartTransition",
+    "BryantVerification.RadialRiemannianGeodesic",
+    "BryantVerification.RadialTensorIsotropy",
+    "BryantVerification.CartesianCurvatureCoefficients",
+    "BryantVerification.CartesianSectional",
+    "BryantVerification.GeometricSolitonReduction",
+    "BryantVerification.RadialCompleteGeodesicEndpoint",
+    "BryantVerification.RadialGeodesicLocality",
+    "BryantVerification.RadialIntrinsicVariation",
+    "BryantVerification.RadialRiemannianChartConnection",
+    "BryantVerification.RadialRiemannianGeodesicPhase",
+    "BryantVerification.RadialRiemannianIsometry",
+    "BryantVerification.RadialStandardGeometry",
+    "BryantVerification.RadialTensorPullbackEvaluation",
+    "BryantVerification.RadialTensorRepresentation",
+    "BryantVerification.GeometricFirstZero",
+    "BryantVerification.GeometricSolitonRegular",
+    "BryantVerification.RadialGeodesicIntervalEndpoint",
+    "BryantVerification.RadialGeodesicTimeReversal",
+    "BryantVerification.RadialProfileCurvature",
+    "BryantVerification.RadialRiemannianGeodesicAtlas",
+    "BryantVerification.RadialRiemannianGeodesicUniqueness",
+    "BryantVerification.RadialRiemannianIsometryMetric",
+    "BryantVerification.RadialTangentChart",
+    "BryantVerification.RadialFiniteFirstZero",
+    "BryantVerification.RadialGeodesicExtension",
+    "BryantVerification.RadialGeodesicPhaseCoordinates",
+    "BryantVerification.RadialIsometryGeodesic",
+    "BryantVerification.RadialRiemannianLocalFamily",
+    "BryantVerification.RadialAngularNoncollapse",
+    "BryantVerification.RadialGeodesicForwardComplete",
+    "BryantVerification.RadialRiemannianGeodesicInitial",
+    "BryantVerification.RadialGeodesicComplete",
+    "BryantVerification.RadialSquaredRadiusRegularity",
+    "BryantVerification.RadialRiemannianGeodesicFlow",
+    "BryantVerification.RadialSquaredRadiusCurvature",
+    "BryantVerification.RadialProfileJetCalculus",
+    "BryantVerification.RadialRiemannianGeodesicFlowLaw",
+    "BryantVerification.RadialGeodesicFlowLocalSmooth",
+    "BryantVerification.RadialProfileSignBarrier",
+    "BryantVerification.RadialGeodesicFlowSmooth",
+    "BryantVerification.RadialCompleteNormalFamily",
+    "BryantVerification.RadialExponentialIsometry",
+    "BryantVerification.RadialGeodesicTimeScaling",
+    "BryantVerification.RadialNormalFamilyGauss",
+    "BryantVerification.RadialExponentialGauss",
+    "BryantVerification.RadialOrthonormalNormalMap",
+    "BryantVerification.RadialFramedIsometry",
+    "BryantVerification.RadialNormalPullbackMetric",
+    "BryantVerification.RadialNormalChartPullback",
+    "BryantVerification.RadialNormalMetricRepresentation",
+    "BryantVerification.RadialNormalAngularProfile",
+    "BryantVerification.RadialNormalChartCurvature",
+    "BryantVerification.RadialRicciIsotropy",
+    "BryantVerification.RadialNormalNoFocal",
+    "BryantVerification.RadialNormalPotentialProfile",
+    "BryantVerification.RadialNormalRicciRegularity",
+    "BryantVerification.RadialOrdinarySoliton",
+    "BryantVerification.RadialSphericalTensorEquation",
+    "BryantVerification.RadialSteadyRadiusData",
+    "BryantUpstreamAdapter.Ordinary",
+    "BryantVerification.RadialNormalLocalRank",
+    "BryantVerification.RadialPotentialSquareJets",
+    "BryantVerification.RadialSphericalLocalEquation",
+    "BryantVerification.RadialCoefficientGermTransfer",
+    "BryantVerification.RadialOrdinarySphericalEquation",
+    "BryantVerification.RadialLocalRicciProfile",
+    "BryantVerification.RadialOrdinaryNormalRank",
+    "BryantVerification.RadialRadialTensorEquation",
+    "BryantVerification.RadialOrdinaryOrbitRank",
+    "BryantVerification.RadialOrdinaryRadiusData",
+    "BryantVerification.RadialOrdinaryRicciPositive",
+    "BryantVerification.RadialOrdinaryConvexPotential",
+    "BryantVerification.RadialOrdinaryGlobalChart",
+    "BryantVerification.RadialOrdinaryCertificates",
+    "BryantVerification.RadialOrdinaryTipBranch",
+    "BryantUpstreamAdapter.Rotational",
+    "BryantEternalFlow.Ordinary",
+    "BryantUpstreamAdapter",
+    "BryantEternalFlow",
+    "R13Contracts",
+    "R13Inputs",
+    "BryantKappa.Ancient",
+    "BryantKappa.EuclideanChart",
+    "BryantKappa.HamiltonBound",
+    "BryantKappa.Warping",
+    "R15Contracts",
+    "R15Inputs",
+    "R15Scope",
+    "BryantKappa.RadialMetric",
+    "BryantKappa.WarpingBounds",
+    "BryantKappa.Presentation",
+    "BryantKappa.QuadraticBounds",
+    "BryantKappa.FlowCurvature",
+    "BryantKappa.TangentialBound",
+    "BryantKappa.TranslatedMetric",
+    "BryantKappa.Nonflat",
+    "BryantKappa.OrbitRadius",
+    "BryantKappa.Static",
+    "BryantKappa.EuclideanDistance",
+    "BryantKappa.PatchVolume",
+    "BryantKappa.Transport",
+    "BryantKappa.CapRadius",
+    "BryantKappa.CompactVolume",
+    "BryantKappa.FarVolume",
+    "BryantKappa.Noncollapse",
+    "BryantKappa.Flow",
+    "BryantKappa.Ordinary",
+    "BryantKappa",
+    "BryantSymmetry.Defs",
+    "R16Contracts",
+    "R16Inputs",
+    "R16Scope",
+    "BryantSymmetry.Ancient",
+    "BryantSymmetry.Conventions",
+    "BryantSymmetry.Goal",
+    "BryantSymmetry.Pointed",
+    "BryantSymmetry.Noncompact",
+    "BryantSymmetry.Bootstrap",
+    "BryantSymmetry",
+    "BryantSymmetry.StrictSectional",
+    "BryantSymmetry.RicciPositive",
+    "R17Contracts",
+    "R17Inputs",
+    "R17Scope",
+    "R18Contracts",
+    "R18Inputs",
+    "R18Scope",
+    "BryantSymmetry.CurvatureOperatorPositive",
+    "BryantSymmetry.ThreeModel",
+    "R19Contracts",
+    "R19Inputs",
+    "R19Scope",
+    "BryantSymmetry.EuclideanTopology",
+    "BryantSymmetry.SpatialLimits",
+    "BryantSymmetry.CylindricalLimits",
+    "R20Contracts",
+    "R20Inputs",
+    "R20Scope",
+    "BryantSymmetry.PotentialBasics",
+    "R21Contracts",
+    "R21Inputs",
+    "R21Scope",
+    "BryantSymmetry.ScalarLimitGeometry",
+    "BryantSymmetry.ScalarDecay",
+    "BryantSymmetry.ConvexPotential",
+    "BryantSymmetry.ProperPotential",
+    "BryantSymmetry.PositiveMorse",
+    "BryantSymmetry.MinimumChart",
+    "BryantSymmetry.SmallSphericalLevel",
+    "BryantSymmetry.SphericalLevels",
+    "BryantSymmetry.PotentialGeometry",
+    "BryantSymmetry.GradientAsymptotics",
+    "R22Contracts",
+    "R22Inputs",
+    "R22Scope",
+    "BryantSymmetry.ScalarTimeControl",
+    "BryantSymmetry.UniformNecks",
+    "BryantSymmetry.GradientNormalization",
+    "BryantSymmetry.CylinderAxisAlgebra",
+    "BryantSymmetry.LevelHessian",
+    "BryantSymmetry.LevelGauss",
+    "BryantSymmetry.SpatialNeckGradient",
+    "BryantSymmetry.LevelTangency",
+    "BryantSymmetry.NeckGradientEstimate",
+    "BryantSymmetry.OrientedNeckGradient",
+    "BryantSymmetry.RegularLevelMetric",
+    "BryantSymmetry.CylindricalGradient",
+    "BryantSymmetry.ThreeLevelCurvature",
+    "BryantSymmetry.RicciDeterminant",
+    "BryantSymmetry.LevelRoundness",
+    "BryantSymmetry.CylindricalAsymptotics",
+    "R23Contracts",
+    "R23Inputs",
+    "R23Scope"
+  ],
+  "dependencies": {
+    "BryantEternalFlow": [
+      "BryantEternalFlow.Completeness",
+      "BryantEternalFlow.Defs",
+      "BryantEternalFlow.Ordinary",
+      "BryantEternalFlow.Steady"
+    ],
+    "BryantKappa": [
+      "BryantKappa.Ordinary"
+    ],
+    "BryantSymmetry": [
+      "BryantSymmetry.Ancient",
+      "BryantSymmetry.Bootstrap",
+      "BryantSymmetry.Conventions",
+      "BryantSymmetry.Goal",
+      "BryantSymmetry.Noncompact",
+      "BryantSymmetry.Pointed"
+    ],
+    "BryantUpstreamAdapter": [
+      "BryantUpstreamAdapter.Rotational"
+    ],
+    "R13Contracts": [
+      "BryantUpstreamAdapter"
+    ],
+    "R13Inputs": [
+      "BryantUpstreamAdapter"
+    ],
+    "R15Contracts": [
+      "BryantEternalFlow"
+    ],
+    "R15Inputs": [
+      "BryantEternalFlow"
+    ],
+    "R15Scope": [
+      "BryantEternalFlow"
+    ],
+    "R16Contracts": [
+      "BryantKappa"
+    ],
+    "R16Inputs": [
+      "BryantKappa"
+    ],
+    "R16Scope": [
+      "BryantKappa"
+    ],
+    "R17Contracts": [
+      "BryantSymmetry"
+    ],
+    "R17Inputs": [
+      "BryantSymmetry"
+    ],
+    "R17Scope": [
+      "BryantSymmetry"
+    ],
+    "R18Contracts": [
+      "BryantSymmetry",
+      "BryantSymmetry.StrictSectional"
+    ],
+    "R18Inputs": [
+      "BryantSymmetry.StrictSectional"
+    ],
+    "R18Scope": [
+      "BryantSymmetry.StrictSectional"
+    ],
+    "R19Contracts": [
+      "BryantSymmetry",
+      "BryantSymmetry.CurvatureOperatorPositive",
+      "BryantSymmetry.StrictSectional"
+    ],
+    "R19Inputs": [
+      "BryantSymmetry.CurvatureOperatorPositive"
+    ],
+    "R19Scope": [
+      "BryantSymmetry.CurvatureOperatorPositive"
+    ],
+    "R20Contracts": [
+      "BryantSymmetry",
+      "BryantSymmetry.CurvatureOperatorPositive",
+      "BryantSymmetry.SpatialLimits",
+      "BryantSymmetry.StrictSectional"
+    ],
+    "R20Inputs": [
+      "BryantSymmetry.SpatialLimits"
+    ],
+    "R20Scope": [
+      "BryantSymmetry.SpatialLimits"
+    ],
+    "R21Contracts": [
+      "BryantSymmetry",
+      "BryantSymmetry.CurvatureOperatorPositive",
+      "BryantSymmetry.CylindricalLimits"
+    ],
+    "R21Inputs": [
+      "BryantSymmetry.CylindricalLimits"
+    ],
+    "R21Scope": [
+      "BryantSymmetry.CylindricalLimits"
+    ],
+    "R22Contracts": [
+      "BryantSymmetry.PotentialGeometry",
+      "R21Contracts"
+    ],
+    "R22Inputs": [
+      "BryantSymmetry.PotentialGeometry"
+    ],
+    "R22Scope": [
+      "BryantSymmetry.PotentialGeometry"
+    ],
+    "R23Contracts": [
+      "BryantSymmetry.CylindricalAsymptotics",
+      "R22Contracts"
+    ],
+    "R23Inputs": [
+      "BryantSymmetry.CylindricalAsymptotics"
+    ],
+    "R23Scope": [
+      "BryantSymmetry.CylindricalAsymptotics"
+    ],
+    "BryantEternalFlow.Completeness": [
+      "BryantUpstreamAdapter.Metric"
+    ],
+    "BryantEternalFlow.Defs": [],
+    "BryantEternalFlow.Ordinary": [
+      "BryantEternalFlow.Completeness",
+      "BryantEternalFlow.Steady",
+      "BryantUpstreamAdapter.Rotational"
+    ],
+    "BryantEternalFlow.Steady": [
+      "BryantEternalFlow.Defs"
+    ],
+    "BryantKappa.Ancient": [
+      "BryantEternalFlow"
+    ],
+    "BryantKappa.CapRadius": [
+      "BryantKappa.EuclideanDistance"
+    ],
+    "BryantKappa.CompactVolume": [
+      "BryantKappa.EuclideanDistance",
+      "BryantKappa.PartialVolume"
+    ],
+    "BryantKappa.EuclideanChart": [
+      "BryantEternalFlow",
+      "BryantVerification.CartesianSectional"
+    ],
+    "BryantKappa.EuclideanDistance": [
+      "BryantKappa.QuadraticBounds",
+      "BryantKappa.Static"
+    ],
+    "BryantKappa.FarVolume": [
+      "BryantKappa.OrbitRadius",
+      "BryantKappa.PatchVolume",
+      "BryantKappa.TranslatedMetric"
+    ],
+    "BryantKappa.Flow": [
+      "BryantKappa.Noncollapse",
+      "BryantKappa.Transport"
+    ],
+    "BryantKappa.FlowCurvature": [
+      "BryantKappa.Ancient",
+      "BryantKappa.Presentation"
+    ],
+    "BryantKappa.HamiltonBound": [
+      "BryantEternalFlow"
+    ],
+    "BryantKappa.Noncollapse": [
+      "BryantKappa.CapRadius",
+      "BryantKappa.CompactVolume",
+      "BryantKappa.FarVolume"
+    ],
+    "BryantKappa.Nonflat": [
+      "BryantKappa.FlowCurvature"
+    ],
+    "BryantKappa.OrbitRadius": [
+      "BryantKappa.TangentialBound"
+    ],
+    "BryantKappa.Ordinary": [
+      "BryantKappa.Flow"
+    ],
+    "BryantKappa.PartialBall": [
+      "BryantKappa.PartialVolume"
+    ],
+    "BryantKappa.PartialVolume": [],
+    "BryantKappa.PatchVolume": [
+      "BryantKappa.PartialBall",
+      "BryantKappa.Static"
+    ],
+    "BryantKappa.Presentation": [
+      "BryantKappa.HamiltonBound",
+      "BryantKappa.RadialMetric"
+    ],
+    "BryantKappa.QuadraticBounds": [
+      "BryantKappa.RadialMetric",
+      "BryantKappa.WarpingBounds"
+    ],
+    "BryantKappa.RadialMetric": [
+      "BryantKappa.EuclideanChart",
+      "BryantKappa.Warping"
+    ],
+    "BryantKappa.Static": [
+      "BryantKappa.Nonflat"
+    ],
+    "BryantKappa.TangentialBound": [
+      "BryantKappa.QuadraticBounds"
+    ],
+    "BryantKappa.TranslatedMetric": [
+      "BryantKappa.QuadraticBounds"
+    ],
+    "BryantKappa.Transport": [
+      "BryantKappa.Static"
+    ],
+    "BryantKappa.Warping": [
+      "BryantEternalFlow"
+    ],
+    "BryantKappa.WarpingBounds": [
+      "BryantKappa.Warping"
+    ],
+    "BryantSymmetry.Ancient": [
+      "BryantSymmetry.Defs"
+    ],
+    "BryantSymmetry.Bootstrap": [
+      "BryantSymmetry.Conventions",
+      "BryantSymmetry.Noncompact"
+    ],
+    "BryantSymmetry.Conventions": [
+      "BryantSymmetry.Defs"
+    ],
+    "BryantSymmetry.ConvexPotential": [
+      "BryantSymmetry.ScalarDecay"
+    ],
+    "BryantSymmetry.CurvatureOperatorPositive": [
+      "BryantSymmetry.RicciPositive"
+    ],
+    "BryantSymmetry.CylinderAxisAlgebra": [
+      "BryantSymmetry.GradientNormalization"
+    ],
+    "BryantSymmetry.CylindricalAsymptotics": [
+      "BryantSymmetry.CylindricalGradient",
+      "BryantSymmetry.LevelRoundness"
+    ],
+    "BryantSymmetry.CylindricalGradient": [
+      "BryantSymmetry.OrientedNeckGradient"
+    ],
+    "BryantSymmetry.CylindricalLimits": [
+      "BryantSymmetry.SpatialLimits"
+    ],
+    "BryantSymmetry.Defs": [
+      "BryantKappa"
+    ],
+    "BryantSymmetry.EuclideanTopology": [
+      "BryantSymmetry.ThreeModel"
+    ],
+    "BryantSymmetry.Goal": [
+      "BryantSymmetry.Defs"
+    ],
+    "BryantSymmetry.GradientAsymptotics": [
+      "BryantSymmetry.PotentialGeometry"
+    ],
+    "BryantSymmetry.GradientNormalization": [
+      "BryantSymmetry.ScalarTimeControl",
+      "BryantSymmetry.UniformNecks"
+    ],
+    "BryantSymmetry.LevelGauss": [
+      "BryantSymmetry.LevelHessian"
+    ],
+    "BryantSymmetry.LevelHessian": [
+      "BryantSymmetry.GradientNormalization"
+    ],
+    "BryantSymmetry.LevelRoundness": [
+      "BryantSymmetry.RicciDeterminant"
+    ],
+    "BryantSymmetry.LevelTangency": [
+      "BryantSymmetry.LevelGauss"
+    ],
+    "BryantSymmetry.MinimumChart": [
+      "BryantSymmetry.PositiveMorse"
+    ],
+    "BryantSymmetry.NeckGradientEstimate": [
+      "BryantSymmetry.SpatialNeckGradient"
+    ],
+    "BryantSymmetry.Noncompact": [
+      "BryantSymmetry.Pointed"
+    ],
+    "BryantSymmetry.OrientedNeckGradient": [
+      "BryantSymmetry.NeckGradientEstimate"
+    ],
+    "BryantSymmetry.Pointed": [
+      "BryantSymmetry.Ancient"
+    ],
+    "BryantSymmetry.PositiveMorse": [
+      "BryantSymmetry.ProperPotential"
+    ],
+    "BryantSymmetry.PotentialBasics": [
+      "BryantSymmetry.CylindricalLimits"
+    ],
+    "BryantSymmetry.PotentialGeometry": [
+      "BryantSymmetry.SphericalLevels"
+    ],
+    "BryantSymmetry.ProperPotential": [
+      "BryantSymmetry.ConvexPotential"
+    ],
+    "BryantSymmetry.RegularLevelMetric": [
+      "BryantSymmetry.LevelTangency"
+    ],
+    "BryantSymmetry.RicciDeterminant": [
+      "BryantSymmetry.ThreeLevelCurvature"
+    ],
+    "BryantSymmetry.RicciPositive": [
+      "BryantSymmetry.StrictSectional"
+    ],
+    "BryantSymmetry.ScalarDecay": [
+      "BryantSymmetry.ScalarLimitGeometry"
+    ],
+    "BryantSymmetry.ScalarLimitGeometry": [
+      "BryantSymmetry.PotentialBasics"
+    ],
+    "BryantSymmetry.ScalarTimeControl": [
+      "BryantSymmetry.GradientAsymptotics"
+    ],
+    "BryantSymmetry.SmallSphericalLevel": [
+      "BryantSymmetry.MinimumChart"
+    ],
+    "BryantSymmetry.SpatialLimits": [
+      "BryantSymmetry.EuclideanTopology"
+    ],
+    "BryantSymmetry.SpatialNeckGradient": [
+      "BryantSymmetry.CylinderAxisAlgebra"
+    ],
+    "BryantSymmetry.SphericalLevels": [
+      "BryantSymmetry.SmallSphericalLevel"
+    ],
+    "BryantSymmetry.StrictSectional": [
+      "BryantSymmetry.Bootstrap"
+    ],
+    "BryantSymmetry.ThreeLevelCurvature": [
+      "BryantSymmetry.RegularLevelMetric"
+    ],
+    "BryantSymmetry.ThreeModel": [
+      "BryantSymmetry.CurvatureOperatorPositive"
+    ],
+    "BryantSymmetry.UniformNecks": [
+      "BryantSymmetry.GradientAsymptotics"
+    ],
+    "BryantUpstreamAdapter.Basis": [],
+    "BryantUpstreamAdapter.Coefficients": [
+      "BryantUpstreamAdapter.Conjugacy"
+    ],
+    "BryantUpstreamAdapter.Conjugacy": [
+      "BryantUpstreamAdapter.Basis",
+      "BryantVerification.Covariance"
+    ],
+    "BryantUpstreamAdapter.Curvature": [
+      "BryantUpstreamAdapter.Coefficients"
+    ],
+    "BryantUpstreamAdapter.Hessian": [
+      "BryantUpstreamAdapter.Curvature"
+    ],
+    "BryantUpstreamAdapter.Metric": [],
+    "BryantUpstreamAdapter.Ordinary": [
+      "BryantUpstreamAdapter.Hessian",
+      "BryantUpstreamAdapter.Metric",
+      "BryantVerification.RadialOrdinarySoliton"
+    ],
+    "BryantUpstreamAdapter.Rotational": [
+      "BryantUpstreamAdapter.Ordinary",
+      "BryantUpstreamAdapter.TensorEquation",
+      "BryantVerification.RadialOrdinaryGlobalChart",
+      "BryantVerification.RadialOrdinaryTipBranch"
+    ],
+    "BryantUpstreamAdapter.TensorEquation": [
+      "BryantUpstreamAdapter.Hessian"
+    ],
+    "BryantVerification.CartesianAxis": [
+      "BryantVerification.CartesianChart"
+    ],
+    "BryantVerification.CartesianBridge": [
+      "BryantVerification.SolitonReduction"
+    ],
+    "BryantVerification.CartesianChart": [
+      "BryantVerification.CovarianceTransfer"
+    ],
+    "BryantVerification.CartesianCoefficients": [
+      "BryantVerification.CartesianConverse"
+    ],
+    "BryantVerification.CartesianComplete": [
+      "BryantVerification.CartesianPositive"
+    ],
+    "BryantVerification.CartesianConverse": [
+      "BryantVerification.CartesianBridge",
+      "BryantVerification.CartesianGlobal"
+    ],
+    "BryantVerification.CartesianCurvatureCoefficients": [
+      "BryantVerification.CartesianRiemann",
+      "BryantVerification.CoefficientNormalization"
+    ],
+    "BryantVerification.CartesianGlobal": [
+      "BryantVerification.CartesianAxis"
+    ],
+    "BryantVerification.CartesianPlaneAlgebra": [
+      "BryantVerification.CartesianChart"
+    ],
+    "BryantVerification.CartesianPositive": [
+      "BryantVerification.CartesianChart"
+    ],
+    "BryantVerification.CartesianRiemann": [
+      "BryantVerification.CartesianCoefficients"
+    ],
+    "BryantVerification.CartesianRiemannian": [
+      "BryantVerification.CartesianComplete"
+    ],
+    "BryantVerification.CartesianSectional": [
+      "BryantVerification.CartesianPlaneAlgebra",
+      "BryantVerification.CartesianPositive",
+      "BryantVerification.CartesianRiemann"
+    ],
+    "BryantVerification.CoefficientNormalization": [
+      "BryantVerification.CartesianCoefficients"
+    ],
+    "BryantVerification.ConverseReduction": [
+      "BryantVerification.SolitonReduction"
+    ],
+    "BryantVerification.CoordinateCurvature": [
+      "BryantVerification.Geometry"
+    ],
+    "BryantVerification.CoordinateGeodesic": [
+      "BryantVerification.CoordinateSmooth"
+    ],
+    "BryantVerification.CoordinateGeodesicContinuation": [
+      "BryantVerification.CoordinateGeodesicLimit",
+      "BryantVerification.RadialODEContinuation"
+    ],
+    "BryantVerification.CoordinateGeodesicCovariance": [
+      "BryantVerification.CoordinateGeodesicGerms",
+      "BryantVerification.CoordinateGeodesicPotential",
+      "BryantVerification.CovarianceTransfer"
+    ],
+    "BryantVerification.CoordinateGeodesicCurvatureGerms": [
+      "BryantVerification.CoordinateGeodesicGerms",
+      "BryantVerification.CovarianceCurvature"
+    ],
+    "BryantVerification.CoordinateGeodesicEnergy": [
+      "BryantVerification.CoordinateGeodesicPotential"
+    ],
+    "BryantVerification.CoordinateGeodesicGauss": [
+      "BryantVerification.CoordinateGeodesicVariation"
+    ],
+    "BryantVerification.CoordinateGeodesicGerms": [
+      "BryantVerification.CoordinateGeodesicJacobian"
+    ],
+    "BryantVerification.CoordinateGeodesicHessianPullback": [
+      "BryantVerification.CoordinateGeodesicRicciPullback",
+      "BryantVerification.CovarianceTransfer"
+    ],
+    "BryantVerification.CoordinateGeodesicInvertibleGerm": [
+      "BryantVerification.CoordinateGeodesicGerms",
+      "BryantVerification.RadialMatrixInverseRegularity"
+    ],
+    "BryantVerification.CoordinateGeodesicJacobian": [
+      "BryantVerification.CoordinateGeodesicLocal",
+      "BryantVerification.CovarianceChristoffel"
+    ],
+    "BryantVerification.CoordinateGeodesicLimit": [
+      "BryantVerification.CoordinateGeodesicEnergy",
+      "BryantVerification.RadialMetricCoercivity"
+    ],
+    "BryantVerification.CoordinateGeodesicLocal": [
+      "BryantVerification.CoordinateGeodesic"
+    ],
+    "BryantVerification.CoordinateGeodesicLocalContinuation": [
+      "BryantVerification.CoordinateGeodesicContinuation",
+      "BryantVerification.CoordinateGeodesicLocal",
+      "BryantVerification.RadialLocalVelocityBounds"
+    ],
+    "BryantVerification.CoordinateGeodesicLocalVariation": [
+      "BryantVerification.CoordinateGeodesicMixed"
+    ],
+    "BryantVerification.CoordinateGeodesicMetricPullback": [
+      "BryantVerification.CoordinateGeodesicCovariance",
+      "BryantVerification.CoordinateGeodesicGerms"
+    ],
+    "BryantVerification.CoordinateGeodesicMixed": [
+      "BryantVerification.CoordinateGeodesicGauss"
+    ],
+    "BryantVerification.CoordinateGeodesicPotential": [
+      "BryantVerification.CoordinateGeodesic",
+      "BryantVerification.RadialPotentialGrowth"
+    ],
+    "BryantVerification.CoordinateGeodesicRicciPullback": [
+      "BryantVerification.CoordinateGeodesicCurvatureGerms",
+      "BryantVerification.CoordinateGeodesicInvertibleGerm",
+      "BryantVerification.CoordinateGeodesicMetricPullback"
+    ],
+    "BryantVerification.CoordinateGeodesicVariation": [
+      "BryantVerification.CoordinateGeodesicEnergy"
+    ],
+    "BryantVerification.CoordinateSmooth": [
+      "BryantVerification.Covariance"
+    ],
+    "BryantVerification.Covariance": [
+      "BryantVerification.CoordinateCurvature"
+    ],
+    "BryantVerification.CovarianceChristoffel": [
+      "BryantVerification.Covariance",
+      "BryantVerification.CovarianceMatching"
+    ],
+    "BryantVerification.CovarianceCurvature": [
+      "BryantVerification.CovarianceJacobian"
+    ],
+    "BryantVerification.CovarianceJacobian": [
+      "BryantVerification.CovarianceChristoffel"
+    ],
+    "BryantVerification.CovarianceMatching": [
+      "BryantVerification.Covariance"
+    ],
+    "BryantVerification.CovarianceTransfer": [
+      "BryantVerification.CovarianceCurvature"
+    ],
+    "BryantVerification.GeometricAreaCoordinate": [
+      "BryantVerification.ReconstructionInverse"
+    ],
+    "BryantVerification.GeometricFirstZero": [
+      "BryantVerification.GeometricSolitonReduction"
+    ],
+    "BryantVerification.GeometricSolitonCompetitor": [
+      "BryantVerification.CartesianCoefficients",
+      "BryantVerification.GeometricAreaCoordinate"
+    ],
+    "BryantVerification.GeometricSolitonReduction": [
+      "BryantVerification.GeometricSolitonCompetitor"
+    ],
+    "BryantVerification.GeometricSolitonRegular": [
+      "BryantVerification.GeometricSolitonReduction"
+    ],
+    "BryantVerification.Geometry": [],
+    "BryantVerification.RadialAngularNoncollapse": [
+      "BryantVerification.RadialFiniteFirstZero"
+    ],
+    "BryantVerification.RadialCoefficientGermTransfer": [
+      "BryantVerification.RadialSphericalLocalEquation"
+    ],
+    "BryantVerification.RadialCoefficientLocalization": [
+      "BryantVerification.CartesianCoefficients"
+    ],
+    "BryantVerification.RadialCompleteGeodesicEndpoint": [
+      "BryantVerification.RadialRiemannianChartContinuation",
+      "BryantVerification.RadialRiemannianGeodesic"
+    ],
+    "BryantVerification.RadialCompleteNormalFamily": [
+      "BryantVerification.RadialGeodesicFlowSmooth"
+    ],
+    "BryantVerification.RadialCoordinatePermutations": [
+      "BryantVerification.RadialCoordinateReflections"
+    ],
+    "BryantVerification.RadialCoordinateReflections": [
+      "BryantVerification.CartesianGlobal"
+    ],
+    "BryantVerification.RadialExponentialGauss": [
+      "BryantVerification.RadialGeodesicTimeScaling",
+      "BryantVerification.RadialManifoldCurveDerivative",
+      "BryantVerification.RadialNormalFamilyGauss"
+    ],
+    "BryantVerification.RadialExponentialIsometry": [
+      "BryantVerification.RadialCompleteNormalFamily",
+      "BryantVerification.RadialIsometryGeodesic"
+    ],
+    "BryantVerification.RadialFiniteFirstZero": [
+      "BryantVerification.GeometricFirstZero"
+    ],
+    "BryantVerification.RadialFlowLinearization": [
+      "BryantVerification.CoordinateGeodesic"
+    ],
+    "BryantVerification.RadialFlowUniqueness": [
+      "BryantVerification.CoordinateGeodesic"
+    ],
+    "BryantVerification.RadialFramedIsometry": [
+      "BryantVerification.RadialExponentialIsometry",
+      "BryantVerification.RadialOrthonormalNormalMap"
+    ],
+    "BryantVerification.RadialGeodesicComplete": [
+      "BryantVerification.RadialGeodesicForwardComplete",
+      "BryantVerification.RadialGeodesicTimeReversal"
+    ],
+    "BryantVerification.RadialGeodesicEndpoint": [],
+    "BryantVerification.RadialGeodesicExtension": [
+      "BryantVerification.RadialGeodesicIntervalEndpoint",
+      "BryantVerification.RadialGeodesicLocality",
+      "BryantVerification.RadialRiemannianGeodesicAtlas",
+      "BryantVerification.RadialRiemannianGeodesicPhase"
+    ],
+    "BryantVerification.RadialGeodesicFlowLocalSmooth": [
+      "BryantVerification.RadialGeodesicPhaseCoordinates",
+      "BryantVerification.RadialRiemannianGeodesicFlowLaw"
+    ],
+    "BryantVerification.RadialGeodesicFlowSmooth": [
+      "BryantVerification.RadialGeodesicFlowLocalSmooth",
+      "BryantVerification.RadialManifoldFlowSmooth"
+    ],
+    "BryantVerification.RadialGeodesicForwardComplete": [
+      "BryantVerification.RadialGeodesicExtension",
+      "BryantVerification.RadialRiemannianGeodesicUniqueness"
+    ],
+    "BryantVerification.RadialGeodesicIntervalEndpoint": [
+      "BryantVerification.RadialCompleteGeodesicEndpoint"
+    ],
+    "BryantVerification.RadialGeodesicLocality": [
+      "BryantVerification.RadialRiemannianGeodesic"
+    ],
+    "BryantVerification.RadialGeodesicPhaseCoordinates": [
+      "BryantVerification.RadialRiemannianGeodesicAtlas",
+      "BryantVerification.RadialTangentChart"
+    ],
+    "BryantVerification.RadialGeodesicTimeReversal": [
+      "BryantVerification.RadialGeodesicLocality"
+    ],
+    "BryantVerification.RadialGeodesicTimeScaling": [
+      "BryantVerification.RadialCompleteNormalFamily"
+    ],
+    "BryantVerification.RadialGeometricChart": [
+      "BryantVerification.RadialNormalCoordinates",
+      "BryantVerification.RadialOrbitRank"
+    ],
+    "BryantVerification.RadialGlobalInverse": [],
+    "BryantVerification.RadialIntrinsicVariation": [
+      "BryantVerification.CoordinateGeodesicLocalVariation",
+      "BryantVerification.RadialRiemannianGeodesic"
+    ],
+    "BryantVerification.RadialIsometryGeodesic": [
+      "BryantVerification.CoordinateGeodesicMetricPullback",
+      "BryantVerification.RadialRiemannianGeodesic",
+      "BryantVerification.RadialRiemannianIsometryMetric"
+    ],
+    "BryantVerification.RadialLocalRicciProfile": [
+      "BryantVerification.CartesianSectional",
+      "BryantVerification.RadialCoefficientGermTransfer",
+      "BryantVerification.RadialProfileCurvature"
+    ],
+    "BryantVerification.RadialLocalVelocityBounds": [
+      "BryantVerification.RadialMetricCoercivity"
+    ],
+    "BryantVerification.RadialManifoldCurveDerivative": [],
+    "BryantVerification.RadialManifoldFlowSmooth": [],
+    "BryantVerification.RadialManifoldInverse": [],
+    "BryantVerification.RadialMatrixInverseRegularity": [
+      "BryantVerification.CoordinateGeodesicLocal"
+    ],
+    "BryantVerification.RadialMetricCoercivity": [],
+    "BryantVerification.RadialNormalAngularProfile": [
+      "BryantVerification.RadialNormalMetricRepresentation",
+      "BryantVerification.RadialSquaredRadiusRegularity"
+    ],
+    "BryantVerification.RadialNormalChartCurvature": [
+      "BryantVerification.CoordinateGeodesicHessianPullback",
+      "BryantVerification.RadialNormalChartPullback",
+      "BryantVerification.RadialRiemannianChartInverse"
+    ],
+    "BryantVerification.RadialNormalChartPullback": [
+      "BryantVerification.CoordinateGeodesicJacobian",
+      "BryantVerification.RadialNormalPullbackMetric",
+      "BryantVerification.RadialRiemannianChartEnergy"
+    ],
+    "BryantVerification.RadialNormalCoordinates": [
+      "BryantVerification.CartesianGlobal",
+      "BryantVerification.CartesianRiemannian",
+      "BryantVerification.RadialManifoldInverse",
+      "BryantVerification.RadialPotentialGrowth",
+      "BryantVerification.RadialProperness"
+    ],
+    "BryantVerification.RadialNormalFamilyGauss": [
+      "BryantVerification.RadialCompleteNormalFamily",
+      "BryantVerification.RadialIntrinsicVariation"
+    ],
+    "BryantVerification.RadialNormalLocalRank": [
+      "BryantVerification.RadialNormalNoFocal"
+    ],
+    "BryantVerification.RadialNormalMetricRepresentation": [
+      "BryantVerification.RadialFramedIsometry",
+      "BryantVerification.RadialNormalPullbackMetric",
+      "BryantVerification.RadialTensorRepresentation"
+    ],
+    "BryantVerification.RadialNormalNoFocal": [
+      "BryantVerification.CartesianRiemannian",
+      "BryantVerification.RadialNormalAngularProfile",
+      "BryantVerification.RadialRotationAlgebra"
+    ],
+    "BryantVerification.RadialNormalPotentialProfile": [
+      "BryantVerification.RadialNormalAngularProfile"
+    ],
+    "BryantVerification.RadialNormalPullbackMetric": [
+      "BryantVerification.RadialOrthonormalNormalMap"
+    ],
+    "BryantVerification.RadialNormalRicciRegularity": [
+      "BryantVerification.CoordinateSmooth",
+      "BryantVerification.RadialNormalChartCurvature",
+      "BryantVerification.RadialTensorPullbackEvaluation"
+    ],
+    "BryantVerification.RadialODEContinuation": [
+      "BryantVerification.RadialODERestart"
+    ],
+    "BryantVerification.RadialODERestart": [
+      "BryantVerification.CoordinateGeodesic"
+    ],
+    "BryantVerification.RadialOrbitRank": [],
+    "BryantVerification.RadialOrdinaryCertificates": [
+      "BryantVerification.RadialOrdinaryGlobalChart",
+      "BryantVerification.RadialStandardGeometry"
+    ],
+    "BryantVerification.RadialOrdinaryConvexPotential": [
+      "BryantVerification.RadialOrdinaryRicciPositive",
+      "BryantVerification.RadialPotentialGrowth",
+      "BryantVerification.RadialPotentialSquareJets"
+    ],
+    "BryantVerification.RadialOrdinaryGlobalChart": [
+      "BryantVerification.RadialNormalCoordinates",
+      "BryantVerification.RadialOrdinaryConvexPotential",
+      "BryantVerification.RadialOrdinaryOrbitRank"
+    ],
+    "BryantVerification.RadialOrdinaryNormalRank": [
+      "BryantVerification.RadialOrdinarySphericalEquation"
+    ],
+    "BryantVerification.RadialOrdinaryOrbitRank": [
+      "BryantVerification.RadialOrdinaryNormalRank",
+      "BryantVerification.RadialRotationExponential"
+    ],
+    "BryantVerification.RadialOrdinaryRadiusData": [
+      "BryantVerification.RadialOrdinaryNormalRank",
+      "BryantVerification.RadialRadialTensorEquation",
+      "BryantVerification.RadialSteadyRadiusData"
+    ],
+    "BryantVerification.RadialOrdinaryRicciPositive": [
+      "BryantVerification.RadialLocalRicciProfile",
+      "BryantVerification.RadialNormalRicciRegularity",
+      "BryantVerification.RadialOrdinaryRadiusData",
+      "BryantVerification.RadialRicciIsotropy"
+    ],
+    "BryantVerification.RadialOrdinarySoliton": [
+      "BryantVerification.RadialNormalChartCurvature"
+    ],
+    "BryantVerification.RadialOrdinarySphericalEquation": [
+      "BryantVerification.RadialNormalLocalRank",
+      "BryantVerification.RadialNormalPotentialProfile",
+      "BryantVerification.RadialOrdinarySoliton",
+      "BryantVerification.RadialSphericalLocalEquation"
+    ],
+    "BryantVerification.RadialOrdinaryTipBranch": [
+      "BryantVerification.RadialOrdinaryCertificates"
+    ],
+    "BryantVerification.RadialOrthonormalNormalMap": [
+      "BryantVerification.RadialExponentialGauss",
+      "BryantVerification.RadialManifoldInverse"
+    ],
+    "BryantVerification.RadialPathComposition": [
+      "BryantVerification.RadialFlowLinearization"
+    ],
+    "BryantVerification.RadialPathIntegral": [
+      "BryantVerification.RadialPathComposition"
+    ],
+    "BryantVerification.RadialPotentialGrowth": [],
+    "BryantVerification.RadialPotentialSquareJets": [
+      "BryantVerification.RadialNormalPotentialProfile"
+    ],
+    "BryantVerification.RadialProfileCurvature": [
+      "BryantVerification.CartesianCurvatureCoefficients",
+      "BryantVerification.GeometricSolitonCompetitor"
+    ],
+    "BryantVerification.RadialProfileJetCalculus": [
+      "BryantVerification.GeometricSolitonRegular",
+      "BryantVerification.RadialSquaredRadiusCurvature"
+    ],
+    "BryantVerification.RadialProfileSignBarrier": [
+      "BryantVerification.GeometricFirstZero",
+      "BryantVerification.RadialProfileJetCalculus"
+    ],
+    "BryantVerification.RadialProperness": [
+      "BryantVerification.RadialGlobalInverse"
+    ],
+    "BryantVerification.RadialRadialTensorEquation": [
+      "BryantVerification.RadialCoefficientGermTransfer"
+    ],
+    "BryantVerification.RadialRicciIsotropy": [
+      "BryantVerification.CoordinateGeodesicRicciPullback",
+      "BryantVerification.RadialNormalMetricRepresentation",
+      "BryantVerification.RadialTensorPullbackEvaluation"
+    ],
+    "BryantVerification.RadialRiemannianChartConnection": [
+      "BryantVerification.CoordinateGeodesicGerms",
+      "BryantVerification.RadialRiemannianChartTransition"
+    ],
+    "BryantVerification.RadialRiemannianChartContinuation": [
+      "BryantVerification.RadialRiemannianChartInverse"
+    ],
+    "BryantVerification.RadialRiemannianChartEnergy": [
+      "BryantVerification.RadialRiemannianChartInverse"
+    ],
+    "BryantVerification.RadialRiemannianChartInverse": [
+      "BryantVerification.RadialMatrixInverseRegularity",
+      "BryantVerification.RadialRiemannianChartMetric"
+    ],
+    "BryantVerification.RadialRiemannianChartMetric": [
+      "BryantVerification.CoordinateGeodesicLocalContinuation"
+    ],
+    "BryantVerification.RadialRiemannianChartTransition": [
+      "BryantVerification.Covariance",
+      "BryantVerification.RadialRiemannianChartEnergy"
+    ],
+    "BryantVerification.RadialRiemannianGeodesic": [
+      "BryantVerification.RadialGeodesicEndpoint",
+      "BryantVerification.RadialRiemannianChartEnergy"
+    ],
+    "BryantVerification.RadialRiemannianGeodesicAtlas": [
+      "BryantVerification.CoordinateGeodesicCovariance",
+      "BryantVerification.RadialRiemannianChartConnection",
+      "BryantVerification.RadialRiemannianGeodesic"
+    ],
+    "BryantVerification.RadialRiemannianGeodesicFlow": [
+      "BryantVerification.RadialGeodesicComplete",
+      "BryantVerification.RadialRiemannianGeodesicInitial"
+    ],
+    "BryantVerification.RadialRiemannianGeodesicFlowLaw": [
+      "BryantVerification.RadialRiemannianGeodesicFlow"
+    ],
+    "BryantVerification.RadialRiemannianGeodesicInitial": [
+      "BryantVerification.RadialRiemannianGeodesicPhase",
+      "BryantVerification.RadialRiemannianLocalFamily"
+    ],
+    "BryantVerification.RadialRiemannianGeodesicPhase": [
+      "BryantVerification.RadialRiemannianGeodesic"
+    ],
+    "BryantVerification.RadialRiemannianGeodesicUniqueness": [
+      "BryantVerification.CoordinateGeodesicLocal",
+      "BryantVerification.RadialRiemannianGeodesicPhase"
+    ],
+    "BryantVerification.RadialRiemannianIsometry": [
+      "BryantVerification.RadialRiemannianChartTransition"
+    ],
+    "BryantVerification.RadialRiemannianIsometryMetric": [
+      "BryantVerification.CoordinateGeodesicJacobian",
+      "BryantVerification.RadialRiemannianIsometry"
+    ],
+    "BryantVerification.RadialRiemannianLocalFamily": [
+      "BryantVerification.RadialRiemannianGeodesicAtlas",
+      "BryantVerification.RadialRiemannianSmoothGeodesic"
+    ],
+    "BryantVerification.RadialRiemannianSmoothGeodesic": [
+      "BryantVerification.RadialRiemannianChartInverse",
+      "BryantVerification.RadialSmoothLocalization"
+    ],
+    "BryantVerification.RadialRotationAlgebra": [
+      "BryantVerification.CartesianGlobal"
+    ],
+    "BryantVerification.RadialRotationExponential": [
+      "BryantVerification.RadialRotationAlgebra"
+    ],
+    "BryantVerification.RadialSmoothImplicit": [],
+    "BryantVerification.RadialSmoothLocalFlow": [
+      "BryantVerification.RadialFlowUniqueness",
+      "BryantVerification.RadialSmoothPicardEquation"
+    ],
+    "BryantVerification.RadialSmoothLocalization": [
+      "BryantVerification.RadialSmoothLocalFlow"
+    ],
+    "BryantVerification.RadialSmoothPicardEquation": [
+      "BryantVerification.RadialPathIntegral",
+      "BryantVerification.RadialSmoothImplicit"
+    ],
+    "BryantVerification.RadialSphericalLocalEquation": [
+      "BryantVerification.CoordinateGeodesicCurvatureGerms",
+      "BryantVerification.RadialCoefficientLocalization",
+      "BryantVerification.RadialSmoothLocalization",
+      "BryantVerification.RadialSphericalTensorEquation"
+    ],
+    "BryantVerification.RadialSphericalTensorEquation": [
+      "BryantVerification.GeometricSolitonRegular",
+      "BryantVerification.RadialNormalAngularProfile"
+    ],
+    "BryantVerification.RadialSquaredRadiusCurvature": [
+      "BryantVerification.GeometricSolitonRegular",
+      "BryantVerification.RadialSquaredRadiusRegularity"
+    ],
+    "BryantVerification.RadialSquaredRadiusRegularity": [
+      "BryantVerification.RadialAngularNoncollapse"
+    ],
+    "BryantVerification.RadialStandardGeometry": [
+      "BryantVerification.RadialGeometricChart",
+      "BryantVerification.RadialRotationAlgebra"
+    ],
+    "BryantVerification.RadialSteadyRadiusData": [
+      "BryantVerification.RadialNormalAngularProfile",
+      "BryantVerification.RadialProfileSignBarrier"
+    ],
+    "BryantVerification.RadialTangentChart": [
+      "BryantVerification.RadialRiemannianGeodesicPhase"
+    ],
+    "BryantVerification.RadialTensorIsotropy": [
+      "BryantVerification.CoordinateGeodesicEnergy",
+      "BryantVerification.RadialCoordinatePermutations"
+    ],
+    "BryantVerification.RadialTensorPullbackEvaluation": [
+      "BryantVerification.RadialTensorIsotropy"
+    ],
+    "BryantVerification.RadialTensorRepresentation": [
+      "BryantVerification.RadialRotationAlgebra",
+      "BryantVerification.RadialTensorIsotropy"
+    ],
+    "BryantVerification.ReconstructionInverse": [
+      "BryantVerification.ReconstructionRadius"
+    ],
+    "BryantVerification.ReconstructionRadius": [
+      "BryantVerification.ConverseReduction"
+    ],
+    "BryantVerification.SolitonReduction": [
+      "BryantVerification.Geometry"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "backend": "MPFI 1.5.4 directed arbitrary-precision interval arithmetic",
+  "precision_bits": 256,
+  "seed_boxes": 33963,
+  "accepted_boxes": 103016,
+  "evaluations": 172069,
+  "subdivisions": 69053,
+  "failed_boxes": 0,
+  "max_depth": 6,
+  "max_arena_used": 9339,
+  "seconds": 229.54354445499999,
+  "sup_abs_residual": 0.049999320963993683,
+  "sup_abs_invariant": 0.0099989441562588488,
+  "inf_h": 0.0024984176977305328,
+  "sup_h_xi": -4.6816775850055962e-06,
+  "inf_K_rad": 2.9027595491645653e-07,
+  "inf_K_orb": 0.0001555538223970518,
+  "exact_binary64_bounds": {
+    "sup_abs_residual": "0x1.99982d0b9a179p-5",
+    "sup_abs_invariant": "0x1.47a53912a50ep-7",
+    "inf_h": "0x1.4778fc9b64629p-9",
+    "sup_h_xi": "-0x1.3a2e9bc4d3335p-18",
+    "inf_K_rad": "0x1.37ae726995e1ap-22",
+    "inf_K_orb": "0x1.4638528f0ed67p-13"
+  },
+  "depth_counts": {
+    "0": 19123,
+    "1": 6005,
+    "2": 24323,
+    "3": 37824,
+    "4": 15029,
+    "5": 548,
+    "6": 164
+  }
+}

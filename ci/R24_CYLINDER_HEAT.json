@@ -1,0 +1,180 @@
+{
+  "schema": "r24-scalar-cylinder-heat-development-v1",
+  "status": "in_progress",
+  "checkpoint_pass": true,
+  "release_pass": false,
+  "r24_complete": false,
+  "user_objective_complete": false,
+  "global_correctors_proved": false,
+  "full_vector_cylinder_estimate_proved": false,
+  "geometric_scale_improvement_proved": false,
+  "compact_vector_dirichlet_existence_proved": false,
+  "baseline_commit": "22daed9eba2611ca3e173455b6b3b52d56e1cb2d",
+  "code_commit": "32e99b16024258c3402d1a2f615dbd5b4e771d78",
+  "branch": "main",
+  "proof_inputs": {
+    "schema": "project-proof-inputs-v1",
+    "sha256": "8c76d9add0916e826ab1e67c9664f83a476eb16adf5a3a25978836fef707047a",
+    "files": 5143
+  },
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "DifferentialGeometry": "7a48598d35109aa99d1cc678e2724c213cdf4ff3",
+  "new_modules": [
+    {
+      "module": "BryantSymmetry.ScalarHeatBochner",
+      "path": "src/BryantSymmetry/ScalarHeatBochner.lean",
+      "origin": "r24-cylinder-heat-20261107",
+      "sha256": "fbe0125199d24bd3a3c1dc45e97b53bafc1b12063d29d6af65369894269a278c"
+    },
+    {
+      "module": "BryantSymmetry.CompactHeatMaximum",
+      "path": "src/BryantSymmetry/CompactHeatMaximum.lean",
+      "origin": "r24-cylinder-heat-20261107",
+      "sha256": "80c34af80aa7a3e6f5dc66d2a1cdc8ac7552b01a41349deeaee1e61c3cffddce"
+    },
+    {
+      "module": "BryantSymmetry.ShrinkingHeatGradient",
+      "path": "src/BryantSymmetry/ShrinkingHeatGradient.lean",
+      "origin": "r24-cylinder-heat-20261107",
+      "sha256": "915bd05ac381bbf789f722ad5d0ecdf1bab101686540218a08b66e2a7304ab11"
+    },
+    {
+      "module": "BryantSymmetry.HeatBernsteinGradient",
+      "path": "src/BryantSymmetry/HeatBernsteinGradient.lean",
+      "origin": "r24-cylinder-heat-20261107",
+      "sha256": "86cdfaaeb39a324f26e629dfc889e583ba6ac8cea6f0a2916449f2a6c9b89f1b"
+    }
+  ],
+  "new_public_theorems": 15,
+  "new_public_definitions": 1,
+  "new_abbreviations": 1,
+  "additional_axioms_or_changes_to_soliton_input": false,
+  "proved": {
+    "actual_gradient_energy_time_derivative": true,
+    "actual_heat_bochner_identity": true,
+    "actual_scaled_heat_bochner_inequality": true,
+    "compact_variable_diffusivity_maximum_principle": true,
+    "shrinking_scalar_gradient_decay_from_initial_gradient": true,
+    "bernstein_from_initial_scalar_size_only": true,
+    "late_shrinking_gradient_decay_from_initial_scalar_size_only": true
+  },
+  "precise_scope": {
+    "operators": "Actual metric gradient, Laplacian, Ricci, Hessian and real temporal derivatives.",
+    "scalar_equation": "u_t=a(t)*Delta_g u on a compact fixed metric. Joint C-infinity family on R x M; PDE only on the relevant finite slab.",
+    "bernstein": "Ric>=0, a(t)>=1/2 and u(0)^2<=B imply t*|grad u|^2+u^2<=B.",
+    "late_decay": "Ric>=g, u_t=Delta_g u/(2*(1-t)), u(0)^2<=B imply |grad u(t)|^2<=4*B*(1-t) for t>=1/2 and t<1.",
+    "not_an_assumption_on_original_soliton": "Ric>=g is a compact model-metric hypothesis, not a new global hypothesis on SteadyNoncollapsed3."
+  },
+  "open_obligations": [
+    "Local interior time-slab interface and actual round S2 Ricci specialization.",
+    "Convert the scalar gradient bound into an axial oscillation bound modulo constants.",
+    "Tangential vector estimate for the shrinking-cylinder system with its zero modes.",
+    "Geometric blow-down of actual vector fields with regularity and axial translation invariance.",
+    "Uniform scale improvement for A_m and actual levelwise quotient control.",
+    "Compact vector Dirichlet existence, local exhaustion-independent regularity and global correctors.",
+    "Actual approximate rotations, tensor-kernel rigidity and original nonsymmetric classification."
+  ],
+  "primary_verification": {
+    "schema": "r24-scalar-cylinder-heat-checkpoint-v1",
+    "pass": true,
+    "r24_complete": false,
+    "global_approximate_rotations_proved": false,
+    "global_correctors_proved": false,
+    "actual_uniform_quotient_estimate_proved": false,
+    "general_intertwiner_proved": false,
+    "compact_vector_dirichlet_existence_proved": false,
+    "whole_stage_cold_build": false,
+    "new_cold_modules": 4,
+    "byte_matched_parent_modules": 340,
+    "integrated_modules": 344,
+    "negative_controls": 3,
+    "official_empty_environment_replay": true,
+    "independent_kernel": false,
+    "kernel_roots": 3418,
+    "replayed_declarations": 134425,
+    "axioms": [
+      "Quot.sound",
+      "Classical.choice",
+      "propext"
+    ],
+    "inputs_sha256": "a75afc175a0715ab2c8f8acaa57db22e4a2d1fff3f8d873344afd12847dc4a36",
+    "proof_audit_sha256": "78e16379e88e324b4c1684c842246b4cdeed35ebfd9a793dc0c7ed448e4b8f78",
+    "checks_sha256": "dbe5ffb8089b0d121f36cbfe742f6f4ebfc00157565db0a7d5aa544daf379c0b",
+    "parent_unchanged": true,
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "actual_scalar_heat_bochner_identity_proved": true,
+    "compact_maximum_with_time_dependent_diffusivity_proved": true,
+    "scalar_bernstein_from_initial_size_proved": true,
+    "late_gradient_decay_from_initial_scalar_size_proved": true,
+    "initial_gradient_bound_required_for_late_estimate": false,
+    "scalar_cylinder_axial_oscillation_bound_proved": false,
+    "tangent_vector_cylinder_estimate_proved": false,
+    "full_vector_cylinder_estimate_proved": false,
+    "geometric_scale_improvement_proved": false,
+    "original_nonsymmetric_classification_proved": false,
+    "user_objective_complete": false,
+    "receipt_sha256": "58c00669177bb3edd1e788396466732acfa48f7e27e18f3b9dac937952be3624",
+    "replay_milliseconds": 732446,
+    "elapsed_milliseconds": 1121775
+  },
+  "legacy_verification": {
+    "pass": true,
+    "proof_inputs": {
+      "schema": "project-proof-inputs-v1",
+      "sha256": "8c76d9add0916e826ab1e67c9664f83a476eb16adf5a3a25978836fef707047a",
+      "files": 5143
+    },
+    "legacy_sources_unchanged": true,
+    "reused_legacy_objects": true,
+    "axiom_claims": 1278,
+    "negative_summary": {
+      "controls": 157,
+      "expect_error": 155,
+      "expect_ok": 2,
+      "pass": 157,
+      "fail": 0,
+      "invalid": 0,
+      "abort": 0,
+      "baselines": 91,
+      "baselines_pass": 91
+    },
+    "runtime": "Lean (version 4.34.0-rc1, x86_64-unknown-linux-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+    "axiom_receipt_sha256": "f27b883ea242c742f0d03138636b5e357b3b3864c8a7ed79af9678488d09bb9e",
+    "negative_receipt_sha256": "1429ebaae70ef29ed9f36ba0a069889ea234a427183fc2ffc6bbdf8ac1ff17e9"
+  },
+  "second_host_calculation": {
+    "checks": {
+      "actual_unit_sphere_mode_heat_equation": true,
+      "bernstein_slack": true,
+      "bochner_evolution_residual": true,
+      "gradient_energy": true,
+      "late_energy_slack": true,
+      "sharp_initial_gradient_decay_residual": true
+    },
+    "model_only": true,
+    "nonsymmetric_soliton_proof": false,
+    "source_sha256": "e6fcac0b7860f44e0bc06db8824cfd2c3abe16e1db2c523698f4090f01658e2b",
+    "sympy": "1.14.0",
+    "mcp": "gpu2-ssh",
+    "host": "DESKTOP-9CSTM9U"
+  },
+  "infrastructure_tests": {
+    "host": "Windows",
+    "pass": true,
+    "tests": 32,
+    "subtests": 13
+  },
+  "production_operations_performed": false,
+  "earlier_acceptance_receipts_relabelled": false,
+  "checkpoint_archive": {
+    "path": ".lake/r24-cylinder-heat/R24_SCALAR_CYLINDER_HEAT.zip",
+    "sha256": "f8988ff5e5a63b49f6ff78336ec6d916c23cbc9099a0ff21e8a3e4573191a9ec",
+    "bytes": 3107134,
+    "files": 673,
+    "full_R24_acceptance": false,
+    "whole_stage_cold_build": false
+  },
+  "finished_utc": "2026-11-07T14:22:39.368677+00:00"
+}

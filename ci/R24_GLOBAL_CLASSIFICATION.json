@@ -1,0 +1,183 @@
+{
+  "schema": "r24-global-classification-development-v1",
+  "status": "in_progress",
+  "checkpoint_pass": true,
+  "release_pass": false,
+  "r24_complete": false,
+  "user_objective_complete": false,
+  "original_nonsymmetric_classification_proved": false,
+  "actual_so3_action_integrated": false,
+  "baseline_commit": "ec7034406bdf7b7e3380e1501ef1b0fb4c6903ad",
+  "code_commit": "669064baf85d5befb9afcb5aaa46615424e86d4e",
+  "branch": "main",
+  "proof_inputs": {
+    "schema": "project-proof-inputs-v1",
+    "sha256": "6a327201bdad5ce09f0e1574b3449c0104b19042fd22203fa1d1ac91f3ced609",
+    "files": 5139
+  },
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "DifferentialGeometry": "7a48598d35109aa99d1cc678e2724c213cdf4ff3",
+  "new_modules": [
+    {
+      "module": "BryantSymmetry.OrthogonalPairExtension",
+      "path": "src/BryantSymmetry/OrthogonalPairExtension.lean",
+      "origin": "r24-global-classification-20261105",
+      "sha256": "c26ed58096cecff5e67f9e48ed4a6bbc7ab738c59e5032c99ebfed45f0c750b0"
+    },
+    {
+      "module": "BryantSymmetry.OrthogonalDevelopmentExtension",
+      "path": "src/BryantSymmetry/OrthogonalDevelopmentExtension.lean",
+      "origin": "r24-global-classification-20261105",
+      "sha256": "d0336c2d96b6295005b4cd93ec67465287f8ecc4d53d005d7bcc06a1cd91178d"
+    },
+    {
+      "module": "BryantSymmetry.KillingIntegrationPrerequisites",
+      "path": "src/BryantSymmetry/KillingIntegrationPrerequisites.lean",
+      "origin": "r24-global-classification-20261105",
+      "sha256": "424249d92e6b57dfad1554119ace93020281737a8596c1c7e9fb63f94d94e370"
+    }
+  ],
+  "new_public_theorems": 24,
+  "new_public_definitions": 3,
+  "new_structures": 1,
+  "new_group_abbreviations": 1,
+  "additional_axioms_or_changes_to_soliton_input": false,
+  "proved": {
+    "nonzero_normal_to_any_vector_pair": true,
+    "householder_reflection_and_determinant": true,
+    "special_orthogonal_agreement_on_any_pair": true,
+    "orthogonal_extension_from_surjective_so3_equivariant_development": true,
+    "conditional_isometry_and_invariant_preservation": true,
+    "conditional_faithfulness_from_local_injectivity": true,
+    "conditional_nontrivial_reflection_involutions": true,
+    "potential_preserving_map_fixes_actual_tip": true,
+    "corrected_flow_fixes_actual_tip_from_source_and_defect": true,
+    "all_potential_preserving_linear_combinations_complete": true
+  },
+  "conditional_inputs": {
+    "extension": "An actual SO(3) action and an SO(3)-equivariant surjective D:R^3->M; no reflection or global injectivity is assumed.",
+    "isometry": "Only supplied SO(3) maps are assumed isometries; the extended O(3) maps are proved isometries by simultaneous agreement on pairs.",
+    "faithfulness": "D is injective on some positive-radius ball about zero.",
+    "original_soliton": "No RotationDevelopment or SO(3) action has yet been derived from the unchanged SteadyNoncollapsed3 input."
+  },
+  "open_obligations": [
+    "Actual approximate triple, global correctors and tensor-kernel rigidity.",
+    "Metric preservation by Killing flows and actual three-dimensional normalized Killing algebra.",
+    "Lie integration and descent to SO(3), including trivial action of the SU(2) center if using the simply connected integration route.",
+    "Actual exponential RotationDevelopment for the original soliton.",
+    "Smoothness of the extension, standard tangent action and native-to-ordinary R14 dictionary.",
+    "Derive the original-soliton rotational R14 interface and apply the already ported direct uniqueness."
+  ],
+  "primary_verification": {
+    "schema": "r24-orthogonal-extension-checkpoint-v1",
+    "pass": true,
+    "r24_complete": false,
+    "global_approximate_rotations_proved": false,
+    "global_correctors_proved": false,
+    "actual_uniform_quotient_estimate_proved": false,
+    "general_intertwiner_proved": false,
+    "compact_vector_dirichlet_existence_proved": false,
+    "whole_stage_cold_build": false,
+    "new_cold_modules": 3,
+    "byte_matched_parent_modules": 337,
+    "integrated_modules": 340,
+    "negative_controls": 3,
+    "official_empty_environment_replay": true,
+    "independent_kernel": false,
+    "kernel_roots": 3369,
+    "replayed_declarations": 134363,
+    "axioms": [
+      "Quot.sound",
+      "Classical.choice",
+      "propext"
+    ],
+    "inputs_sha256": "5ace8cb21601a2d9c9c081edd8454e230fd1315f44ed434b7d95c0bf179c3170",
+    "proof_audit_sha256": "3e01d0835da1234fe049eaf9d5b34ca49a726046583b0c47f863fa4f7631c84b",
+    "checks_sha256": "e38a111f8590e1d05541c913831eae1ebe47cfdf9a64d618e0655c2faed9509a",
+    "parent_unchanged": true,
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "two_vector_special_orthogonal_extension_proved": true,
+    "conditional_orthogonal_extension_from_so3_development_proved": true,
+    "conditional_reflections_isometric_involutions_proved": true,
+    "conditional_faithfulness_from_local_injectivity_proved": true,
+    "corrected_flow_tip_fixed_proved": true,
+    "all_potential_preserving_linear_combinations_complete_proved": true,
+    "actual_corrected_rotation_triple_constructed": false,
+    "actual_mutual_so3_brackets_proved": false,
+    "actual_so3_action_integrated": false,
+    "su2_center_descent_proved": false,
+    "actual_exponential_rotation_development_constructed": false,
+    "extended_action_joint_smoothness_proved": false,
+    "native_to_ordinary_r14_dictionary_proved": false,
+    "original_soliton_r14_interface_derived": false,
+    "original_nonsymmetric_classification_proved": false,
+    "user_objective_complete": false,
+    "receipt_sha256": "95706bacd981b1a7b03e7e340b959b045de13c371924ed7aff6d3200f3bf2990",
+    "replay_milliseconds": 742793,
+    "elapsed_milliseconds": 1142896
+  },
+  "legacy_verification": {
+    "pass": true,
+    "proof_inputs": {
+      "schema": "project-proof-inputs-v1",
+      "sha256": "6a327201bdad5ce09f0e1574b3449c0104b19042fd22203fa1d1ac91f3ced609",
+      "files": 5139
+    },
+    "legacy_sources_unchanged": true,
+    "reused_legacy_objects": true,
+    "axiom_claims": 1278,
+    "negative_summary": {
+      "controls": 157,
+      "expect_error": 155,
+      "expect_ok": 2,
+      "pass": 157,
+      "fail": 0,
+      "invalid": 0,
+      "abort": 0,
+      "baselines": 91,
+      "baselines_pass": 91
+    },
+    "runtime": "Lean (version 4.34.0-rc1, x86_64-unknown-linux-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+    "axiom_receipt_sha256": "605ed6f9d828327c1baacfb9b16e8644e315aa662d1aaa0849f6ea9b17325fb9",
+    "negative_receipt_sha256": "5897ad99910ce23ab4dc5fe2fdcf2eddc758684496bcbc7731bd3c5bc0027821"
+  },
+  "second_host_calculation": {
+    "checks": {
+      "householder_det_minus_one": true,
+      "householder_orthogonal": true,
+      "negative_omitting_householder_stays_improper": true,
+      "pair_0_agreement": true,
+      "pair_0_rotation": true,
+      "pair_1_agreement": true,
+      "pair_1_rotation": true,
+      "pair_2_agreement": true,
+      "pair_2_rotation": true,
+      "reflection_error_normal": true
+    },
+    "model_only": true,
+    "nonsymmetric_soliton_proof": false,
+    "source_sha256": "13f916c2d6545034c244f2003f253c1d44511f9f8a8382e19f3c5dc81fe7d3df",
+    "sympy": "1.14.0",
+    "mcp": "gpu2-ssh",
+    "host": "DESKTOP-9CSTM9U"
+  },
+  "infrastructure_tests": {
+    "host": "Windows",
+    "pass": true,
+    "tests": 32,
+    "subtests": 13
+  },
+  "production_operations_performed": false,
+  "earlier_acceptance_receipts_relabelled": false,
+  "checkpoint_archive": {
+    "path": ".lake/r24-global-classification/R24_ORTHOGONAL_EXTENSION.zip",
+    "sha256": "2f8559711c08e9a308a05a273cb7d814c161720c8dcda05162917c432bcc6cee",
+    "bytes": 3090207,
+    "files": 667,
+    "full_R24_acceptance": false,
+    "whole_stage_cold_build": false
+  },
+  "finished_utc": "2026-11-05T13:29:40.039273+00:00"
+}

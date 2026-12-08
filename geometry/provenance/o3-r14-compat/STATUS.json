@@ -1,0 +1,82 @@
+{
+  "task": "Global O(3) action and compatible direct R14 classification",
+  "user_objective_complete": false,
+  "status": "ordinary_geometry_bridge_verified",
+  "workspace": "[local execution detail omitted]",
+  "native_workspace": "[local execution detail omitted]",
+  "versions": {
+    "original_R14_lean": "4.34.0-rc1",
+    "compatible_lean": "4.33.1",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "differential_geometry": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+  },
+  "implemented": [
+    {
+      "entry": "BryantVerification.GlobalRadialChart.normalOrthogonalHom",
+      "file": "project/BryantSymmetry/GlobalOrthogonalAction.lean",
+      "result": "A genuine injective group homomorphism from the actual Matrix.orthogonalGroup into Equiv.Perm M, constructed by conjugacy through a bijective normal chart. Joint continuity and a C-infinity extension in all ambient matrix parameters are proved. A concrete included reflection has determinant -1."
+    },
+    {
+      "entry": "BryantVerification.GlobalRadialChart.RotationalIsometryFamily.globalOrthogonalAction_of_positive_tip",
+      "file": "project/BryantSymmetry/OrdinaryOrthogonalAction.lean",
+      "result": "From the original ordinary rotational soliton assumptions, derives the group law and a faithful global O(N) action, with fixed tip, invariant potential, metric preservation, joint smooth matrix dependence, and the standard tangent representation. No group law or normal chart is supplied as an additional input."
+    },
+    {
+      "entry": "BryantVerification.GlobalRadialChart.ordinary_rotational_solitons_direct_unique",
+      "file": "project/BryantVerification/RadialOrdinaryDirectHomothety.lean",
+      "result": "Original R14 theorem ported from source to Lean 4.33.1. Two existing complete connected rotational steady solitons on the positive tip branch are directly homothetic for every N>=3; the conclusion includes an actual smooth diffeomorphism, positive metric scale and additive potential constant. No reference model is an input."
+    },
+    {
+      "entry": "BryantVerification.GlobalRadialChart.ordinary_actions_and_direct_unique",
+      "file": "project/BryantSymmetry/DirectClassification.lean",
+      "result": "Combines the derived genuine global actions and direct R14 classification in one theorem from the same ordinary rotational inputs. A second entry GlobalOrthogonalIsometricAction.direct_unique accepts the explicit global action interface."
+    },
+    {
+      "entry": "BryantVerification.GlobalRadialChart.compatible_o3_reflection",
+      "file": "project/BryantSymmetry/CompatibilityContracts.lean",
+      "result": "Joint import of the real R23 cylindrical geometry and the R14/action bridge passes; an O(3) reflection and O(7) faithfulness are checked."
+    }
+  ],
+  "source_port": {
+    "new_port_modules": 35,
+    "new_action_bridge_contract_modules": 4,
+    "original_nine_R14_new_modules_text_identical": true,
+    "factored_older_modules": 7,
+    "provenance": "PORT_PROVENANCE.json",
+    "factoring_scope": "Retain model-free declarations and their original proof bodies; omit unused model-dependent endpoints. Reuse the already accepted CoefficientNormalization lemma instead of importing ReconstructionCapstone. No old 4.34 objects are used."
+  },
+  "critical_scope_limit": "The current geometry bridge STARTS WITH the original RotationalIsometryFamily, which already supplies individual isometries for every orthogonal matrix, including reflections. The new proof derives their group law and joint smooth action. It does not derive that family, or the existence of reflections, from SteadyNoncollapsed3 alone.",
+  "still_required_for_original_nonsymmetric_goal": [
+    "Finish R24: stronger global asymptotic estimates, actual approximate rotations, global vector corrector, intertwining, reverse kernel theorem in the decaying symmetric tensor class, and exact nontrivial Killing fields.",
+    "From the exact fields and the original soliton geometry, construct complete global isometries, establish the needed group representation and extend to orientation-reversing isometries; derive the rotational family rather than assume it.",
+    "Complete the interface from the original intrinsic DifferentialGeometry soliton equation/metric to the ordinary R14 input and apply the compatible direct classification.",
+    "Verify and package the complete nonsymmetric-to-classification proof only after these gaps are closed."
+  ],
+  "verification": {
+    "development_build": "All 39 new modules PASS native official Lean 4.33.1 --trust=0",
+    "frozen_verification": "verify-a1 PASS, 585.713 seconds; all 39 new modules rebuilt without prior new objects, accepted R23 objects reused",
+    "receipt": "checks/COMPATIBILITY_RECEIPT.json",
+    "receipt_sha256": "82f6f6f004f786cad031510086cbf96e08cacdab07dbd8e8559b6773b75adb6d",
+    "proof_report": "checks/PROOF_AUDIT.json",
+    "proof_report_sha256": "cc56543e3e49348c88be75abe341fed73d0b5c1ccfee657fa4c54f5d1cea3f71",
+    "proof_roots": 548,
+    "proof_dependency_declarations": 61994,
+    "defining_modules": 2080,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "official_empty_environment_replay": true,
+    "replay_milliseconds": 71283,
+    "whole_import_closure_replayed": false,
+    "independent_kernel_implementation": false,
+    "new_module_warnings": 0,
+    "forbidden_model_dependency_hits": 0,
+    "generated_numerical_modules": 0,
+    "full_original_stage_accepted": false,
+    "original_R14_acceptance_sha256": "fa1b26f9330e31e825d55c2b1d5f2413feb64f5352d94c658f2149019963e849",
+    "original_R23_acceptance_sha256": "b9000ac4bb4b5083f44cbe33d45dea2340a71c697131f0f6c96ce0a977690156"
+  },
+  "primary_mathematical_reference": "https://arxiv.org/pdf/1202.1264"
+}

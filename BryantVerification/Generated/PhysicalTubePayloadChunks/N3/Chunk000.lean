@@ -1,0 +1,173 @@
+import BryantVerification.MPFIPhysicalTubePayload
+import BryantVerification.Generated.InvariantTubeRecurrenceChunks.N3.Chunk000
+import BryantVerification.Generated.MPFIRowChunks.Chunk000
+import BryantVerification.Generated.MPFIEvaluatorChunks.Chunk000
+
+/-! Generated compact physical-payload attachments for dimension 3,
+recurrence chunk 000.  Source indices are audit addresses; gzip and
+filesystem provenance are not asserted by this module. -/
+
+namespace BryantVerification.Generated.PhysicalTubePayloadChunks.N3.Chunk000
+
+open BryantVerification.MPFIKernel
+open BryantVerification.MPFIKernel.MPFIRowFormat
+open BryantVerification.MPFIKernel.MPFIEvaluator
+open BryantVerification.MPFIKernel.MPFISource
+
+set_option maxRecDepth 100000 in
+abbrev links : List PhysicalTubePayloadLink := [
+  {
+    dimension := 3
+    pathIndex := 0
+    sourceIndex := 0
+    cell := InvariantTubeRecurrenceChunks.N3.Chunk000.cells[0]
+    row := ⟨0, 0, 0, 4613937818241073152, 4613955410427117568, 0, 4547007122018943789, 13706037025220015983, 4482664939265286191, 13752104129614346310, 4528810121361474115, 4607182267305410789, 4607182419145999370, 13818599549634216517, 13818544772285184661, 4595133790191075013, 4595172848384292350, 4595133830450648757, 4595172848251627318⟩
+    indices := ⟨0, 0, none⟩
+  },
+  {
+    dimension := 3
+    pathIndex := 1
+    sourceIndex := 1
+    cell := InvariantTubeRecurrenceChunks.N3.Chunk000.cells[1]
+    row := ⟨1, 0, 0, 4613937818241073152, 4613955410427117568, 4547007122018943789, 4551510721646314285, 13706117851076796922, 4482745982085638932, 13752104202823957068, 4528810037179154743, 4607182115821163633, 4607182269373060015, 13818599467915477973, 13818544692221848776, 4595133709733877799, 4595172768319515853, 4595133790223183256, 4595172808217905162⟩
+    indices := ⟨0, 1, none⟩
+  },
+  {
+    dimension := 3
+    pathIndex := 2
+    sourceIndex := 2
+    cell := InvariantTubeRecurrenceChunks.N3.Chunk000.cells[2]
+    row := ⟨2, 0, 0, 4613937818241073152, 4613955410427117568, 4551510721646314285, 4557750909289998844, 13713687356715616825, 4490314798270756376, 13752138013302571202, 4528843804749143876, 4607181661362482567, 4607182120639987349, 13818599386275928549, 13818544450300204233, 4595133468263767603, 4595172688767149321, 4595133669513233048, 4595172768412855842⟩
+    indices := ⟨0, 2, none⟩
+  },
+  {
+    dimension := 3
+    pathIndex := 3
+    sourceIndex := 3
+    cell := InvariantTubeRecurrenceChunks.N3.Chunk000.cells[3]
+    row := ⟨3, 0, 0, 4613937818241073152, 4613955410427117568, 4557750909289998844, 4562254508917369340, 13717099252600095079, 4493728873494864020, 13752179372445843862, 4528883417091316551, 4607180903982249707, 4607181671684841444, 13818599141244721393, 13818544048213670942, 4595133065845468682, 4595172449131687066, 4595133468347571018, 4595172648547564231⟩
+    indices := ⟨0, 3, none⟩
+  },
+  {
+    dimension := 3
+    pathIndex := 4
+    sourceIndex := 4
+    cell := InvariantTubeRecurrenceChunks.N3.Chunk000.cells[4]
+    row := ⟨4, 0, 0, 4613937818241073152, 4613955410427117568, 4562254508917369340, 4566758108544739836, 13722099616695483501, 4498726008463109410, 13752224710316332260, 4528928735119681515, 4607179389355737271, 4607180924618670398, 13818598732593980407, 13818543243610304913, 4595132261372545313, 4595172049819114166, 4595133066057941335, 4595172448925119513⟩
+    indices := ⟨0, 4, none⟩
+  },
+  {
+    dimension := 3
+    pathIndex := 5
+    sourceIndex := 5
+    cell := InvariantTubeRecurrenceChunks.N3.Chunk000.cells[5]
+    row := ⟨5, 0, 0, 4613937818241073152, 4613955410427117568, 4566758108544739836, 4572414629676717179, 13730652381163772223, 4507276098603749769, 13752694523769091929, 4529401220372479718, 4607174846511543156, 4607179437549176852, 13818597917129416001, 13818540824078911878, 4595129846439692327, 4595171255254163314, 4595131859031313200, 4595172051033410416⟩
+    indices := ⟨0, 5, none⟩
+  },
+  {
+    dimension := 3
+    pathIndex := 6
+    sourceIndex := 6
+    cell := InvariantTubeRecurrenceChunks.N3.Chunk000.cells[6]
+    row := ⟨6, 0, 0, 4613937818241073152, 4613955410427117568, 4572414629676717179, 4576918229304087675, 13737044988803506005, 4513881099027824266, 13755866592683728419, 4532195848323652291, 4607167279221748393, 4607174949865728451, 13818595491402092854, 13818536774256941150, 4595125794397770729, 4595168885847162068, 4595129844453352798, 4595170855638875155⟩
+    indices := ⟨0, 6, none⟩
+  },
+  {
+    dimension := 3
+    pathIndex := 7
+    sourceIndex := 7
+    cell := InvariantTubeRecurrenceChunks.N3.Chunk000.cells[7]
+    row := ⟨7, 0, 0, 4613937818241073152, 4613955410427117568, 4576918229304087675, 4581421828931458171, 13767702401858501690, 4541957686281691670, 13780328704514095547, 4558652596322670197, 4607152157685111790, 4607167487873223641, 13818596361567840631, 13818525031246317915, 4595114045682270056, 4595169882689561252, 4595125452912867387, 4595169362675319548⟩
+    indices := ⟨0, 7, none⟩
+  },
+  {
+    dimension := 3
+    pathIndex := 8
+    sourceIndex := 8
+    cell := InvariantTubeRecurrenceChunks.N3.Chunk000.cells[8]
+    row := ⟨8, 0, 1, 4613937818241073152, 4613955410427117568, 4581421828931458171, 4582142404871837450, 13776890807242384705, 4553495858479058537, 13786385724711916586, 4563159736459410956, 4607148383057965086, 4607152454672924028, 13818593491621123374, 13818516835685694296, 4595105702728451073, 4595167235372525300, 4595124401090955410, 4595165287640720252⟩
+    indices := ⟨0, 8, none⟩
+  },
+  {
+    dimension := 3
+    pathIndex := 9
+    sourceIndex := 9
+    cell := InvariantTubeRecurrenceChunks.N3.Chunk000.cells[9]
+    row := ⟨8, 0, 1, 4613937818241073152, 4613955410427117568, 4582142404871837450, 4582862980812216730, 13785868081444614117, 4562667128334787388, 13796368104017989717, 4572885367550389892, 4607144592507838919, 4607148727826421728, 13818627278259461650, 13818477877234319926, 4595066320961368761, 4595201472337908373, 4595121071748126720, 4595166604444115772⟩
+    indices := ⟨0, 8, none⟩
+  },
+  {
+    dimension := 3
+    pathIndex := 10
+    sourceIndex := 10
+    cell := InvariantTubeRecurrenceChunks.N3.Chunk000.cells[10]
+    row := ⟨9, 0, 0, 4613937818241073152, 4613955410427117568, 4582862980812216730, 4602903999154015437, 13808021950328048417, 4583923360371435534, 13788846812015698118, 4567190598936698716, 4606408498634740671, 4607148572365723895, 13818588726621780198, 13818121231801274116, 4594712138203886288, 4595163595302143018, 4594924082950985917, 4595164864171273003⟩
+    indices := ⟨0, 9, none⟩
+  },
+  {
+    dimension := 3
+    pathIndex := 11
+    sourceIndex := 11
+    cell := InvariantTubeRecurrenceChunks.N3.Chunk000.cells[11]
+    row := ⟨10, 0, 0, 4613937818241073152, 4613955410427117568, 4602903999154015437, 4607295008790701670, 13808739418893222984, 4585360270051274782, 13785235505949238304, 4562580048522117314, 4605728154298591663, 4606424574441960030, 13818179110448511216, 13817748871622013824, 4594338072994016486, 4594761740910177073, 4594731131689514925, 4594965873955410155⟩
+    indices := ⟨0, 10, none⟩
+  },
+  {
+    dimension := 3
+    pathIndex := 12
+    sourceIndex := 12
+    cell := InvariantTubeRecurrenceChunks.N3.Chunk000.cells[12]
+    row := ⟨11, 0, 0, 4613937818241073152, 4613955410427117568, 4607295008790701670, 4609546808604386918, 13810400566754672428, 4587019010699466448, 13785736354520930464, 4563210825023783235, 4605095013898510890, 4605748843163533919, 13817793564544914205, 13817385939552044333, 4593973673799705568, 4594383489595256182, 4594542557711396921, 4594773090490456857⟩
+    indices := ⟨0, 11, none⟩
+  },
+  {
+    dimension := 3
+    pathIndex := 13
+    sourceIndex := 13
+    cell := InvariantTubeRecurrenceChunks.N3.Chunk000.cells[13]
+    row := ⟨12, 0, 1, 4613937818241073152, 4613955410427117568, 4609546808604386918, 4610672708511229542, 13799422793366761515, 4576033123270880995, 13776240578901911404, 4553398835583192740, 4604799904570355886, 4605118340060870286, 13817423322095674903, 13817213194729978900, 4593798684728281772, 4594019685013203259, 4594450661674456522, 4594584971924065489⟩
+    indices := ⟨0, 12, none⟩
+  },
+  {
+    dimension := 3
+    pathIndex := 14
+    sourceIndex := 14
+    cell := InvariantTubeRecurrenceChunks.N3.Chunk000.cells[14]
+    row := ⟨12, 0, 1, 4613937818241073152, 4613955410427117568, 4610672708511229542, 4611742313422730035, 13800215420952559042, 4576795696703962728, 13776715156431607667, 4553795218892614105, 4604511438917884662, 4604820556583749102, 13817244050128053702, 13817038291964860291, 4593580342320882955, 4593843630997687435, 4594359513521940350, 4594492882258414915⟩
+    indices := ⟨0, 12, none⟩
+  },
+  {
+    dimension := 3
+    pathIndex := 15
+    sourceIndex := 15
+    cell := InvariantTubeRecurrenceChunks.N3.Chunk000.cells[15]
+    row := ⟨13, 0, 1, 4613937818241073152, 4613955410427117568, 4611742313422730035, 4612305263376151347, 13800841549700942999, 4577443318583645035, 13776978587941927736, 4554124606702426802, 4604233814645845222, 4604533660250584145, 13817068631263720419, 13816701411018287555, 4593242638034085703, 4593670976193472993, 4594269632139537623, 4594402024144937066⟩
+    indices := ⟨0, 13, none⟩
+  }
+]
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem all_validB : links.all PhysicalTubePayloadLink.validB = true := by
+  norm_num [links, PhysicalTubePayloadLink.validB,
+    PhysicalTubePayloadLink.Valid, PhysicalTubePayloadAttached,
+    ownsDimension, physicalXiLower, physicalXiUpper,
+    physicalInvariantRadius, optionalIndexInt, binary64Rat,
+    binary64Scaled, ScaledDyadic.toRat, max_def, min_def,
+    InvariantTubeRecurrenceChunks.N3.Chunk000.cells]
+
+set_option maxRecDepth 100000 in
+theorem rows_canonical :
+    links.map PhysicalTubePayloadLink.row = [
+      MPFIRowChunks.Chunk000.rows[0], MPFIRowChunks.Chunk000.rows[1], MPFIRowChunks.Chunk000.rows[2], MPFIRowChunks.Chunk000.rows[3], MPFIRowChunks.Chunk000.rows[4], MPFIRowChunks.Chunk000.rows[5], MPFIRowChunks.Chunk000.rows[6], MPFIRowChunks.Chunk000.rows[7], MPFIRowChunks.Chunk000.rows[8], MPFIRowChunks.Chunk000.rows[9], MPFIRowChunks.Chunk000.rows[10], MPFIRowChunks.Chunk000.rows[11], MPFIRowChunks.Chunk000.rows[12], MPFIRowChunks.Chunk000.rows[13], MPFIRowChunks.Chunk000.rows[14], MPFIRowChunks.Chunk000.rows[15]
+    ] := by rfl
+
+set_option maxRecDepth 100000 in
+theorem indices_canonical :
+    links.map PhysicalTubePayloadLink.indices = [
+      MPFISource.EvaluatorMetadata.csvIndices (MPFIEvaluatorChunks.Chunk000.metadata[0]), MPFISource.EvaluatorMetadata.csvIndices (MPFIEvaluatorChunks.Chunk000.metadata[1]), MPFISource.EvaluatorMetadata.csvIndices (MPFIEvaluatorChunks.Chunk000.metadata[2]), MPFISource.EvaluatorMetadata.csvIndices (MPFIEvaluatorChunks.Chunk000.metadata[3]), MPFISource.EvaluatorMetadata.csvIndices (MPFIEvaluatorChunks.Chunk000.metadata[4]), MPFISource.EvaluatorMetadata.csvIndices (MPFIEvaluatorChunks.Chunk000.metadata[5]), MPFISource.EvaluatorMetadata.csvIndices (MPFIEvaluatorChunks.Chunk000.metadata[6]), MPFISource.EvaluatorMetadata.csvIndices (MPFIEvaluatorChunks.Chunk000.metadata[7]), MPFISource.EvaluatorMetadata.csvIndices (MPFIEvaluatorChunks.Chunk000.metadata[8]), MPFISource.EvaluatorMetadata.csvIndices (MPFIEvaluatorChunks.Chunk000.metadata[9]), MPFISource.EvaluatorMetadata.csvIndices (MPFIEvaluatorChunks.Chunk000.metadata[10]), MPFISource.EvaluatorMetadata.csvIndices (MPFIEvaluatorChunks.Chunk000.metadata[11]), MPFISource.EvaluatorMetadata.csvIndices (MPFIEvaluatorChunks.Chunk000.metadata[12]), MPFISource.EvaluatorMetadata.csvIndices (MPFIEvaluatorChunks.Chunk000.metadata[13]), MPFISource.EvaluatorMetadata.csvIndices (MPFIEvaluatorChunks.Chunk000.metadata[14]), MPFISource.EvaluatorMetadata.csvIndices (MPFIEvaluatorChunks.Chunk000.metadata[15])
+    ] := by rfl
+
+theorem count : links.length = 16 := by rfl
+
+end BryantVerification.Generated.PhysicalTubePayloadChunks.N3.Chunk000

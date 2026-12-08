@@ -1,0 +1,100 @@
+{
+  "boundary": {
+    "boundary_cases": 169513,
+    "failures": 0,
+    "operations": 1112928665,
+    "rows": 103016
+  },
+  "checkers": {
+    "audit_fixed_centered_boundaries.py": "2BA5A185478FBC9C2CC4850FC39EA2C029423552C343905D80BAEB0E27EA7A34",
+    "prototype_centered_fixed.py": "1398B2BC4F118D984D337C286F751494193374977B77F1D9D2D9C448CEBDDA49"
+  },
+  "expected_rows": 103016,
+  "inputs": {
+    "atlas_data": {
+      "bytes": 6584232,
+      "path": "external/mpfi_reproducer/results/atlas_data.bin",
+      "sha256": "6C0E3FCF4A072439E3FA8D2E185DF1EE1E770C4366268BAE1A6A69DCBA049FB8"
+    },
+    "csv_gz": {
+      "bytes": 12966744,
+      "path": "external/mpfi_box_certificate.csv.gz",
+      "sha256": "38B568DD8CEEB007883AA24D3A4B9A8F909C85679C8E92C4139D0FF5C62A5F41"
+    }
+  },
+  "precision_bits": 96,
+  "primary": {
+    "boundary_cases": 0,
+    "failures": 0,
+    "operations": 721075916,
+    "rows": 103016
+  },
+  "schema": "bryant-fixed-centered-audit-v1",
+  "segments": [
+    {
+      "boundary_cases": 44362,
+      "failures": 0,
+      "kind": "boundary",
+      "operations": 191333306,
+      "rows": 25754,
+      "start": 0
+    },
+    {
+      "boundary_cases": 33014,
+      "failures": 0,
+      "kind": "boundary",
+      "operations": 274155522,
+      "rows": 25754,
+      "start": 25754
+    },
+    {
+      "boundary_cases": 35096,
+      "failures": 0,
+      "kind": "boundary",
+      "operations": 303966456,
+      "rows": 25754,
+      "start": 51508
+    },
+    {
+      "boundary_cases": 57041,
+      "failures": 0,
+      "kind": "boundary",
+      "operations": 343473381,
+      "rows": 25754,
+      "start": 77262
+    },
+    {
+      "boundary_cases": 0,
+      "failures": 0,
+      "kind": "primary",
+      "operations": 111077002,
+      "rows": 25754,
+      "start": 0
+    },
+    {
+      "boundary_cases": 0,
+      "failures": 0,
+      "kind": "primary",
+      "operations": 215024638,
+      "rows": 25754,
+      "start": 25754
+    },
+    {
+      "boundary_cases": 0,
+      "failures": 0,
+      "kind": "primary",
+      "operations": 223055394,
+      "rows": 25754,
+      "start": 51508
+    },
+    {
+      "boundary_cases": 0,
+      "failures": 0,
+      "kind": "primary",
+      "operations": 171918882,
+      "rows": 25754,
+      "start": 77262
+    }
+  ],
+  "status": "PASS"
+}

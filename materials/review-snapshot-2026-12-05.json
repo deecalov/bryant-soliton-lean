@@ -1,0 +1,110 @@
+{
+  "schema": "bryant-r24-review-archive-verification-v1",
+  "pass": true,
+  "verified_utc": "2026-12-05T00:36:33.386885+00:00",
+  "archive": "bryant-r24-review-2026-12-05.zip",
+  "sha256": "d27d58fa4dc1546579195441e1277de378a0c1b2a159d7352418acdf0934426a",
+  "bytes": 133474697,
+  "manifest_entries": 7302,
+  "archived_files_including_manifest": 7303,
+  "source_manifest_sha256": "679b0d3dd34f721dcc23d5c486a67ada16f6c808be11fba44615de3e46cbefdc",
+  "all_bytes_checked": true,
+  "source_tree_base_commit": "e898c14632eccb4a91405db2a25c8ca8125e1276",
+  "extracted_source_manifest_recomputed": true,
+  "toolchain": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "local_source_closure": {
+    "local_modules": 1557,
+    "sha256_sorted_compact_json": "0a93c173ee102b7168bc9be338b877fca48f2731d3ac449fdbdbacd33c9dd58a",
+    "historical_subsets_verified": {
+      "BryantModelComparison": {
+        "modules": 1554,
+        "source_manifest_sha256": "c7bd44e96fe883df309d39a0c36c9f5ec0de92b9e6b9045a52dba388cb1b0098"
+      },
+      "BryantModelMembership": {
+        "modules": 1556,
+        "source_manifest_sha256": "7a35a41dfea32dc5a7baa3044a9b191b628c39831c1c9284fd99f2af50450014"
+      }
+    },
+    "geometry_dependency_lock_sha256": "8cdf3d9c1f6fa43d224b3d7d6e2c6570843481e28587ca68988d01f8ad8e2efb"
+  },
+  "verification_from_extracted_sources": {
+    "trust": 0,
+    "fresh_local_modules": [
+      "BryantSymmetry.Classification",
+      "BryantModelComparison",
+      "BryantModelMembership",
+      "BryantModelClassification"
+    ],
+    "remaining_local_modules_from_prior_build": 1553,
+    "olean_sha256": {
+      "BryantSymmetry.Classification": "9b33a3aca8e45215fb454a7bfce0461354644f0b9eccf4daa6fb7302d5aa2245",
+      "BryantModelComparison": "94b46d55e57dab041e8bfb16a865168ac8093bd99e8415abec84133f0ffabd46",
+      "BryantModelMembership": "a1ae32b1d3c5f762ddf1944fd985e53287a96bacbe714f33d7e319049b5b1842",
+      "BryantModelClassification": "2f80adb0f0e9b0c130ace1dc52bafe43d1fcd1e23df683785b3e2fe19596b547"
+    }
+  },
+  "leanchecker": {
+    "mode": "target modules replayed against their imports",
+    "exit_code": 0,
+    "modules": [
+      "BryantSymmetry.Classification",
+      "BryantModelComparison",
+      "BryantModelMembership",
+      "BryantModelClassification"
+    ]
+  },
+  "olean_hashes_equal_to_dated_receipt": true,
+  "lake_env_trust": 0,
+  "public_theorem_axioms": {
+    "BryantVerification.Symmetry.steady_noncollapsed_faithful_action": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BryantVerification.Symmetry.steady_noncollapsed_homothetic_bryant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BryantVerification.Symmetry.certifiedBryantModel3_membership": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "neck_theorem_axioms": {
+    "BryantVerification.TensorChart.levelRicciDeviation_eq_zero_of_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BryantVerification.TensorChart.kernel_residual_tendstoUniformlyOn": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "BryantVerification.TensorChart.neckTensorCylinderLimitBefore_of_rigidity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "proof_dependency_walk": {
+    "root": "BryantVerification.Symmetry.certifiedBryantModel3_existence_and_uniqueness",
+    "declarations": 182236,
+    "generated_numerical_modules": 504,
+    "dyadic_tube_witness_reached": true,
+    "full_atlas_rows_sound_module_reached": false
+  },
+  "dated_proof_receipt_sha256": "ea9efa962d4014383143bb4e9c919b7807916e987a7e44ddfb9f99f09c9587fa",
+  "canonical_tree_metadata_check": true,
+  "numeric_scope": {
+    "full_atlas_arithmetic_run_in_this_check": false,
+    "full_csv_parse_in_this_check": false
+  }
+}

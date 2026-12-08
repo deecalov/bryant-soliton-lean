@@ -1,0 +1,30 @@
+{
+  "pass": true,
+  "reader": "external/mpfi_reproducer/code/prepare_mpfi_inputs.py",
+  "raw_inputs": {
+    "smooth_pou_atlas_coefficients.npz": {
+      "sha256": "05d21793016be6e3054c9417b8c7bd64803ba40a9b28c031113d7d9da0cf2023"
+    },
+    "ball_box_certificate.csv.gz": {
+      "sha256": "e2c3e970140ba21de6a4aabb27c8b0671f2e64ef66e49d7294d0af2f386f46c5",
+      "rows": 33963
+    }
+  },
+  "prepared_outputs": {
+    "atlas_data.bin": "6c0e3fcf4a072439e3fa8d2e185df1ee1e770c4366268bae1a6a69dcba049fb8",
+    "seed_boxes_original.bin": "dc5816007ccb7f610ee83141c7de6a35f022073b873e5bb5cdeb6223eed47b91",
+    "seed_boxes_fixed.bin": "b6b9a3a36b140f1f8c1a81249ba93b8298ef6120c8f9c44e2a09552c791ed02a"
+  },
+  "tail_boundary_widening": {
+    "lower_rows_changed": 408,
+    "upper_rows_changed": 408,
+    "old_lower": "0x1.47ae147ae147bp-9",
+    "new_lower": "0x1.47ae147ae147ap-9",
+    "exact_lower": "1/400",
+    "old_upper": "0x1.5555555555553p-4",
+    "new_upper": "0x1.5555555555556p-4",
+    "exact_upper": "1/12"
+  },
+  "trust_note": "Parsing and binary packing are reproduced outside the Lean kernel; the raw frozen-atlas data are still external numerical inputs."
+}
+

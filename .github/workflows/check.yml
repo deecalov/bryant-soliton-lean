@@ -1,0 +1,19 @@
+name: Source and verification records
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check classification inputs against the kernel verification record
+        run: python3 ci/check_classification_sources.py
+      - name: Check source manifest, recorded evidence and tests
+        run: python3 ci/check_metadata.py

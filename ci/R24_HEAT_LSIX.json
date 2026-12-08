@@ -1,0 +1,428 @@
+{
+  "schema": "r24-heat-Lsix-development-v1",
+  "pass": true,
+  "r24_complete": false,
+  "global_approximate_rotations_proved": false,
+  "global_correctors_proved": false,
+  "actual_uniform_quotient_estimate_proved": false,
+  "general_intertwiner_proved": false,
+  "compact_vector_dirichlet_existence_proved": false,
+  "whole_stage_cold_build": false,
+  "new_cold_modules": 16,
+  "byte_matched_parent_modules": 445,
+  "additional_pinned_native_cold_modules": [
+    {
+      "module": "DifferentialGeometry.Geometry.Connection.Laplacian.Scaling",
+      "source_sha256": "bf2f9a885be11db01cf78b0bed1cbec646b12e34aff416999316c9718efe29ec",
+      "olean_sha256": "7fc564c198c6fe4db4e63e992751d5f04598d3908d4f2e571faf5ac18e8dcbc5",
+      "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+    },
+    {
+      "module": "DifferentialGeometry.Geometry.Connection.Laplacian.Musical",
+      "source_sha256": "2c99eb387337c0c84ab40479f3899e3fb9d13d0b59fc1eeb417092a84a8d5972",
+      "olean_sha256": "496777efab338c76af06514282ba752a7f847d1e04c4d737dce6ee64cca6f947",
+      "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+    },
+    {
+      "module": "DifferentialGeometry.Analysis.Parabolic.Euclidean.HeatKernel.Hessian.Hormander",
+      "source_sha256": "19374f6ee4011bdbd37f9ecfdf500980962a960f45fc5581215509d7bd81869a",
+      "olean_sha256": "5eedcad39da6b0ab287f420abde46c489e4ac33789fe66108d51d94152e7b83a",
+      "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+    },
+    {
+      "module": "DifferentialGeometry.Analysis.Parabolic.Euclidean.HeatKernel.Hessian.L2",
+      "source_sha256": "b7f34bc53896bd81e7619f298279f94fd55ccb0cfaab238e618e2a350582bdc5",
+      "olean_sha256": "85cd256baf79d7b816075c9e90ce297796dd2773a5c450eba1073fa96ee71379",
+      "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+    },
+    {
+      "module": "DifferentialGeometry.Analysis.Fourier.LpCompatibility",
+      "source_sha256": "9edb8e60ee81c83200bc6af5fa1e9d34228ce7e083bc3bca2631ef1514499948",
+      "olean_sha256": "2779363eff8e1a27962580765e6ab94adf6b81c7a2c99c690066162861f58cd4",
+      "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+    },
+    {
+      "module": "DifferentialGeometry.Analysis.Parabolic.Euclidean.KochLamm.Potential",
+      "source_sha256": "6c10b63dff56cc53936c642b91d866db5e34223d1d6d4708c0256c05b7c6edf3",
+      "olean_sha256": "f14d4d86da02f5ad5dacf460d75f58dd519c0089ef9fd25926d5cb57ba50a0e6",
+      "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+    },
+    {
+      "module": "DifferentialGeometry.Analysis.Parabolic.Euclidean.HeatKernel.Duhamel.SpatialIntegrationByParts",
+      "source_sha256": "72033651d22f740e1a67ad915992b809437426443587ca3a7214b1b8a868ad31",
+      "olean_sha256": "934569ece477de5c8fb34d0747c3ee029f6e273c023da5513e924e9c74d46d6c",
+      "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+    },
+    {
+      "module": "DifferentialGeometry.Analysis.Parabolic.Euclidean.HeatKernel.Resolvent",
+      "source_sha256": "707edf318563e91449ae897a2b501fc999fe3b0cd95f43c9c18023f928d630e6",
+      "olean_sha256": "fda049602207ec97002232d413eb1492f2068e2bef3cc186835532fb21bb6465",
+      "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+    }
+  ],
+  "native_input_populated_modules": [
+    "DifferentialGeometry.Geometry.Connection.Laplacian.Scaling",
+    "DifferentialGeometry.Geometry.Connection.Laplacian.Musical",
+    "DifferentialGeometry.Analysis.Parabolic.Euclidean.HeatKernel.Hessian.Hormander",
+    "DifferentialGeometry.Analysis.Parabolic.Euclidean.HeatKernel.Hessian.L2",
+    "DifferentialGeometry.Analysis.Fourier.LpCompatibility",
+    "DifferentialGeometry.Analysis.Parabolic.Euclidean.KochLamm.Potential",
+    "DifferentialGeometry.Analysis.Parabolic.Euclidean.HeatKernel.Duhamel.SpatialIntegrationByParts",
+    "DifferentialGeometry.Analysis.Parabolic.Euclidean.HeatKernel.Resolvent"
+  ],
+  "native_input_artifact_count": 8,
+  "native_input_artifacts_unchanged": true,
+  "integrated_modules": 461,
+  "negative_controls": 8,
+  "official_empty_environment_replay": true,
+  "independent_kernel": false,
+  "kernel_roots": 4802,
+  "replayed_declarations": 141541,
+  "axioms": [
+    "Quot.sound",
+    "Classical.choice",
+    "propext"
+  ],
+  "inputs_sha256": "5881cf3f01a98bed75ae0446b674e7882f5672a29346d3ba7d372d2332d504e7",
+  "proof_audit_sha256": "5c8aa57991f88e5f98647022e68c0d3ad8592e8ab355a5d530fed8991bc3cf1a",
+  "checks_sha256": "d1d9bac3f453612192d3b2ad1b816850d5b1a4bd09272f41ad02221341bfca3f",
+  "parent_unchanged": true,
+  "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+  "time_only_reflection_adjoint_identity_proved": true,
+  "adjoint_weak_type_proved": true,
+  "marcinkiewicz_interpolation_for_one_lt_p_lt_two_proved": true,
+  "strong_L6_over_5_proved": true,
+  "adjoint_strong_L6_over_5_proved": true,
+  "parabolic_strong_L6_proved": true,
+  "bounded_operators_on_all_L6_and_L6_over_5_constructed": true,
+  "agreement_on_every_L2_Lp_intersection_source_proved": true,
+  "nearest_adjoint_interpolation_duality_goal_complete": true,
+  "geometric_source_L6_common_chart_adapter_proved": false,
+  "test_heat_operator_identification_proved": false,
+  "constant_SPD_to_identity_heat_Lp_transfer_proved": false,
+  "common_chart_C2_to_all_actual_coefficient_bounds_proved": false,
+  "localization_and_absorption_proved": false,
+  "interior_vector_Wp21_from_C0_proved": false,
+  "normalized_field_compactness_proved": false,
+  "axial_invariance_of_soliton_blowdown_proved": false,
+  "geometric_scale_improvement_proved": false,
+  "user_objective_complete": false,
+  "larger_r24_objective_complete": false,
+  "code_commit": "7ab55c04a27e8ec190a11c8bc136e74b7ec27ff1",
+  "proof_inputs": {
+    "schema": "project-proof-inputs-v1",
+    "sha256": "08075aabc1b2892c600f1b858f35fab5ce9df63aa077bc6faae2017e49f5d792",
+    "files": 5260
+  },
+  "checkpoint_pass": true,
+  "release_pass": false,
+  "status": "actual_time_adjoint_interpolation_duality_and_full_L6_operators_proved_localization_open",
+  "official_proof_audit": "evidence/native/PROOF_AUDIT.json",
+  "fresh_legacy_audit": "evidence/legacy/RECEIPT.json",
+  "baseline_commit": "50b8671f6a1fe1bb6ed8a3ee2021803f962c9956",
+  "branch": "main",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "DifferentialGeometry": "7a48598d35109aa99d1cc678e2724c213cdf4ff3",
+  "new_modules": [
+    {
+      "module": "BryantSymmetry.OrthogonalFourierLp",
+      "path": "src/BryantSymmetry/OrthogonalFourierLp.lean",
+      "origin": "r24-heat-Lsix-20261109",
+      "sha256": "a8f23b3f149de9a485a8ba7cf7bb341911dd3c6b7f6cbfcb3e622bf4f2292157"
+    },
+    {
+      "module": "BryantSymmetry.TimeReflectionLp",
+      "path": "src/BryantSymmetry/TimeReflectionLp.lean",
+      "origin": "r24-heat-Lsix-20261109",
+      "sha256": "fe717e9d0beab1297a5c4a6bb0d6133f25b3d2b53a8727125f6aa06a740b6bb5"
+    },
+    {
+      "module": "BryantSymmetry.HeatHessianAdjoint",
+      "path": "src/BryantSymmetry/HeatHessianAdjoint.lean",
+      "origin": "r24-heat-Lsix-20261109",
+      "sha256": "c2ab0702dd8670a8842433a93fb28b249f476c99290bb166250667e4451b82ec"
+    },
+    {
+      "module": "BryantSymmetry.HeatHessianAdjointWeak",
+      "path": "src/BryantSymmetry/HeatHessianAdjointWeak.lean",
+      "origin": "r24-heat-Lsix-20261109",
+      "sha256": "50c4cbf2a3529c4e26b3958c676290d5e012a44a79b2a9901273bc19d22f211a"
+    },
+    {
+      "module": "BryantSymmetry.LayercakeMoments",
+      "path": "src/BryantSymmetry/LayercakeMoments.lean",
+      "origin": "r24-heat-Lsix-20261109",
+      "sha256": "c4e4e551141dab64ab896ad307b65af9281b4e19526ca09f8eb12c8a377010fe"
+    },
+    {
+      "module": "BryantSymmetry.MarcinkiewiczTails",
+      "path": "src/BryantSymmetry/MarcinkiewiczTails.lean",
+      "origin": "r24-heat-Lsix-20261109",
+      "sha256": "2830af7a642642d154ad37bb62a09d8938036ffa2d7fd8ea73014be1130e2753"
+    },
+    {
+      "module": "BryantSymmetry.WeakStrongMoment",
+      "path": "src/BryantSymmetry/WeakStrongMoment.lean",
+      "origin": "r24-heat-Lsix-20261109",
+      "sha256": "b05fa4bb61b0406e0f06b3e39a61253e750340b20b9b2c7b73c99ea7e2bd26fe"
+    },
+    {
+      "module": "BryantSymmetry.WeakStrongDistribution",
+      "path": "src/BryantSymmetry/WeakStrongDistribution.lean",
+      "origin": "r24-heat-Lsix-20261109",
+      "sha256": "c083cec1b17be877671fe2f8c71c5b8f49264e1a446470965bc16fd51b2937bf"
+    },
+    {
+      "module": "BryantSymmetry.MarcinkiewiczInterpolation",
+      "path": "src/BryantSymmetry/MarcinkiewiczInterpolation.lean",
+      "origin": "r24-heat-Lsix-20261109",
+      "sha256": "af2700a9cb6496e5c2e587e962c227089dd976bfe99b3073f7c9efa13162b314"
+    },
+    {
+      "module": "BryantSymmetry.HeatHessianInterpolation",
+      "path": "src/BryantSymmetry/HeatHessianInterpolation.lean",
+      "origin": "r24-heat-Lsix-20261109",
+      "sha256": "651f14d06e40c6db8a9e077765076078c16a705c953e83976b6abc1277e83a46"
+    },
+    {
+      "module": "BryantSymmetry.SixDualTest",
+      "path": "src/BryantSymmetry/SixDualTest.lean",
+      "origin": "r24-heat-Lsix-20261109",
+      "sha256": "7325b4bd1dfb98c3dbd68c30a2d27296d5e5e898a6d2bc0544da12e8799ab456"
+    },
+    {
+      "module": "BryantSymmetry.LsixDuality",
+      "path": "src/BryantSymmetry/LsixDuality.lean",
+      "origin": "r24-heat-Lsix-20261109",
+      "sha256": "bdc6f8b15858457f2eb6e4ba276610989e2a9cc546a2eb47c315aa51ed4d1e71"
+    },
+    {
+      "module": "BryantSymmetry.HeatHessianLsix",
+      "path": "src/BryantSymmetry/HeatHessianLsix.lean",
+      "origin": "r24-heat-Lsix-20261109",
+      "sha256": "48274a1f786971e352259f203e5d5d822f480e9e586724243e6b640630976220"
+    },
+    {
+      "module": "BryantSymmetry.LpLtwoDomain",
+      "path": "src/BryantSymmetry/LpLtwoDomain.lean",
+      "origin": "r24-heat-Lsix-20261109",
+      "sha256": "51bea808d54fb1df8d74b32de9ff6e7180585edf768eaaeaa037df61465bbc50"
+    },
+    {
+      "module": "BryantSymmetry.LpLtwoExtension",
+      "path": "src/BryantSymmetry/LpLtwoExtension.lean",
+      "origin": "r24-heat-Lsix-20261109",
+      "sha256": "8f51349500ca39fa03a0788568a2e45a298a6156ad1a09509d20036eda3359d8"
+    },
+    {
+      "module": "BryantSymmetry.HeatHessianLpOperators",
+      "path": "src/BryantSymmetry/HeatHessianLpOperators.lean",
+      "origin": "r24-heat-Lsix-20261109",
+      "sha256": "87fee2f5a46c55b9b5bc5d011b24479426e2a0045bb42b533b3630be48e380ca"
+    }
+  ],
+  "public_declarations_by_kind": {
+    "theorem": 54,
+    "def": 11,
+    "abbrev": 1
+  },
+  "additional_axioms_or_changes_to_soliton_input": false,
+  "open_obligations": [
+    "Identify T((dt-Delta)phi) with D2phi, transfer constant SPD matrices, localize and absorb.",
+    "Build the actual geometric common-space-time-chart source L6 adapter, derive interior W6(2,1), actual field compactness, axial limit invariance and geometric scale improvement.",
+    "Compact Dirichlet existence, global correctors, approximate rotations, tensor rigidity and the original classification."
+  ],
+  "primary_verification": {
+    "schema": "r24-heat-Lsix-checkpoint-v1",
+    "pass": true,
+    "r24_complete": false,
+    "global_approximate_rotations_proved": false,
+    "global_correctors_proved": false,
+    "actual_uniform_quotient_estimate_proved": false,
+    "general_intertwiner_proved": false,
+    "compact_vector_dirichlet_existence_proved": false,
+    "whole_stage_cold_build": false,
+    "new_cold_modules": 16,
+    "byte_matched_parent_modules": 445,
+    "additional_pinned_native_cold_modules": [
+      {
+        "module": "DifferentialGeometry.Geometry.Connection.Laplacian.Scaling",
+        "source_sha256": "bf2f9a885be11db01cf78b0bed1cbec646b12e34aff416999316c9718efe29ec",
+        "olean_sha256": "7fc564c198c6fe4db4e63e992751d5f04598d3908d4f2e571faf5ac18e8dcbc5",
+        "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+      },
+      {
+        "module": "DifferentialGeometry.Geometry.Connection.Laplacian.Musical",
+        "source_sha256": "2c99eb387337c0c84ab40479f3899e3fb9d13d0b59fc1eeb417092a84a8d5972",
+        "olean_sha256": "496777efab338c76af06514282ba752a7f847d1e04c4d737dce6ee64cca6f947",
+        "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+      },
+      {
+        "module": "DifferentialGeometry.Analysis.Parabolic.Euclidean.HeatKernel.Hessian.Hormander",
+        "source_sha256": "19374f6ee4011bdbd37f9ecfdf500980962a960f45fc5581215509d7bd81869a",
+        "olean_sha256": "5eedcad39da6b0ab287f420abde46c489e4ac33789fe66108d51d94152e7b83a",
+        "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+      },
+      {
+        "module": "DifferentialGeometry.Analysis.Parabolic.Euclidean.HeatKernel.Hessian.L2",
+        "source_sha256": "b7f34bc53896bd81e7619f298279f94fd55ccb0cfaab238e618e2a350582bdc5",
+        "olean_sha256": "85cd256baf79d7b816075c9e90ce297796dd2773a5c450eba1073fa96ee71379",
+        "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+      },
+      {
+        "module": "DifferentialGeometry.Analysis.Fourier.LpCompatibility",
+        "source_sha256": "9edb8e60ee81c83200bc6af5fa1e9d34228ce7e083bc3bca2631ef1514499948",
+        "olean_sha256": "2779363eff8e1a27962580765e6ab94adf6b81c7a2c99c690066162861f58cd4",
+        "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+      },
+      {
+        "module": "DifferentialGeometry.Analysis.Parabolic.Euclidean.KochLamm.Potential",
+        "source_sha256": "6c10b63dff56cc53936c642b91d866db5e34223d1d6d4708c0256c05b7c6edf3",
+        "olean_sha256": "f14d4d86da02f5ad5dacf460d75f58dd519c0089ef9fd25926d5cb57ba50a0e6",
+        "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+      },
+      {
+        "module": "DifferentialGeometry.Analysis.Parabolic.Euclidean.HeatKernel.Duhamel.SpatialIntegrationByParts",
+        "source_sha256": "72033651d22f740e1a67ad915992b809437426443587ca3a7214b1b8a868ad31",
+        "olean_sha256": "934569ece477de5c8fb34d0747c3ee029f6e273c023da5513e924e9c74d46d6c",
+        "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+      },
+      {
+        "module": "DifferentialGeometry.Analysis.Parabolic.Euclidean.HeatKernel.Resolvent",
+        "source_sha256": "707edf318563e91449ae897a2b501fc999fe3b0cd95f43c9c18023f928d630e6",
+        "olean_sha256": "fda049602207ec97002232d413eb1492f2068e2bef3cc186835532fb21bb6465",
+        "pin": "7a48598d35109aa99d1cc678e2724c213cdf4ff3"
+      }
+    ],
+    "native_input_populated_modules": [
+      "DifferentialGeometry.Geometry.Connection.Laplacian.Scaling",
+      "DifferentialGeometry.Geometry.Connection.Laplacian.Musical",
+      "DifferentialGeometry.Analysis.Parabolic.Euclidean.HeatKernel.Hessian.Hormander",
+      "DifferentialGeometry.Analysis.Parabolic.Euclidean.HeatKernel.Hessian.L2",
+      "DifferentialGeometry.Analysis.Fourier.LpCompatibility",
+      "DifferentialGeometry.Analysis.Parabolic.Euclidean.KochLamm.Potential",
+      "DifferentialGeometry.Analysis.Parabolic.Euclidean.HeatKernel.Duhamel.SpatialIntegrationByParts",
+      "DifferentialGeometry.Analysis.Parabolic.Euclidean.HeatKernel.Resolvent"
+    ],
+    "native_input_artifact_count": 8,
+    "native_input_artifacts_unchanged": true,
+    "integrated_modules": 461,
+    "negative_controls": 8,
+    "official_empty_environment_replay": true,
+    "independent_kernel": false,
+    "kernel_roots": 4802,
+    "replayed_declarations": 141541,
+    "axioms": [
+      "Quot.sound",
+      "Classical.choice",
+      "propext"
+    ],
+    "inputs_sha256": "5881cf3f01a98bed75ae0446b674e7882f5672a29346d3ba7d372d2332d504e7",
+    "proof_audit_sha256": "5c8aa57991f88e5f98647022e68c0d3ad8592e8ab355a5d530fed8991bc3cf1a",
+    "checks_sha256": "d1d9bac3f453612192d3b2ad1b816850d5b1a4bd09272f41ad02221341bfca3f",
+    "parent_unchanged": true,
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "time_only_reflection_adjoint_identity_proved": true,
+    "adjoint_weak_type_proved": true,
+    "marcinkiewicz_interpolation_for_one_lt_p_lt_two_proved": true,
+    "strong_L6_over_5_proved": true,
+    "adjoint_strong_L6_over_5_proved": true,
+    "parabolic_strong_L6_proved": true,
+    "bounded_operators_on_all_L6_and_L6_over_5_constructed": true,
+    "agreement_on_every_L2_Lp_intersection_source_proved": true,
+    "nearest_adjoint_interpolation_duality_goal_complete": true,
+    "geometric_source_L6_common_chart_adapter_proved": false,
+    "test_heat_operator_identification_proved": false,
+    "constant_SPD_to_identity_heat_Lp_transfer_proved": false,
+    "common_chart_C2_to_all_actual_coefficient_bounds_proved": false,
+    "localization_and_absorption_proved": false,
+    "interior_vector_Wp21_from_C0_proved": false,
+    "normalized_field_compactness_proved": false,
+    "axial_invariance_of_soliton_blowdown_proved": false,
+    "geometric_scale_improvement_proved": false,
+    "user_objective_complete": false,
+    "larger_r24_objective_complete": false,
+    "receipt_sha256": "fd1640c2efce9257825c57a96c6efbb1b8bd5a98c7da3dfc18aff7ee43417ebf",
+    "native_checks_sha256": "305f5354311b13cbd50be026f3a4325f87be180a3d4a4464d10cb2dbd44bb4c7",
+    "replay_milliseconds": 906661,
+    "elapsed_milliseconds": 1298054
+  },
+  "legacy_verification": {
+    "pass": true,
+    "proof_inputs": {
+      "schema": "project-proof-inputs-v1",
+      "sha256": "08075aabc1b2892c600f1b858f35fab5ce9df63aa077bc6faae2017e49f5d792",
+      "files": 5260
+    },
+    "legacy_sources_unchanged": true,
+    "reused_legacy_objects": true,
+    "axiom_claims": 1278,
+    "negative_summary": {
+      "controls": 157,
+      "expect_error": 155,
+      "expect_ok": 2,
+      "pass": 157,
+      "fail": 0,
+      "invalid": 0,
+      "abort": 0,
+      "baselines": 91,
+      "baselines_pass": 91
+    },
+    "runtime": "Lean (version 4.34.0-rc1, x86_64-unknown-linux-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+    "axiom_receipt_sha256": "ed7aa4ce943670d05854724767f0a97c130cf63d69d42c920919602701f4b4eb",
+    "negative_receipt_sha256": "9f9a3be16b84dfba630bf1907df75b44bdd3add72d5eb0d361d3c8caf4994cb4",
+    "snapshot_directory": "[local execution detail omitted]"
+  },
+  "second_host_calculation": {
+    "schema": "r24-heat-Lsix-scalar-model-v1",
+    "pass": true,
+    "fresh_rerun": true,
+    "model_only": true,
+    "sympy": "1.14.0",
+    "scope": "Exact scalar multiplier conjugation, interpolation exponents/constants and dual test algebra; not operator, interpolation, duality or PDE proofs.",
+    "source_sha256": "28db5987c132ae5324cf64e99f5c38bfea9fa0eb84ad25b087a34d46d56e539b",
+    "checks": {
+      "time_reflection_conjugates_symbol": true,
+      "time_reflection_is_involution": true,
+      "zero_spatial_numerator_gives_zero": true,
+      "high_weight_exponent": true,
+      "low_weight_exponent": true,
+      "high_tail_primitive_derivative": true,
+      "low_tail_primitive_derivative": true,
+      "six_fifths_endpoint_constant": true,
+      "weak_complex_constant_substitution": true,
+      "six_fifths_root": true,
+      "holder_conjugacy": true,
+      "dual_test_norm_exponent": true,
+      "dual_pairing_exponent": true,
+      "sixth_root_cancellation": true,
+      "sixth_root_then_sixth_power": true,
+      "full_moment_cutoff_majorant": true
+    },
+    "mutations_rejected": {
+      "unreflected_symbol_is_not_adjoint": true,
+      "lost_factor_two_changes_endpoint": true,
+      "wrong_dual_exponent": true,
+      "halved_Lsix_constant_is_different": true
+    },
+    "seconds": 0.282,
+    "execution_id": "b70c236b-4bed-486f-b98e-30a304357d68",
+    "exit_code": 0,
+    "duration_ms": 2962,
+    "remote_timeout_enforced": true
+  },
+  "production_operations_performed": false,
+  "earlier_acceptance_receipts_relabelled": false,
+  "checkpoint_archive": {
+    "path": ".lake/r24-heat-Lsix-a1/R24_HEAT_LSIX.zip",
+    "sha256": "af395e614d307114e21aa2702e228c6f63cfe1f4e88c0538f2d7df1b60ec5da0",
+    "bytes": 3564097,
+    "files": 837,
+    "full_R24_acceptance": false,
+    "whole_stage_cold_build": false
+  },
+  "finished_utc": "2026-11-09T00:16:58.008550+00:00"
+}

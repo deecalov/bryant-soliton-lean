@@ -1,0 +1,167 @@
+{
+  "schema": "r24-operator-bridges-development-v1",
+  "status": "in_progress",
+  "r24_complete": false,
+  "user_objective_complete": false,
+  "baseline_commit": "02d5b05404d36c6704a86755689103c9ee9cea38",
+  "branch": "main",
+  "proof_inputs": {
+    "schema": "project-proof-inputs-v1",
+    "sha256": "e4213987b015fe3128b3a737e66345fc09e14cb71fca3350b524adc3b2ee664f",
+    "files": 5117
+  },
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "DifferentialGeometry": "7a48598d35109aa99d1cc678e2724c213cdf4ff3",
+  "new_modules": [
+    {
+      "module": "BryantSymmetry.TensorDriftIntrinsic",
+      "result": "Smooth intrinsic curvature action by double metric trace; agreement with native orthonormal components; smooth T, exact agreement with the previous kernel, and T(Ric)=0.",
+      "sha256": "ee628d9532d3bb03d2e3fd2f8a9c1d5ffb4553c65992310926c17948d51d56cd"
+    },
+    {
+      "module": "BryantSymmetry.MetricLieTensor",
+      "result": "Smooth metric Lie tensor, with its genuine Cartan formula proved using Levi-Civita metric compatibility.",
+      "sha256": "db6e71e448057c6bc8e5efd242718237c86f8549a35922fa769c710043f3e544"
+    },
+    {
+      "module": "BryantSymmetry.VectorDriftSmooth",
+      "result": "Smooth P agreeing pointwise with the previous vector drift; second covariant derivatives and rough Laplacian commute with metric lowering.",
+      "sha256": "18634431e2588b20bbe1042dc7a7f308c7ad9123fabe667eae3840e63edb6142"
+    }
+  ],
+  "new_public_definitions": 9,
+  "new_theorems": 20,
+  "requested_results": {
+    "general_intertwiner": {
+      "proved": false,
+      "statement": "gradientRicciSoliton g f 0 -> tensorDriftField g f (metricLieTensor g W) = metricLieTensor g (vectorDriftField g f W)",
+      "missing": "Derive the third-covariant-derivative curvature commutator for symmetrized metric duals and cancel its Ricci terms using the steady equation."
+    },
+    "compact_vector_dirichlet_existence": {
+      "proved": false,
+      "domain": "Omega_r={u<r}, u=F-Fmin+1, r>1",
+      "missing": "Construct weighted H_0^1 sections of TM on the compact regular sublevel, establish coercivity, obtain weak existence, and prove interior and boundary regularity for the actual P and boundary data. Scalar resolvent results alone do not supply this."
+    }
+  },
+  "additional_assumptions_or_axioms_introduced": false,
+  "verification_scope": "Three new modules and the integrated umbrella compiled from fresh operator outputs; 315 source-matched parent modules reused; complete transitive proof closure of all 318 module roots replayed by the official Lean kernel. This is not a whole-stage cold build.",
+  "production_operations_performed": false,
+  "earlier_acceptance_receipts_relabelled": false,
+  "primary_verification": {
+    "schema": "r24-operator-bridges-checkpoint-v1",
+    "pass": true,
+    "r24_complete": false,
+    "general_intertwiner_proved": false,
+    "compact_vector_dirichlet_existence_proved": false,
+    "whole_stage_cold_build": false,
+    "new_cold_modules": 3,
+    "byte_matched_parent_modules": 315,
+    "integrated_modules": 318,
+    "negative_controls": 3,
+    "official_empty_environment_replay": true,
+    "independent_kernel": false,
+    "kernel_roots": 3131,
+    "replayed_declarations": 134008,
+    "axioms": [
+      "Quot.sound",
+      "Classical.choice",
+      "propext"
+    ],
+    "inputs_sha256": "bd4b821f8648e598ca0312400f51801a964e2a7db1be267d63eca30c1834c28f",
+    "proof_audit_sha256": "22acf6d2e9d7ce1dea8134cab9aa6c644d8bec21d52c1195bc86cf0bb3b3f744",
+    "checks_sha256": "26112221bbeca7025ec6570fc338f87bd0228116dec7fd7063258e1d7bbc28d0",
+    "parent_unchanged": true,
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "receipt_sha256": "b106fd3e371510328d9248538ef26612dede02528edf5dae90082c46a7eeace6",
+    "replay_milliseconds": 763924,
+    "elapsed_milliseconds": 1209688
+  },
+  "legacy_verification": {
+    "pass": true,
+    "proof_inputs": {
+      "schema": "project-proof-inputs-v1",
+      "sha256": "e4213987b015fe3128b3a737e66345fc09e14cb71fca3350b524adc3b2ee664f",
+      "files": 5117
+    },
+    "legacy_sources_unchanged": true,
+    "reused_legacy_objects": true,
+    "axiom_claims": 1278,
+    "negative_summary": {
+      "controls": 157,
+      "expect_error": 155,
+      "expect_ok": 2,
+      "pass": 157,
+      "fail": 0,
+      "invalid": 0,
+      "abort": 0,
+      "baselines": 91,
+      "baselines_pass": 91
+    },
+    "runtime": "Lean (version 4.34.0-rc1, x86_64-unknown-linux-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+    "axiom_receipt_sha256": "3d38d090e5b3e3fbe6ab8918964bccdf2d47270fd85f14ca5b62055971374925",
+    "negative_receipt_sha256": "46f9022684b410602ad16bcc98e8e2e1ad6fdaf02a9d372758b924b0a2689ac3"
+  },
+  "second_host_calculation": {
+    "mcp": "gpu2-ssh",
+    "pass": true,
+    "scope": "symbolic coordinate check on one explicit steady metric",
+    "general_lean_theorem_proved": false,
+    "metric": "diag(1/(1+x^2+y^2),1/(1+x^2+y^2),1)",
+    "f": "-log(1+x^2+y^2)",
+    "steady_equation_components_checked": 9,
+    "hamilton_constant": "4",
+    "arbitrary_symbolic_vector_field": true,
+    "symmetric_intertwiner_components": [
+      [
+        0,
+        0,
+        "0"
+      ],
+      [
+        0,
+        1,
+        "0"
+      ],
+      [
+        0,
+        2,
+        "0"
+      ],
+      [
+        1,
+        1,
+        "0"
+      ],
+      [
+        1,
+        2,
+        "0"
+      ],
+      [
+        2,
+        2,
+        "0"
+      ]
+    ],
+    "wrong_curvature_sign_residual_at_origin": "-16",
+    "host": "DESKTOP-9CSTM9U",
+    "python": "3.12.8",
+    "sympy": "1.14.0",
+    "script_sha256": "fa3e51fccc293dfc880424a433cb22f01081d946ac18e9a0dfbc7b0b41849eca",
+    "seconds": 58.828
+  },
+  "infrastructure_tests": {
+    "host": "Windows",
+    "pass": true,
+    "tests": 32
+  },
+  "checkpoint_archive": {
+    "path": ".lake/r24-operators/R24_OPERATOR_BRIDGES_TWO_HOSTS_CHECKPOINT.zip",
+    "sha256": "4429f14a0d76b9810b09edba332896f9baf44926e568a8b1ba835223b15311b3",
+    "bytes": 2754883,
+    "full_R24_acceptance": false
+  },
+  "finished_utc": "2026-11-05 09:01:28 UTC"
+}

@@ -1,0 +1,108 @@
+{
+  "receipt_version": 1,
+  "generator": "scripts/summarize_gate_log.py",
+  "label": "gate-2026-09-04",
+  "gate": {
+    "script": "run_verification.ps1",
+    "exit_code": 0,
+    "elapsed_ms": 4713104,
+    "elapsed_minutes": 78.6,
+    "started_local": "2026-09-04T02:48:23+03:00",
+    "finished_local": "2026-09-04T04:06:57+03:00",
+    "final_line_present": true,
+    "pass": true
+  },
+  "host": {
+    "name": "WIN-8II6M6CAPIS",
+    "platform": "Windows-2022Server-10.0.26100-SP0"
+  },
+  "toolchain": [
+    "Lean (version 4.34.0-rc1, x86_64-w64-windows-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+    "Lake version 5.0.0-src+3447a66 (Lean version 4.34.0-rc1)"
+  ],
+  "source_manifest_sha256_at_gate": "fe53fd030b0a12c5033d3c8f14a19b1d4ff01ada670c997724ac71a3b9d6be2b",
+  "log": {
+    "path": "[local execution detail omitted]",
+    "bytes": 11065268,
+    "lines": 73311,
+    "sha256": "684fd74fc049e8402067a2ef488946fe31c6e80c83acb2289d2b31db3b5c3c32"
+  },
+  "sections": [
+    {
+      "line": 1,
+      "title": "Toolchain"
+    },
+    {
+      "line": 4,
+      "title": "External MPFI provenance audit"
+    },
+    {
+      "line": 196,
+      "title": "Fresh MPFI execution receipt"
+    },
+    {
+      "line": 200,
+      "title": "Kernel-reduced concrete MPFI chunks"
+    },
+    {
+      "line": 5481,
+      "title": "Dyadic scalar witness and hjump certificate families"
+    },
+    {
+      "line": 40577,
+      "title": "Fixed centered boundary-domain compatibility"
+    },
+    {
+      "line": 51728,
+      "title": "Physical row payload for positive invariant tube"
+    },
+    {
+      "line": 51814,
+      "title": "Bounded shared-SSA centered replay gate"
+    },
+    {
+      "line": 51915,
+      "title": "Shared-SSA production replay shard"
+    },
+    {
+      "line": 51940,
+      "title": "Lean/Mathlib kernel build"
+    },
+    {
+      "line": 72721,
+      "title": "Kernel axiom audit"
+    },
+    {
+      "line": 73252,
+      "title": "Interpreted smoke test"
+    }
+  ],
+  "pass_lines": 28,
+  "warning_lines": 17552,
+  "error_lines": 0,
+  "axioms": {
+    "allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "check_files": [
+      "KERNEL_AXIOMS_CHECK.lean",
+      "SELECTOR_GEOMETRY_AXIOMS_CHECK.lean",
+      "CENTERED_BOUNDARY_COMPATIBILITY_AXIOMS_CHECK.lean",
+      "MPFISharedSSAMassPrimaryChunk000Axioms.lean",
+      "MPFISharedSSACoefficientReusePair008009Axioms.lean"
+    ],
+    "declared_in_check_files": 318,
+    "reported": 318,
+    "sets": {
+      "propext, Classical.choice, Quot.sound": 287,
+      "propext": 19,
+      "(none)": 4,
+      "propext, Quot.sound": 8
+    },
+    "outside_allowlist": [],
+    "declared_but_not_reported": []
+  },
+  "note": "[local execution detail omitted]"
+}

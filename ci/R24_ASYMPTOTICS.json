@@ -1,0 +1,202 @@
+{
+  "schema": "r24-potential-asymptotics-development-v1",
+  "status": "in_progress",
+  "checkpoint_pass": true,
+  "release_pass": false,
+  "r24_complete": false,
+  "user_objective_complete": false,
+  "baseline_commit": "cd1592ac21e774e216b49d89dd1b8c36232c6123",
+  "branch": "main",
+  "proof_inputs": {
+    "schema": "project-proof-inputs-v1",
+    "sha256": "f7b6551c3afce0849a6815d868add318f2301910df5907a192433c64b63117b9",
+    "files": 5124
+  },
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "DifferentialGeometry": "7a48598d35109aa99d1cc678e2724c213cdf4ff3",
+  "norm_conventions": {
+    "potential": "F=-f; u=F-Fmin+1>=1; X=grad_g F; R+|X|_g^2=C>0",
+    "derivatives": "Actual metric covariant derivatives, including genuine mixed jets of the unscaled soliton Ricci flow at t=0.",
+    "three_dimensional_model": "Isometric change of model for the original metric, not a model-soliton certificate.",
+    "scaled_finite_norm": "sum_{j=0}^k u^(j/2) sup_{u/2<=u(x)<=2u} |nabla^j A|_g",
+    "neck_error": "Squared reference-cylinder metric norm; epsilon has no proved polynomial rate in u."
+  },
+  "new_modules": [
+    {
+      "module": "BryantSymmetry.FlowComparison",
+      "path": "src/BryantSymmetry/FlowComparison.lean",
+      "origin": "r24-asymptotics-20261105",
+      "sha256": "60dd0beb9307034b3770a170bd63487e8cf67f7ec6ca0ac39f99ac2f90a5c453",
+      "result": "Proper exhaustion/inward-flow maximum principle and reciprocal scalar barriers."
+    },
+    {
+      "module": "BryantSymmetry.ScalarPotentialComparison",
+      "path": "src/BryantSymmetry/ScalarPotentialComparison.lean",
+      "origin": "r24-asymptotics-20261105",
+      "sha256": "2eadd706f5edd68c29da2eb63e771d6779bfe525f7736e5fb4be041b1a3aafd8",
+      "result": "Actual strong-neck scalar time lower bound and a/u <= R <= b/u."
+    },
+    {
+      "module": "BryantSymmetry.CurvaturePotentialBounds",
+      "path": "src/BryantSymmetry/CurvaturePotentialBounds.lean",
+      "origin": "r24-asymptotics-20261105",
+      "sha256": "9983a019b7c76cee32c5315dfb7a2b77bbb9fe9173fe4946b34df913c5d9ad30",
+      "result": "Actual mixed curvature jets <= K_ab u^(-1-a/2-b); one constant for any fixed finite order."
+    },
+    {
+      "module": "BryantSymmetry.PotentialDifferentialBounds",
+      "path": "src/BryantSymmetry/PotentialDifferentialBounds.lean",
+      "origin": "r24-asymptotics-20261105",
+      "sha256": "6631269da90e6bd877887e29986a9d2bcc007374d2221591f5a94d121961f15a",
+      "result": "|dR|_g=O(u^(-3/2)), ||grad F|^2-C|=O(u^(-1)), 0<=Hess F<=B/(2u)g."
+    },
+    {
+      "module": "BryantSymmetry.LevelPotentialBounds",
+      "path": "src/BryantSymmetry/LevelPotentialBounds.lean",
+      "origin": "r24-asymptotics-20261105",
+      "sha256": "4d9d014d98308fdfd7be3659ce2ec288ad546c9c1516fc18e69f45e2ee25236c",
+      "result": "|K_level-R/2|=O(u^(-2)) and |2K_level/R-1|=O(u^(-1)) on every high level."
+    },
+    {
+      "module": "BryantSymmetry.NeckPotentialBounds",
+      "path": "src/BryantSymmetry/NeckPotentialBounds.lean",
+      "origin": "r24-asymptotics-20261105",
+      "sha256": "84006df8e0a95301b36b8316f39e83ab87520fd3790ec74dc3719a76912c0634",
+      "result": "Squared norm of normalized gradient error <= B/u(p)+5186 epsilon in actual epsilon-necks."
+    },
+    {
+      "module": "BryantSymmetry.TangentialRicciPotentialBounds",
+      "path": "src/BryantSymmetry/TangentialRicciPotentialBounds.lean",
+      "origin": "r24-asymptotics-20261105",
+      "sha256": "995a7b1aa332925c3784e9bc92d0c6e4325729dbdca26436eb0095d863bc9c40",
+      "result": "0<=R/2-Ric(v,v)<=K/u^2 for an orthonormal pair v,w perpendicular to grad F."
+    }
+  ],
+  "new_theorems": 15,
+  "new_public_abbreviations": 1,
+  "additional_assumptions_or_axioms_introduced": false,
+  "open_obligations": [
+    "Construct one coherent smooth marking of entire high levels along X/|X|^2.",
+    "Prove a sufficient finite norm package for gamma_u=(C/(2u))*Phi_u^*g_level, rather than assume global C-infinity convergence.",
+    "Construct three actual globally coherent approximate rotations on the original end and prove their tangency and frame nondegeneracy.",
+    "Prove their Lie defect, third-derivative and P-residual estimates; these are not consequences of the scalar bounds alone."
+  ],
+  "planned_finite_targets_not_yet_proved": {
+    "marked_metrics": "Uniform C^3 bounds and inverse-metric bounds; ||gamma_u-gamma_infinity||_{C^1}=O(u^(-1/8)) for a round gamma_infinity.",
+    "rotation_jets": "|nabla^j U_a|=O(u^((1-j)/2)), 0<=j<=3, with nondegenerate tangential frame sum.",
+    "lie_defect": "|L_Ua g|=O(u^(-1/8)); |nabla^2 L_Ua g|=O(u^(-1)).",
+    "commutator": "|[U_a,X]|=O(u^(-1)).",
+    "residual": "|P U_a|=O(u^(-9/16)), using finite interpolation and the still-unproved actual gauge identity.",
+    "reference": "https://arxiv.org/pdf/1202.1264, Sections 2-3; this is a proof plan, not a Lean theorem."
+  },
+  "primary_verification": {
+    "schema": "r24-potential-asymptotics-checkpoint-v1",
+    "pass": true,
+    "r24_complete": false,
+    "global_approximate_rotations_proved": false,
+    "asymptotics_objective_complete": false,
+    "general_intertwiner_proved": false,
+    "compact_vector_dirichlet_existence_proved": false,
+    "whole_stage_cold_build": false,
+    "new_cold_modules": 7,
+    "byte_matched_parent_modules": 318,
+    "integrated_modules": 325,
+    "negative_controls": 3,
+    "official_empty_environment_replay": true,
+    "independent_kernel": false,
+    "kernel_roots": 3184,
+    "replayed_declarations": 134162,
+    "axioms": [
+      "Quot.sound",
+      "Classical.choice",
+      "propext"
+    ],
+    "inputs_sha256": "ac8c87ca3e53c60407b06f8ed9b48787e209ef4325e06b5fd266882c6ad6cf56",
+    "proof_audit_sha256": "6d3288d707f03197961b0246903d9c51553408134749fda12d21d1c16e1ed739",
+    "checks_sha256": "f55c55aa4c277f41fb1ff2df4c716ccdefaf608897f1f99e4d7ef28fde8531f2",
+    "parent_unchanged": true,
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "receipt_sha256": "f6a8715cb2ce923756a8c4dea06e69ed38ba4501da24637681d1c9ae690897fb",
+    "replay_milliseconds": 751214,
+    "elapsed_milliseconds": 1178676
+  },
+  "legacy_verification": {
+    "pass": true,
+    "proof_inputs": {
+      "schema": "project-proof-inputs-v1",
+      "sha256": "f7b6551c3afce0849a6815d868add318f2301910df5907a192433c64b63117b9",
+      "files": 5124
+    },
+    "legacy_sources_unchanged": true,
+    "reused_legacy_objects": true,
+    "axiom_claims": 1278,
+    "negative_summary": {
+      "controls": 157,
+      "expect_error": 155,
+      "expect_ok": 2,
+      "pass": 157,
+      "fail": 0,
+      "invalid": 0,
+      "abort": 0,
+      "baselines": 91,
+      "baselines_pass": 91
+    },
+    "runtime": "Lean (version 4.34.0-rc1, x86_64-unknown-linux-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+    "axiom_receipt_sha256": "5aa1b67a10e14cfaa07e3f341af1c57beb32c630f9e2898610fe6726426b4a3f",
+    "negative_receipt_sha256": "01532a2bf173804b230234ce90e320c196476b330828abad729333d7d3f56353"
+  },
+  "second_host_calculation": {
+    "scope": "explicit radial comparison metric only, not the actual soliton",
+    "metric": "du^2/q(u)+(2u/C)*g_S2",
+    "gradient": "q(u)*partial_u",
+    "frame_identity": "sum U_a tensor U_a=(2u/C)g_level_inverse",
+    "P_U_coefficient": "(-C + q(u))/(2*u) + Derivative(q(u), u)/(4*u)",
+    "q_C_minus_C_over_u_coefficient": "-C*(2*u - 1)/(4*u**3)",
+    "model_P_U_norm_rate": "O(u^(-3/2))",
+    "rotations": [
+      {
+        "rotation": 0,
+        "lie_zero": true,
+        "vector_equation_residual_zero": true
+      },
+      {
+        "rotation": 1,
+        "lie_zero": true,
+        "vector_equation_residual_zero": true
+      },
+      {
+        "rotation": 2,
+        "lie_zero": true,
+        "vector_equation_residual_zero": true
+      }
+    ],
+    "actual_soliton_roundness_proved": false,
+    "actual_soliton_rotations_proved": false,
+    "mcp": "gpu2-ssh",
+    "host": "DESKTOP-9CSTM9U",
+    "python": "3.12.8",
+    "sympy": "1.14.0",
+    "script_sha256": "964ee688074631f18d6238ace41ecfccbbb538746570babc41753c52953866d6",
+    "seconds": 3.345,
+    "pass": true
+  },
+  "infrastructure_tests": {
+    "host": "Windows",
+    "pass": true,
+    "tests": 32,
+    "subtests": 13
+  },
+  "production_operations_performed": false,
+  "earlier_acceptance_receipts_relabelled": false,
+  "checkpoint_archive": {
+    "path": ".lake/r24-asymptotics/R24_POTENTIAL_ESTIMATES_CHECKPOINT.zip",
+    "sha256": "3b0ea63da73f70e0661056aa8a368f2049ce7c95a7c2f7a8d3812dd4793a92d8",
+    "bytes": 3026876,
+    "files": 647,
+    "full_R24_acceptance": false,
+    "whole_stage_cold_build": false
+  },
+  "finished_utc": "2026-11-05T10:22:10.626315+00:00"
+}

@@ -1,0 +1,385 @@
+{
+  "edition": "2026-12-04",
+  "timezone": "Europe/Moscow",
+  "snapshot_utc": "2026-12-04T00:26:41.492346+00:00",
+  "workspace_roots": {
+    "project": ".",
+    "catalog": "materials/differential-geometry-catalog",
+    "previous": "materials/infographic-2026-11-16"
+  },
+  "groups": {
+    "S01": {
+      "title": "Two editions",
+      "entry_page": 1,
+      "files": [
+        "VERIFICATION_STATUS.md",
+        "geometry/README.md",
+        "previous/bryant-proven-results-en.pdf",
+        "previous/FINAL_QA.json"
+      ]
+    },
+    "S02": {
+      "title": "Profile and metric",
+      "entry_page": 2,
+      "files": [
+        "external/INVARIANT_SHADOWING_TUBE_AUDIT.json",
+        "docs/BRYANT_SOLITON_RESULT.md",
+        "docs/POSITIVE_CURVATURE.md",
+        "docs/DIRECT_SOLITON_UNIQUENESS_R14.md",
+        "geometry/src/BryantEternalFlow/Ordinary.lean"
+      ]
+    },
+    "S03": {
+      "title": "Hypotheses and limit",
+      "entry_page": 3,
+      "files": [
+        "geometry/src/BryantSymmetry/Defs.lean",
+        "geometry/src/BryantSymmetry/PotentialGeometry.lean",
+        "geometry/src/BryantSymmetry/CylindricalLimits.lean",
+        "geometry/src/BryantSymmetry/CylindricalAsymptotics.lean",
+        "geometry/src/BryantSymmetry/SpatialLimits.lean",
+        "geometry/src/BryantSymmetry/ScalarPotentialComparison.lean"
+      ]
+    },
+    "S04": {
+      "title": "Group action and radial coordinates",
+      "entry_page": 5,
+      "files": [
+        "geometry/src/BryantSymmetry/Classification.lean",
+        "geometry/src/BryantSymmetry/DirectClassification.lean",
+        "geometry/src/BryantSymmetry/Goal.lean",
+        "geometry/src/BryantSymmetry/TensorSchrodingerSolvability.lean",
+        "geometry/src/BryantSymmetry/ConformalKillingFromSchrodinger.lean"
+      ]
+    },
+    "S05": {
+      "title": "Comparison with the model",
+      "entry_page": 6,
+      "files": [
+        "geometry/model/BryantModelComparison.lean",
+        "BryantVerification/GeometricSolitonHomothety.lean",
+        "geometry/provenance/R24_CLASSIFICATION_20261203.json"
+      ]
+    },
+    "S06": {
+      "title": "Tensor normalization",
+      "entry_page": 7,
+      "files": [
+        "geometry/src/BryantSymmetry/KernelRigidityConsequences.lean",
+        "geometry/src/BryantSymmetry/NeckBoundBefore.lean"
+      ]
+    },
+    "S07": {
+      "title": "Joint R12 and R24 import",
+      "entry_page": 8,
+      "files": [
+        "geometry/ci/R24Poincare.lean",
+        "geometry/provenance/R24_CLASSIFICATION_20261203.json",
+        "catalog/CLASSIFICATION_RECEIPT.json",
+        "catalog/modules.csv"
+      ]
+    },
+    "S08": {
+      "title": "Coefficients and six bounds",
+      "entry_page": 9,
+      "files": [
+        "BryantVerification/MPFIExactExprReplay.lean",
+        "BryantVerification/MPFIFrozenAtlasWords.lean",
+        "BryantVerification/Generated/MPFIAtlasPayload.lean",
+        "external/FROZEN_ATLAS_CHECKS_20261203.json"
+      ]
+    },
+    "S09": {
+      "title": "Rectangle coverage",
+      "entry_page": 10,
+      "files": [
+        "external/FROZEN_ATLAS_CHECKS_20261203.json",
+        "external/fixed_centered_audit_p96.json",
+        "BryantVerification/MPFIFrozenRowsSound.lean"
+      ]
+    },
+    "S10": {
+      "title": "Original CSV text",
+      "entry_page": 11,
+      "files": [
+        "external/mpfi_box_certificate.csv.gz",
+        "BryantVerification/MPFISourceCorrespondence.lean",
+        "BryantVerification/Generated/MPFISourceChunks.lean",
+        "BryantVerification/Generated/SelectedPhysicalSourceFamily.lean",
+        "external/FROZEN_ATLAS_CHECKS_20261203.json"
+      ]
+    },
+    "S11": {
+      "title": "Proof checks",
+      "entry_page": 12,
+      "files": [
+        "geometry/provenance/R24_CLASSIFICATION_20261203.json",
+        "geometry/provenance/R24_CLASSIFICATION_PROOF_20261203.json.gz",
+        "external/AXIOM_AUDIT.json",
+        "external/NEGATIVE_CONTROLS_RECEIPT.json"
+      ]
+    },
+    "S12": {
+      "title": "Reproducing the atlas",
+      "entry_page": 13,
+      "files": [
+        "scripts/build_frozen_rows.py",
+        "docs/CONCRETE_ROWS_SOUND_ROADMAP.md",
+        "external/FROZEN_ATLAS_CHECKS_20261203.json"
+      ]
+    }
+  },
+  "sha256": {
+    "BryantVerification/Generated/MPFIAtlasPayload.lean": "b2b2f9de78e73d0f9df8d5d4dfc7d37118bc554883c6955a4735b613324c8db0",
+    "BryantVerification/Generated/MPFISourceChunks.lean": "f7a97d831b7c85dee21aedb72be4b5cad7c90f1cde14c790fe8468a025f03daf",
+    "BryantVerification/Generated/SelectedPhysicalSourceFamily.lean": "f8594150164b58b35500bf120415b5fe29cb5eb863903057dc9c9f9c27f40c8b",
+    "BryantVerification/GeometricSolitonHomothety.lean": "ef08f172e455deafae2cfd1a000f3152c3e5296e5c85cd7cabb30dc7cb829011",
+    "BryantVerification/MPFIExactExprReplay.lean": "4e507f50efc0d23da64f328b0422bc253fdebd1e1e3d974365feee732206a49b",
+    "BryantVerification/MPFIFrozenAtlasWords.lean": "150bb0520f4707130914de08a6dbeb09847d32efe958e2aefa66d243ea30f1d5",
+    "BryantVerification/MPFIFrozenRowsSound.lean": "de3767cbf7d9b3655e9579308c1c9ef651b4c5441b71ab394cd9212572f52fe5",
+    "BryantVerification/MPFISourceCorrespondence.lean": "a1c5ac8f7fb0788aac30e3437faaadd2a83960af78debeb261bf4dee530825ce",
+    "VERIFICATION_STATUS.md": "c5239c4bdb5a5aa7b635a3b040d10ba74d3eb1c7e1277888ac3ca11dbbc84ab9",
+    "catalog/CLASSIFICATION_RECEIPT.json": "bcb2932b0a8395fc74743ad3c68e387acabf715afac612603760fe9fb7241143",
+    "catalog/modules.csv": "759b42638b1b474c8ed83d4b7f383eb60bcf2c645792254490c19938e56072fa",
+    "docs/BRYANT_SOLITON_RESULT.md": "20a6128e82b24136172fa0e819315f4efcbc83a7318047b7f30c4c895ea53252",
+    "docs/CONCRETE_ROWS_SOUND_ROADMAP.md": "962690992377d90c71da08ca51ed02785d3ba8a4a815d0d18790700b278fe430",
+    "docs/DIRECT_SOLITON_UNIQUENESS_R14.md": "2f485c548d66c33e772c17128a0370fe21e74bbbf06b998944121ecf6564c754",
+    "docs/POSITIVE_CURVATURE.md": "97c13103da1834d0b6c077159d3b8716ee786b46630b5a657d8ab9a2db191cd5",
+    "external/AXIOM_AUDIT.json": "b093d83580e6baa84a8c075e843aebbbdc21b4f58c81927d14fc75428d47d8b8",
+    "external/FROZEN_ATLAS_CHECKS_20261203.json": "4fadaad5c1f9ad8b3d7b6d1d25513a7014c4d30cf608ca826f969786f06ff220",
+    "external/INVARIANT_SHADOWING_TUBE_AUDIT.json": "075bb57c9da5a1f31fc3836f2ee618847110c11d12a664e7c51a238afc51fb50",
+    "external/NEGATIVE_CONTROLS_RECEIPT.json": "7498ede5ced2a7a99eced2c62efb1e0d3e9061cf4baf1f4d47d51404a4fe3ddc",
+    "external/fixed_centered_audit_p96.json": "ee55cd8191c8ff2dc343c74f9b419c19f956c4acec5fe75a664b96116c3d415f",
+    "external/mpfi_box_certificate.csv.gz": "38b568dd8ceeb007883aa24d3a4b9a8f909c85679c8e92c4139d0ff5c62a5f41",
+    "geometry/README.md": "5deccb52d05affc8c7cab01b65bbc72c785c272da53630d0a18a58ae37e01f88",
+    "geometry/ci/R24Poincare.lean": "bcc365cbee6d92b9716792c4bb5deac9e4df2baa16272e02a67aec76f524a537",
+    "geometry/model/BryantModelComparison.lean": "8b30eb81c6beb43b8450935a68b76288299dbe5558f1e5063856a2d51f8b5cb0",
+    "geometry/provenance/R24_CLASSIFICATION_20261203.json": "58f42eeb335d67f853d1911105b516bbbcb827a703a7978f5b5443a2974a1fa3",
+    "geometry/provenance/R24_CLASSIFICATION_PROOF_20261203.json.gz": "10dde8aa60f43389063e1aa79c819868746470e293ffcf42abf8c0a7fe054127",
+    "geometry/src/BryantEternalFlow/Ordinary.lean": "eeb375756085aca2cb6e078fd55f66cca75a4d46d34ac91a7709fd99bdcaa11c",
+    "geometry/src/BryantSymmetry/Classification.lean": "f8ac885bea676b524491993749b8fb31a69c01925d7301b2063d4f262ba7f454",
+    "geometry/src/BryantSymmetry/ConformalKillingFromSchrodinger.lean": "d104d15e6bdbb690879c5a8f350296d1b714699a72cf44052233069614f7cc15",
+    "geometry/src/BryantSymmetry/CylindricalAsymptotics.lean": "1eef19e4b611924add80b8693fdc653c6595acc783027bcf022be6272cff2eb3",
+    "geometry/src/BryantSymmetry/CylindricalLimits.lean": "7fc379092801ec6c5bd6d4b29f26d7a9d62b9ca22334c7d157e9af5d9b17121f",
+    "geometry/src/BryantSymmetry/Defs.lean": "0a60c7480906047cf7ed6ebab93c07afe2eca48bccbf31092a9a8ccca62fabd4",
+    "geometry/src/BryantSymmetry/DirectClassification.lean": "e740d33edc0db9becdc860a3c40a851950763c65d88b0884c847d054f574b3e4",
+    "geometry/src/BryantSymmetry/Goal.lean": "2393df3f52bfd8aa2a72cfa898eacfc1e7220e02aa2eb30857d61a94f1886544",
+    "geometry/src/BryantSymmetry/KernelRigidityConsequences.lean": "c050e543616168f05dc154a284cbf0ba90c9edc3a3d890fc9b7542b60861fe77",
+    "geometry/src/BryantSymmetry/NeckBoundBefore.lean": "ff7ca141fd3ebf915b448c524ec5a8158a54182db2ca5c192b40badc71012b33",
+    "geometry/src/BryantSymmetry/PotentialGeometry.lean": "ea06d6d739dc5c0b5c1b444b26685e4eca833b992b40217e85708343bd790ad7",
+    "geometry/src/BryantSymmetry/ScalarPotentialComparison.lean": "2eadd706f5edd68c29da2eb63e771d6779bfe525f7736e5fb4be041b1a3aafd8",
+    "geometry/src/BryantSymmetry/SpatialLimits.lean": "d9c98403f81e391c270f75031794791e1e8ab769c213a4e23866f372a3143238",
+    "geometry/src/BryantSymmetry/TensorSchrodingerSolvability.lean": "6d44134b505841301fbcf2bd89ef0ab22f915cef94cbd9646c5f65754836647d",
+    "previous/FINAL_QA.json": "ea3ddbc5dd17a7101cb177078e8a44aff94a42f1280227d03f86464cfb429998",
+    "previous/bryant-proven-results-en.pdf": "45340dc9465d9978e403c1b9164893a75e334b4da3d2ad04d620ab030b9798a5",
+    "scripts/build_frozen_rows.py": "17180fbb2886abd761f47a9f456fee82bdea1d7f91f12061720f4d18e6895722"
+  },
+  "values": {
+    "geometry_roots": 16351,
+    "geometry_replayed": 156569,
+    "geometry_modules": 1045,
+    "model_modules": 1554,
+    "model_references": 181929,
+    "numerical_modules": 504,
+    "upstream": 14197,
+    "retained": 5553,
+    "built": 8644,
+    "slices": 408,
+    "tip": 34,
+    "tail": 50,
+    "per_cell": 24,
+    "coefficients": 822528,
+    "primary": 103016,
+    "boundary": 169513,
+    "rectangles": 272529,
+    "checked_primary": 109,
+    "checked_boundary": 101,
+    "checked": 210,
+    "ops": 1834004581,
+    "selected": 1281,
+    "selected_chunks": 82,
+    "blocks": 202,
+    "bytes": 35124069,
+    "csv_fields": 22,
+    "claims": 1306,
+    "public": 146,
+    "controls": 157,
+    "baselines": 91,
+    "rejects": 155,
+    "accepts": 2,
+    "profile_cells": 532
+  },
+  "kernel_sample_by_chart": [
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      2,
+      106,
+      94
+    ]
+  ],
+  "proof_input_sha256": "ba72240e60533aa0d89a7aa55115f1b8b62f7e803e3963d194a27922444a0bf8",
+  "profile_series": {
+    "file": "external/INVARIANT_SHADOWING_TUBE_AUDIT.json",
+    "dimension": 3,
+    "columns": [
+      "x_lo",
+      "x_hi",
+      "h_lo",
+      "h_hi"
+    ],
+    "x_scale": "log(1+xi)"
+  },
+  "first_csv_prefix": "0,0,0,0,-1,0x1.8p+1,0x1.81p+1,",
+  "kernel_primary_index_ranges": [
+    [
+      0,
+      0
+    ],
+    [
+      27601,
+      27602
+    ],
+    [
+      89240,
+      89241
+    ],
+    [
+      102912,
+      103015
+    ]
+  ],
+  "complete_numerical_lean_run": false,
+  "complete_physical_csv_lean_run": false,
+  "sheet_sources": {
+    "1": [
+      "S01",
+      "S04",
+      "S05"
+    ],
+    "2": [
+      "S02",
+      "S05"
+    ],
+    "3": [
+      "S03",
+      "S04"
+    ],
+    "4": [
+      "S01",
+      "S03",
+      "S04",
+      "S05"
+    ],
+    "5": [
+      "S03",
+      "S04"
+    ],
+    "6": [
+      "S02",
+      "S04",
+      "S05"
+    ],
+    "7": [
+      "S06"
+    ],
+    "8": [
+      "S04",
+      "S07"
+    ],
+    "9": [
+      "S08",
+      "S09"
+    ],
+    "10": [
+      "S08",
+      "S09"
+    ],
+    "11": [
+      "S09",
+      "S10"
+    ],
+    "12": [
+      "S05",
+      "S11"
+    ],
+    "13": [
+      "S05",
+      "S09",
+      "S10",
+      "S12"
+    ],
+    "14": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S12"
+    ]
+  },
+  "original_source_map_sha256": "63568224e2bf1acd41d86729c5f0b98666cc255fef9c79f08b5c1b432686b1f5",
+  "language": "en",
+  "historical_input_sha256": {
+    ".lake/metadata/INTEGRATION_20261203.json": "c6ae8eb7ea03b62db5882bcd162224bb26a24712a47809ad0efb8547bdeba25a",
+    "BryantVerification/Generated/MPFIAtlasPayload.lean": "b2b2f9de78e73d0f9df8d5d4dfc7d37118bc554883c6955a4735b613324c8db0",
+    "BryantVerification/Generated/MPFISourceChunks.lean": "f7a97d831b7c85dee21aedb72be4b5cad7c90f1cde14c790fe8468a025f03daf",
+    "BryantVerification/Generated/SelectedPhysicalSourceFamily.lean": "f8594150164b58b35500bf120415b5fe29cb5eb863903057dc9c9f9c27f40c8b",
+    "BryantVerification/GeometricSolitonHomothety.lean": "ef08f172e455deafae2cfd1a000f3152c3e5296e5c85cd7cabb30dc7cb829011",
+    "BryantVerification/MPFIExactExprReplay.lean": "4e507f50efc0d23da64f328b0422bc253fdebd1e1e3d974365feee732206a49b",
+    "BryantVerification/MPFIFrozenAtlasWords.lean": "150bb0520f4707130914de08a6dbeb09847d32efe958e2aefa66d243ea30f1d5",
+    "BryantVerification/MPFIFrozenRowsSound.lean": "de3767cbf7d9b3655e9579308c1c9ef651b4c5441b71ab394cd9212572f52fe5",
+    "BryantVerification/MPFISourceCorrespondence.lean": "a1c5ac8f7fb0788aac30e3437faaadd2a83960af78debeb261bf4dee530825ce",
+    "VERIFICATION_STATUS_RU.md": "df23691221679801cc4397f9b1ca51e9f38e49c6736cd7f62aae89efa88c037f",
+    "catalog/CLASSIFICATION_RECEIPT.json": "bcb2932b0a8395fc74743ad3c68e387acabf715afac612603760fe9fb7241143",
+    "catalog/modules.csv": "8a4b28c21b7e09191944897e72c5600d07ccb106aee6ee3036385617ba47eb53",
+    "docs/BRYANT_SOLITON_RESULT_RU.md": "ee49de17735474fb3d7e0ddcf1f08c42ac234a09b491879b861717802ba8fb3f",
+    "docs/CONCRETE_ROWS_SOUND_ROADMAP_RU.md": "49616b53777002b384fb6fc7589de04c40f4e4e8d1c878bdfa68410132c65b8a",
+    "docs/DIRECT_SOLITON_UNIQUENESS_R14_RU.md": "2f9d59748d01eea8c5619144eeda879b7a4defed9ea109276ac58bc6f5cb3a70",
+    "docs/POSITIVE_CURVATURE_RU.md": "6355dc7d8dcb9a1f337d779c6be9b399282014741273e4863dcf4648e65ec794",
+    "external/AXIOM_AUDIT.json": "4a6706997b4e1e4056543b917e1e5f7588512d13d0e40545ffb062dd7e83938e",
+    "external/FROZEN_ATLAS_CHECKS_20261203.json": "4fadaad5c1f9ad8b3d7b6d1d25513a7014c4d30cf608ca826f969786f06ff220",
+    "external/INVARIANT_SHADOWING_TUBE_AUDIT.json": "075bb57c9da5a1f31fc3836f2ee618847110c11d12a664e7c51a238afc51fb50",
+    "external/NEGATIVE_CONTROLS_RECEIPT.json": "9c94c2c41ca72f6ab1b6a386ae62b571a83295f9ca7a6ddb6c9a80ef15a19691",
+    "external/fixed_centered_audit_p96.json": "ee55cd8191c8ff2dc343c74f9b419c19f956c4acec5fe75a664b96116c3d415f",
+    "external/mpfi_box_certificate.csv.gz": "38b568dd8ceeb007883aa24d3a4b9a8f909c85679c8e92c4139d0ff5c62a5f41",
+    "geometry/README_RU.md": "18f3fc6c055558b4ce99aa0200883c3eac5a8f3405ed25d203e0ed5ae6ac3f74",
+    "geometry/ci/R24Poincare.lean": "bcc365cbee6d92b9716792c4bb5deac9e4df2baa16272e02a67aec76f524a537",
+    "geometry/model/BryantModelComparison.lean": "8b30eb81c6beb43b8450935a68b76288299dbe5558f1e5063856a2d51f8b5cb0",
+    "geometry/provenance/R24_CLASSIFICATION_20261203.json": "58f42eeb335d67f853d1911105b516bbbcb827a703a7978f5b5443a2974a1fa3",
+    "geometry/provenance/R24_CLASSIFICATION_PROOF_20261203.json.gz": "10dde8aa60f43389063e1aa79c819868746470e293ffcf42abf8c0a7fe054127",
+    "geometry/src/BryantEternalFlow/Ordinary.lean": "eeb375756085aca2cb6e078fd55f66cca75a4d46d34ac91a7709fd99bdcaa11c",
+    "geometry/src/BryantSymmetry/Classification.lean": "f8ac885bea676b524491993749b8fb31a69c01925d7301b2063d4f262ba7f454",
+    "geometry/src/BryantSymmetry/ConformalKillingFromSchrodinger.lean": "d104d15e6bdbb690879c5a8f350296d1b714699a72cf44052233069614f7cc15",
+    "geometry/src/BryantSymmetry/CylindricalAsymptotics.lean": "1eef19e4b611924add80b8693fdc653c6595acc783027bcf022be6272cff2eb3",
+    "geometry/src/BryantSymmetry/CylindricalLimits.lean": "7fc379092801ec6c5bd6d4b29f26d7a9d62b9ca22334c7d157e9af5d9b17121f",
+    "geometry/src/BryantSymmetry/Defs.lean": "0a60c7480906047cf7ed6ebab93c07afe2eca48bccbf31092a9a8ccca62fabd4",
+    "geometry/src/BryantSymmetry/DirectClassification.lean": "e740d33edc0db9becdc860a3c40a851950763c65d88b0884c847d054f574b3e4",
+    "geometry/src/BryantSymmetry/Goal.lean": "2393df3f52bfd8aa2a72cfa898eacfc1e7220e02aa2eb30857d61a94f1886544",
+    "geometry/src/BryantSymmetry/KernelRigidityConsequences.lean": "c050e543616168f05dc154a284cbf0ba90c9edc3a3d890fc9b7542b60861fe77",
+    "geometry/src/BryantSymmetry/NeckBoundBefore.lean": "ff7ca141fd3ebf915b448c524ec5a8158a54182db2ca5c192b40badc71012b33",
+    "geometry/src/BryantSymmetry/PotentialGeometry.lean": "ea06d6d739dc5c0b5c1b444b26685e4eca833b992b40217e85708343bd790ad7",
+    "geometry/src/BryantSymmetry/ScalarPotentialComparison.lean": "2eadd706f5edd68c29da2eb63e771d6779bfe525f7736e5fb4be041b1a3aafd8",
+    "geometry/src/BryantSymmetry/SpatialLimits.lean": "d9c98403f81e391c270f75031794791e1e8ab769c213a4e23866f372a3143238",
+    "geometry/src/BryantSymmetry/TensorSchrodingerSolvability.lean": "6d44134b505841301fbcf2bd89ef0ab22f915cef94cbd9646c5f65754836647d",
+    "previous/FINAL_QA.json": "6291fdee2084113b6fdc63755c64bd44371788fac063e2058648d2b268f204cc",
+    "previous/bryant-proven-results-ru.pdf": "52810732321c1b55d8252a5a95ebbb0902572fccd043e537da67073772feed91",
+    "scripts/build_frozen_rows.py": "17180fbb2886abd761f47a9f456fee82bdea1d7f91f12061720f4d18e6895722"
+  },
+  "source_map_before_translation_sha256": "6663dfce01dbd17ffba9fd234bb0f3b93ef58072ffddd91f50c19ed01cf9d948",
+  "historical_inputs_note": "Hashes under historical_input_sha256 identify the original 4 December inputs. The sha256 table refers to files available in this English edition."
+}

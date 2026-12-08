@@ -1,0 +1,758 @@
+{
+  "controls": [
+    {
+      "name": "original_distance_wrong_factor",
+      "module": "BryantEternalFlow.Completeness",
+      "old": "      edist x y := by",
+      "new": "      2 * edist x y := by",
+      "meaning": "The bundled path distance must equal the actual original distance without rescaling.",
+      "expect": "error"
+    },
+    {
+      "name": "negative_gradient_generator",
+      "module": "BryantEternalFlow.Steady",
+      "old": "theorem steadyPhi_generator (t : ℝ) (x : M) :\n    HasMFDerivAt 𝓘(ℝ, ℝ) I (fun s : ℝ => steadyPhi g f hc hs s x) t\n      ((1 : ℝ →L[ℝ] ℝ).smulRight (gradFun (I := I) g f (steadyPhi g f hc hs t x))) := by\n  have hphi : (fun s : ℝ => steadyPhi g f hc hs s x) =\n      fun s => canonicalFlowMap g f 0 hc hs s x := by\n    funext s\n    exact steadyPhi_apply g f hc hs s x\n  rw [hphi, steadyPhi_apply]\n  unfold canonicalFlowMap\n  exact curveAt_integralCurve _ _ x t\n\n",
+      "new": "theorem steadyPhi_generator (t : ℝ) (x : M) :\n    HasMFDerivAt 𝓘(ℝ, ℝ) I (fun s : ℝ => steadyPhi g f hc hs s x) t\n      ((-1 : ℝ →L[ℝ] ℝ).smulRight (gradFun (I := I) g f (steadyPhi g f hc hs t x))) := by\n  have hphi : (fun s : ℝ => steadyPhi g f hc hs s x) =\n      fun s => canonicalFlowMap g f 0 hc hs s x := by\n    funext s\n    exact steadyPhi_apply g f hc hs s x\n  rw [hphi, steadyPhi_apply]\n  unfold canonicalFlowMap\n  exact curveAt_integralCurve (I := I) _ _ x t\n\n",
+      "meaning": "Negative generator claim, with explicit manifold parameter I on curveAt_integralCurve. A positive prefix baseline compiles first; the wrong-sign proof must fail by type mismatch.",
+      "expect": "error",
+      "truncate_before": "theorem steadyMetric_pullback",
+      "required_error": "Type mismatch"
+    },
+    {
+      "name": "positive_ricci_time_derivative",
+      "module": "BryantEternalFlow.Steady",
+      "old": "((-2 : ℝ) * ricciTensor",
+      "new": "((2 : ℝ) * ricciTensor",
+      "meaning": "The Ricci flow time derivative has the negative sign.",
+      "expect": "error"
+    },
+    {
+      "name": "missing_factor_two",
+      "module": "BryantEternalFlow.Steady",
+      "old": "((-2 : ℝ) * ricciTensor",
+      "new": "((-1 : ℝ) * ricciTensor",
+      "meaning": "The tensor equation uses exactly -2 Ric.",
+      "expect": "error"
+    },
+    {
+      "name": "wrong_initial_metric",
+      "module": "BryantEternalFlow.Steady",
+      "old": "theorem steadyMetric_zero : steadyMetric g f hc hs 0 = g :=",
+      "new": "theorem steadyMetric_zero : steadyMetric g f hc hs 0 = DifferentialGeometry.scaleMetric (I := I) 2 (by norm_num) g :=",
+      "meaning": "The initial metric is the original g, without a hidden scale factor.",
+      "expect": "error"
+    },
+    {
+      "name": "wrong_pullback_time",
+      "module": "BryantEternalFlow.Steady",
+      "old": "DifferentialGeometry.Diffeomorph.pullbackMetric g (steadyPhi g f hc hs t) := by",
+      "new": "DifferentialGeometry.Diffeomorph.pullbackMetric g (steadyPhi g f hc hs (-t)) := by",
+      "meaning": "The metric family is pulled back by the same time flow.",
+      "expect": "error"
+    },
+    {
+      "name": "shrinker_mislabeled_steady",
+      "module": "BryantEternalFlow.Steady",
+      "old": "(hs : gradientRicciSoliton (I := I) g f 0)",
+      "new": "(hs : gradientRicciSoliton (I := I) g f 1)",
+      "meaning": "The generator construction uses the actual steady equation.",
+      "expect": "error",
+      "truncate_before": "\ndef steadyMetric"
+    },
+    {
+      "name": "unproved_intrinsic_completeness",
+      "module": "BryantEternalFlow.Steady",
+      "old": "(hc : RiemannianMetricComplete (I := I) g)",
+      "new": "(hc : True)",
+      "meaning": "Generic construction cannot replace genuine metric completeness by a trivial certificate.",
+      "expect": "error",
+      "truncate_before": "\ndef steadyMetric"
+    },
+    {
+      "name": "shrinker_domain_all_real",
+      "module": "BryantEternalFlow.Steady",
+      "old": "(t : ℝ) : t ∈ canonicalTimeDomain 0 := by",
+      "new": "(t : ℝ) : t ∈ canonicalTimeDomain 1 := by",
+      "meaning": "All real times are admissible specifically for sigma=0.",
+      "expect": "error",
+      "truncate_before": "\nvariable (g :"
+    },
+    {
+      "name": "ordinary_wrong_potential",
+      "module": "BryantEternalFlow.Ordinary",
+      "old": "(smoothMetric (N := N) (M := M)) ⟨f, hsol.smooth⟩) := by",
+      "new": "(smoothMetric (N := N) (M := M)) ⟨fun q => -f q, hsol.smooth.neg⟩) := by",
+      "meaning": "The ordinary bridge uses the same original potential and its sign.",
+      "expect": "error"
+    },
+    {
+      "name": "ordinary_nonstrict_tip_branch",
+      "module": "BryantEternalFlow.Ordinary",
+      "old": "(htip : 0 < tensorEvaluation",
+      "new": "(htip : 0 ≤ tensorEvaluation",
+      "meaning": "The derived normal chart and original R13 adapter retain the positive nonflat tip branch.",
+      "expect": "error"
+    },
+    {
+      "name": "r16_weak_tip",
+      "module": "BryantKappa.Ordinary",
+      "old": "(htip : 0 < tensorEvaluation",
+      "new": "(htip : 0 ≤ tensorEvaluation",
+      "expect": "error"
+    },
+    {
+      "name": "r16_wrong_potential",
+      "module": "BryantKappa.Ordinary",
+      "old": "(M := M)) ⟨f, hsol.smooth⟩,",
+      "new": "(M := M)) ⟨fun q => -f q, hsol.smooth.neg⟩,",
+      "expect": "error"
+    },
+    {
+      "name": "r16_no_patch_shrink",
+      "module": "BryantKappa.FarVolume",
+      "old": "ENNReal.ofReal ((orbitGap c / 100) ^ 3 / 8) * ENNReal.ofReal rho ^ 3 ≤\n      riemannianVolumeMeasure",
+      "new": "ENNReal.ofReal (orbitGap c ^ 3 / 8) * ENNReal.ofReal rho ^ 3 ≤\n      riemannianVolumeMeasure",
+      "expect": "error"
+    },
+    {
+      "name": "r16_wrong_curvature_scale",
+      "module": "BryantKappa.OrbitRadius",
+      "old": "(hcontrol : rho ^ 4 * normSq0S",
+      "new": "(hcontrol : rho ^ 2 * normSq0S",
+      "expect": "error"
+    },
+    {
+      "name": "r16_wrong_volume_power",
+      "module": "BryantKappa.CompactVolume",
+      "old": "ENNReal.ofReal kappa * ENNReal.ofReal rho ^ 3 ≤",
+      "new": "ENNReal.ofReal kappa * ENNReal.ofReal rho ^ 4 ≤",
+      "expect": "error"
+    },
+    {
+      "name": "r16_slope_half",
+      "module": "BryantKappa.Warping",
+      "old": "deriv (warping c) r < 1 := by",
+      "new": "deriv (warping c) r < 1 / 2 := by",
+      "expect": "error"
+    },
+    {
+      "name": "r16_wrong_warping_sign",
+      "module": "BryantKappa.Warping",
+      "old": "deriv (deriv (warping c)) r < 0 ∧",
+      "new": "0 < deriv (deriv (warping c)) r ∧",
+      "expect": "error"
+    },
+    {
+      "name": "r16_wrong_contraction_factor",
+      "module": "BryantKappa.TangentialBound",
+      "old": "1 - deriv (warping c) ‖x‖ ^ 2 ≤\n      Real.sqrt",
+      "new": "2 - deriv (warping c) ‖x‖ ^ 2 ≤\n      Real.sqrt",
+      "expect": "error"
+    },
+    {
+      "name": "r16_negative_kappa",
+      "module": "BryantKappa.Flow",
+      "old": "∃ kappa : ℝ, 0 < kappa ∧ KappaSolution",
+      "new": "∃ kappa : ℝ, kappa < 0 ∧ KappaSolution",
+      "expect": "error"
+    },
+    {
+      "name": "r17_wrong_potential_sign",
+      "module": "BryantSymmetry.Conventions",
+      "old": "⟨fun x => -f x, f.contMDiff.neg⟩",
+      "new": "⟨fun x => f x, f.contMDiff⟩",
+      "expect": "error"
+    },
+    {
+      "name": "r17_wrong_lie_factor",
+      "module": "BryantSymmetry.Conventions",
+      "old": "2 * ricciTensor g x v w := by",
+      "new": "ricciTensor g x v w := by",
+      "expect": "error"
+    },
+    {
+      "name": "r17_nonpositive_kappa",
+      "module": "R17Inputs",
+      "old": "(hk : 0 < kappa)",
+      "new": "(hk : kappa ≤ 0)",
+      "expect": "error"
+    },
+    {
+      "name": "r17_omit_noncollapse",
+      "module": "R17Inputs",
+      "old": "(hcol : StaticNoncollapsed g kappa)",
+      "new": "(hcol : True)",
+      "expect": "error"
+    },
+    {
+      "name": "r17_omit_nonflat",
+      "module": "R17Inputs",
+      "old": "(hnf : ¬ ∀ x : M, metricRm04At g x = 0)",
+      "new": "(hnf : True)",
+      "expect": "error"
+    },
+    {
+      "name": "r17_nonsteady",
+      "module": "R17Inputs",
+      "old": "(hs : gradientRicciSoliton g f 0)",
+      "new": "(hs : gradientRicciSoliton g f 1)",
+      "expect": "error"
+    },
+    {
+      "name": "r18_omit_gram",
+      "module": "R18Inputs",
+      "old": "(hp : 0 < g.inner x v v * g.inner x w w - (g.inner x v w) ^ 2)",
+      "new": "(hp : True)",
+      "expect": "error"
+    },
+    {
+      "name": "r18_nonpositive_kappa",
+      "module": "R18Inputs",
+      "old": "(hk : 0 < kappa)",
+      "new": "(hk : kappa ≤ 0)",
+      "expect": "error"
+    },
+    {
+      "name": "r18_omit_noncollapse",
+      "module": "R18Inputs",
+      "old": "(hcol : StaticNoncollapsed g kappa)",
+      "new": "(hcol : True)",
+      "expect": "error"
+    },
+    {
+      "name": "r18_omit_nonflat",
+      "module": "R18Inputs",
+      "old": "(hnf : ¬ ∀ x : M, metricRm04At g x = 0)",
+      "new": "(hnf : True)",
+      "expect": "error"
+    },
+    {
+      "name": "r18_nonsteady",
+      "module": "R18Inputs",
+      "old": "(hs : gradientRicciSoliton g f 0)",
+      "new": "(hs : gradientRicciSoliton g f 1)",
+      "expect": "error"
+    },
+    {
+      "name": "r18_wrong_sectional_slots",
+      "module": "R18Inputs",
+      "old": "    0 < metricRm04StandardAt g x v w w v :=",
+      "new": "    0 < metricRm04StandardAt g x v w v w :=",
+      "expect": "error"
+    },
+    {
+      "name": "r18_cylinder_branch_without_kappa",
+      "module": "BryantSymmetry.StrictSectional",
+      "old": "  have hP := steady_pointed_model_of_model hdim hconnected hsteady hkappa hnoncollapsed\n    hflat F x",
+      "new": "  have hP : IsAncientKappaSolution kappa (modelPointedFlow F x) := by assumption",
+      "expect": "error"
+    },
+    {
+      "name": "r18_cylinder_same_time",
+      "module": "BryantSymmetry.StrictSectional",
+      "old": "  have h1 := C.metricScalarAt_eq_inv_sub (-C.extinctionTime) (by linarith) x\n  change metricScalarAt (F.solution.base.metric 0) (F.phi (-C.extinctionTime) x) = _ at h0\n  change metricScalarAt (F.solution.base.metric (-C.extinctionTime)) x = _ at h1\n  rw [F.initial] at h0\n  rw [F.metric_pullback, ← Diffeomorph.pullbackMetricCross_eq_pullbackMetric,\n    metricScalar_cross, h0, sub_zero, sub_neg_eq_add, one_div, one_div, inv_inj] at h1\n",
+      "new": "  have h1 := C.metricScalarAt_eq_inv_sub 0 le_rfl x\n  change metricScalarAt (F.solution.base.metric 0) (F.phi (-C.extinctionTime) x) = _ at h0\n  change metricScalarAt (F.solution.base.metric 0) x = _ at h1\n  rw [F.initial] at h0 h1\n",
+      "expect": "error"
+    },
+    {
+      "name": "r18_identify_pi_and_l2_models",
+      "module": "BryantSymmetry.StrictSectional",
+      "old": "  (PiLp.continuousLinearEquiv 2 ℝ (fun _ : Fin 3 => ℝ)).symm",
+      "new": "  ContinuousLinearEquiv.refl ℝ (Model 3)",
+      "expect": "error"
+    },
+    {
+      "name": "r19_omit_nonzero",
+      "module": "R19Inputs",
+      "old": "(x : M) (v : TangentSpace (model 3) x) (hv : v ≠ 0) :\n    0 < ricciTensor",
+      "new": "(x : M) (v : TangentSpace (model 3) x) (hv : True) :\n    0 < ricciTensor",
+      "expect": "error"
+    },
+    {
+      "name": "r19_nonsteady",
+      "module": "R19Inputs",
+      "old": "(hs : gradientRicciSoliton g f 0)\n    (hk : 0 < kappa) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0)\n    (x : M) (v : TangentSpace (model 3) x) (hv : v ≠ 0) :\n    0 < ricciTensor",
+      "new": "(hs : gradientRicciSoliton g f 1)\n    (hk : 0 < kappa) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0)\n    (x : M) (v : TangentSpace (model 3) x) (hv : v ≠ 0) :\n    0 < ricciTensor",
+      "expect": "error"
+    },
+    {
+      "name": "r19_nonpositive_kappa",
+      "module": "R19Inputs",
+      "old": "(hk : 0 < kappa) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0)\n    (x : M) (v : TangentSpace (model 3) x) (hv : v ≠ 0) :\n    0 < ricciTensor",
+      "new": "(hk : kappa ≤ 0) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0)\n    (x : M) (v : TangentSpace (model 3) x) (hv : v ≠ 0) :\n    0 < ricciTensor",
+      "expect": "error"
+    },
+    {
+      "name": "r19_omit_noncollapse",
+      "module": "R19Inputs",
+      "old": "(hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0)\n    (x : M) (v : TangentSpace (model 3) x) (hv : v ≠ 0) :\n    0 < ricciTensor",
+      "new": "(hcol : True)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0)\n    (x : M) (v : TangentSpace (model 3) x) (hv : v ≠ 0) :\n    0 < ricciTensor",
+      "expect": "error"
+    },
+    {
+      "name": "r19_omit_nonflat",
+      "module": "R19Inputs",
+      "old": "(hnf : ¬ ∀ x : M, metricRm04At g x = 0)\n    (x : M) (v : TangentSpace (model 3) x) (hv : v ≠ 0) :\n    0 < ricciTensor",
+      "new": "(hnf : True)\n    (x : M) (v : TangentSpace (model 3) x) (hv : v ≠ 0) :\n    0 < ricciTensor",
+      "expect": "error"
+    },
+    {
+      "name": "r19_wrong_frame_slots",
+      "module": "BryantSymmetry.RicciPositive",
+      "old": "∑ i, metricRm04StandardAt g x (e i) v v (e i) := by",
+      "new": "∑ i, metricRm04StandardAt g x (e i) v (e i) v := by",
+      "expect": "error"
+    },
+    {
+      "name": "r19_omit_perp",
+      "module": "BryantSymmetry.RicciPositive",
+      "old": "(hperp : ∀ i, g.inner x (e i) v = 0) :",
+      "new": "(hperp : True) :",
+      "expect": "error"
+    },
+    {
+      "name": "r19_omit_orthonormal",
+      "module": "BryantSymmetry.RicciPositive",
+      "old": "(hON : ∀ i j, g.inner x (e i) (e j) = if i = j then 1 else 0)",
+      "new": "(hON : ∀ i j : Fin 2, True)",
+      "expect": "error"
+    },
+    {
+      "name": "r19_mixed_ricci_slots",
+      "module": "BryantSymmetry.RicciPositive",
+      "old": "    0 < ricciTensor g x v v := by",
+      "new": "    0 < ricciTensor g x v (-v) := by",
+      "expect": "error"
+    },
+    {
+      "name": "r19_op_omit_nonflat",
+      "module": "R19Inputs",
+      "old": "(hnf : ¬ ∀ x : M, metricRm04At g x = 0)\n    (x : M) :\n    CurvatureOperatorPositiveAt g x :=",
+      "new": "(hnf : True)\n    (x : M) :\n    CurvatureOperatorPositiveAt g x :=",
+      "expect": "error"
+    },
+    {
+      "name": "r19_op_nonsteady",
+      "module": "R19Inputs",
+      "old": "(hs : gradientRicciSoliton g f 0)\n    (hk : 0 < kappa) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0)\n    (x : M) :\n    CurvatureOperatorPositiveAt",
+      "new": "(hs : gradientRicciSoliton g f 1)\n    (hk : 0 < kappa) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0)\n    (x : M) :\n    CurvatureOperatorPositiveAt",
+      "expect": "error"
+    },
+    {
+      "name": "r19_rank_omit_noncollapse",
+      "module": "R19Inputs",
+      "old": "(hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0)\n    (x : M) :\n    metricCurvatureOperatorRankAt",
+      "new": "(hcol : True)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0)\n    (x : M) :\n    metricCurvatureOperatorRankAt",
+      "expect": "error"
+    },
+    {
+      "name": "r19_eigen_nonpositive_kappa",
+      "module": "R19Inputs",
+      "old": "(hk : 0 < kappa) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0)\n    (x : M) :\n    0 < leastCurvatureOperatorEigenvalueAt",
+      "new": "(hk : kappa ≤ 0) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0)\n    (x : M) :\n    0 < leastCurvatureOperatorEigenvalueAt",
+      "expect": "error"
+    },
+    {
+      "name": "r19_rank_two_claim",
+      "module": "BryantSymmetry.CurvatureOperatorPositive",
+      "old": "(model3_tangent_finrank x) = 3 := by",
+      "new": "(model3_tangent_finrank x) = 2 := by",
+      "expect": "error"
+    },
+    {
+      "name": "r19_rank_zero_without_plane",
+      "module": "BryantSymmetry.CurvatureOperatorPositive",
+      "old": "    obtain ⟨a, b, hab⟩ := exists_plane_of_model g x",
+      "new": "    obtain ⟨a, b, hab⟩ : ∃ a b : TangentSpace (model 3) x, True := ⟨0, 0, trivial⟩",
+      "expect": "error"
+    },
+    {
+      "name": "r19_rank_trichotomy_nonsteady",
+      "module": "BryantSymmetry.CurvatureOperatorPositive",
+      "old": "trichotomy_of_nonnegative g f 0",
+      "new": "trichotomy_of_nonnegative g f 1",
+      "expect": "error"
+    },
+    {
+      "name": "r19_eigen_without_nonnegative_cone",
+      "module": "BryantSymmetry.CurvatureOperatorPositive",
+      "old": "    (model3_tangent_finrank x) _ (initial_operator_nonnegative F x) ?_",
+      "new": "    (model3_tangent_finrank x) _ (by assumption) ?_",
+      "expect": "error"
+    },
+    {
+      "name": "r19_plane_degenerate",
+      "module": "BryantSymmetry.CurvatureOperatorPositive",
+      "old": "  refine ⟨e ⟨0, hn⟩, v, ?_⟩",
+      "new": "  refine ⟨v, v, ?_⟩",
+      "expect": "error"
+    },
+    {
+      "name": "r20_sec_nonsteady",
+      "module": "R20Inputs",
+      "old": "(hc : RiemannianMetricComplete g) (hs : gradientRicciSoliton g f 0)\n    (hk : 0 < kappa) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0) :\n    HasPositiveSectionalCurvature g",
+      "new": "(hc : RiemannianMetricComplete g) (hs : gradientRicciSoliton g f 1)\n    (hk : 0 < kappa) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0) :\n    HasPositiveSectionalCurvature g",
+      "expect": "error"
+    },
+    {
+      "name": "r20_diffeo_omit_nonflat",
+      "module": "R20Inputs",
+      "old": "(hnf : ¬ ∀ x : M, metricRm04At g x = 0) :\n    ∃ p : M, ∃ e",
+      "new": "(hnf : True) :\n    ∃ p : M, ∃ e",
+      "expect": "error"
+    },
+    {
+      "name": "r20_diffeo_dimension_two",
+      "module": "R20Inputs",
+      "old": "M ≃ₘ⟮model 3, 𝓡 3⟯ EuclideanSpace ℝ (Fin 3), e p = 0 :=",
+      "new": "M ≃ₘ⟮model 3, 𝓡 2⟯ EuclideanSpace ℝ (Fin 2), e p = 0 :=",
+      "expect": "error"
+    },
+    {
+      "name": "r20_kappa_nonpositive",
+      "module": "R20Inputs",
+      "old": "(hk : 0 < kappa) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0) (p : M) :\n    IsAncientKappaSolution",
+      "new": "(hk : kappa ≤ 0) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0) (p : M) :\n    IsAncientKappaSolution",
+      "expect": "error"
+    },
+    {
+      "name": "r20_limit_omit_noncollapse",
+      "module": "R20Inputs",
+      "old": "(hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0) (p : M) (x : ℕ → M) :=\n  steady_normalized",
+      "new": "(hcol : True)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0) (p : M) (x : ℕ → M) :=\n  steady_normalized",
+      "expect": "error"
+    },
+    {
+      "name": "r20_cylinder_omit_scaled",
+      "module": "R20Inputs",
+      "old": "(hscaled : Tendsto (fun i => Real.sqrt (metricScalarAt g (x i)) *\n      (riemannianEDistOf g p (x i)).toReal) atTop atTop) :=",
+      "new": "(hscaled : True) :=",
+      "expect": "error"
+    },
+    {
+      "name": "r20_cylinder_omit_escape",
+      "module": "R20Inputs",
+      "old": "(hescape : Tendsto (fun i => (riemannianEDistOf g p (x i)).toReal) atTop atTop)",
+      "new": "(hescape : True)",
+      "expect": "error"
+    },
+    {
+      "name": "r20_cylinder_unscaled_distance",
+      "module": "R20Inputs",
+      "old": "(hscaled : Tendsto (fun i => Real.sqrt (metricScalarAt g (x i)) *\n      (riemannianEDistOf g p (x i)).toReal) atTop atTop) :=",
+      "new": "(hscaled : Tendsto (fun i =>\n      (riemannianEDistOf g p (x i)).toReal) atTop atTop) :=",
+      "expect": "error"
+    },
+    {
+      "name": "r20_cylinder_nonsteady",
+      "module": "R20Inputs",
+      "old": "(hc : RiemannianMetricComplete g) (hs : gradientRicciSoliton g f 0)\n    (hk : 0 < kappa) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0) (p : M) (x : ℕ → M)\n    (hescape",
+      "new": "(hc : RiemannianMetricComplete g) (hs : gradientRicciSoliton g f 1)\n    (hk : 0 < kappa) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0) (p : M) (x : ℕ → M)\n    (hescape",
+      "expect": "error"
+    },
+    {
+      "name": "r20_mfderiv_wrong_scale",
+      "module": "BryantSymmetry.ThreeModel",
+      "old": "      r17EuclideanEquiv.symm.toContinuousLinearMap := by\n  change",
+      "new": "      (2 : ℝ) • r17EuclideanEquiv.symm.toContinuousLinearMap := by\n  change",
+      "expect": "error"
+    },
+    {
+      "name": "r20_metric_inner_wrong_slot",
+      "module": "BryantSymmetry.ThreeModel",
+      "old": "g.inner x (r17EuclideanEquiv.symm a) (r17EuclideanEquiv.symm b) := by",
+      "new": "g.inner x (r17EuclideanEquiv.symm a) (r17EuclideanEquiv.symm a) := by",
+      "expect": "error"
+    },
+    {
+      "name": "r20_transfer_nonsteady",
+      "module": "BryantSymmetry.ThreeModel",
+      "old": "gradientRicciSoliton (r17ThreeMetric g) (r17ThreePotential f) 0 :=",
+      "new": "gradientRicciSoliton (r17ThreeMetric g) (r17ThreePotential f) 1 :=",
+      "expect": "error"
+    },
+    {
+      "name": "r20_sec_without_gram",
+      "module": "BryantSymmetry.EuclideanTopology",
+      "old": "steady_sectional_positive h x v w (gram_determinant_pos g x v w hvw)",
+      "new": "steady_sectional_positive h x v w (by positivity)",
+      "expect": "error"
+    },
+    {
+      "name": "r20_soul_without_sectional",
+      "module": "BryantSymmetry.EuclideanTopology",
+      "old": "g hEnorm (steady_hasPositiveSectionalCurvature h) (by simp [Model])",
+      "new": "g hEnorm (by assumption) (by simp [Model])",
+      "expect": "error"
+    },
+    {
+      "name": "r20_soul_without_noncompact",
+      "module": "BryantSymmetry.EuclideanTopology",
+      "old": "let _ : NoncompactSpace M := steady_noncompact h",
+      "new": "let _ : NoncompactSpace M := by assumption",
+      "expect": "error"
+    },
+    {
+      "name": "r20_limit_without_scalar_base",
+      "module": "BryantSymmetry.SpatialLimits",
+      "old": "terminalCurvatureNormalizedFlowSeq_scalar_base F (steadyPointed_klim h p) x hQ",
+      "new": "by assumption",
+      "expect": "error"
+    },
+    {
+      "name": "r20_cylinder_escape_only",
+      "module": "BryantSymmetry.SpatialLimits",
+      "old": "(fun i => steadyPointed_scalar_pos h p (x i)) hesc hsc",
+      "new": "(fun i => steadyPointed_scalar_pos h p (x i)) hesc hesc",
+      "expect": "error"
+    },
+    {
+      "name": "r20_cylinder_without_euclidean",
+      "module": "BryantSymmetry.SpatialLimits",
+      "old": "⟨(r17ThreeEquiv M).trans e⟩",
+      "new": "(by assumption)",
+      "expect": "error"
+    },
+    {
+      "name": "r20_not_rescaled",
+      "module": "BryantSymmetry.SpatialLimits",
+      "old": "scaleMetric ((steadyPointed h p).S.scalar 0 (x i)) (steadyPointed_scalar_pos h p (x i))\n        (r17ThreeMetric g) := by",
+      "new": "scaleMetric 1 one_pos\n        (r17ThreeMetric g) := by",
+      "expect": "error"
+    },
+    {
+      "name": "r20_wrong_basepoint",
+      "module": "BryantSymmetry.SpatialLimits",
+      "old": "((steadyNormalizedSeq h p x).term i).basepoint = x i := rfl",
+      "new": "((steadyNormalizedSeq h p x).term i).basepoint = p := rfl",
+      "expect": "error"
+    },
+    {
+      "name": "r21_scaled_omit_escape",
+      "module": "R21Inputs",
+      "old": "(hescape : Tendsto (fun i => (riemannianEDistOf g p (x i)).toReal) atTop atTop) :\n    Tendsto",
+      "new": "(hescape : True) :\n    Tendsto",
+      "expect": "error"
+    },
+    {
+      "name": "r21_scaled_nonsteady",
+      "module": "R21Inputs",
+      "old": "(hc : RiemannianMetricComplete g) (hs : gradientRicciSoliton g f 0)\n    (hk : 0 < kappa) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0) (p : M) (x : ℕ → M)\n    (hescape",
+      "new": "(hc : RiemannianMetricComplete g) (hs : gradientRicciSoliton g f 1)\n    (hk : 0 < kappa) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0) (p : M) (x : ℕ → M)\n    (hescape",
+      "expect": "error"
+    },
+    {
+      "name": "r21_scaled_omit_noncollapse",
+      "module": "R21Inputs",
+      "old": "(hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0) (p : M) (x : ℕ → M)",
+      "new": "(hcol : True)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0) (p : M) (x : ℕ → M)",
+      "expect": "error"
+    },
+    {
+      "name": "r21_scaled_nonpositive_kappa",
+      "module": "R21Inputs",
+      "old": "(hc : RiemannianMetricComplete g) (hs : gradientRicciSoliton g f 0)\n    (hk : 0 < kappa) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0) (p : M) (x : ℕ → M)\n    (hescape",
+      "new": "(hc : RiemannianMetricComplete g) (hs : gradientRicciSoliton g f 0)\n    (hk : kappa ≤ 0) (hcol : StaticNoncollapsed g kappa)\n    (hnf : ¬ ∀ x : M, metricRm04At g x = 0) (p : M) (x : ℕ → M)\n    (hescape",
+      "expect": "error"
+    },
+    {
+      "name": "r21_scaled_omit_nonflat",
+      "module": "R21Inputs",
+      "old": "(hnf : ¬ ∀ x : M, metricRm04At g x = 0) (p : M) (x : ℕ → M)",
+      "new": "(hnf : True) (p : M) (x : ℕ → M)",
+      "expect": "error"
+    },
+    {
+      "name": "r21_curvature_blowup_claim",
+      "module": "R21Inputs",
+      "old": "    Tendsto (fun i => Real.sqrt (metricScalarAt g (x i)) *\n      (riemannianEDistOf g p (x i)).toReal) atTop atTop :=",
+      "new": "    Tendsto (fun i => Real.sqrt (metricScalarAt g (x i))) atTop atTop :=",
+      "expect": "error"
+    },
+    {
+      "name": "r21_cylinder_omit_escape",
+      "module": "R21Inputs",
+      "old": "(hesc : Tendsto (fun i => (riemannianEDistOf g p (y i)).toReal) atTop atTop)",
+      "new": "(hesc : True)",
+      "expect": "error"
+    },
+    {
+      "name": "r21_without_bishop_gromov",
+      "module": "BryantSymmetry.CylindricalLimits",
+      "old": "normalizedBallVolumeRatio_antitoneOn g hcomplete hRic p hr hs hrs",
+      "new": "by assumption",
+      "expect": "error"
+    },
+    {
+      "name": "r21_ball_not_enlarged",
+      "module": "BryantSymmetry.CylindricalLimits",
+      "old": "  let s := (1 + A) * ρ\n",
+      "new": "  let s := ρ\n",
+      "expect": "error"
+    },
+    {
+      "name": "r21_without_avr_zero",
+      "module": "BryantSymmetry.CylindricalLimits",
+      "old": "  have havr := steadyPointed_avr_eq_zero h p\n",
+      "new": "  have havr : asymptoticVolumeRatio ((steadyPointed h p).S.base.metric 0) p = 0 := by assumption\n",
+      "expect": "error"
+    },
+    {
+      "name": "r21_without_upper_semicontinuity",
+      "module": "BryantSymmetry.CylindricalLimits",
+      "old": "      (hev.mono fun k hk => not_lt.mp hk)\n",
+      "new": "      (by assumption)\n",
+      "expect": "error"
+    },
+    {
+      "name": "r21_scale_wrong_radius",
+      "module": "BryantSymmetry.CylindricalLimits",
+      "old": "      normalizedBallVolumeRatio g y (1 / Real.sqrt c) := by",
+      "new": "      normalizedBallVolumeRatio g y (1 / c) := by",
+      "expect": "error"
+    },
+    {
+      "name": "r21_empty_limit_ball",
+      "module": "BryantSymmetry.CylindricalLimits",
+      "old": "  have hLpos : 0 < riemannianVolumeMeasure (I := 𝓡 3) (M := L0.M) L0.metric\n      (riemannianBallOf L0.metric L0.basepoint 1) := by\n    let _ := riemannianVolumeMeasure_isOpenPosMeasure (I := 𝓡 3) (M := L0.M) L0.metric\n    refine (isOpen_riemannianBallOf L0.metric L0.basepoint 1).measure_pos _ ⟨L0.basepoint, ?_⟩\n    change riemannianEDistOf L0.metric L0.basepoint L0.basepoint < ENNReal.ofReal 1\n    rw [riemannianEDistOf_self]\n    simp\n",
+      "new": "  have hLpos : 0 < riemannianVolumeMeasure (I := 𝓡 3) (M := L0.M) L0.metric\n      (riemannianBallOf L0.metric L0.basepoint 0) := by\n    let _ := riemannianVolumeMeasure_isOpenPosMeasure (I := 𝓡 3) (M := L0.M) L0.metric\n    refine (isOpen_riemannianBallOf L0.metric L0.basepoint 0).measure_pos _ ⟨L0.basepoint, ?_⟩\n    change riemannianEDistOf L0.metric L0.basepoint L0.basepoint < ENNReal.ofReal 0\n    rw [riemannianEDistOf_self]\n    simp\n",
+      "expect": "error",
+      "required_error": "unsolved goals",
+      "required_log_fragment": "⊢ False",
+      "meaning": "A ball of radius zero cannot contain its centre; the explicitly typed positivity proof must fail mathematically."
+    },
+    {
+      "name": "r21_radius_without_bound",
+      "module": "BryantSymmetry.CylindricalLimits",
+      "old": "    have hdA : d ≤ A * (1 / Real.sqrt R) := by",
+      "new": "    have hdA : d ≤ 1 / Real.sqrt R := by",
+      "expect": "error"
+    },
+    {
+      "name": "r22_negative_hessian",
+      "module": "BryantSymmetry.PotentialBasics",
+      "old": "    0 < hessFun g (paperPotential f) x v v := by",
+      "new": "    hessFun g (paperPotential f) x v v < 0 := by"
+    },
+    {
+      "name": "r22_negative_gradient_bound",
+      "module": "BryantSymmetry.PotentialBasics",
+      "old": "    ∃ B : ℝ, 0 < B ∧ ∀ x : M,",
+      "new": "    ∃ B : ℝ, B < 0 ∧ ∀ x : M,"
+    },
+    {
+      "name": "r22_wrong_cylinder_scalar",
+      "module": "BryantSymmetry.ScalarLimitGeometry",
+      "old": "1 / (1 - s)",
+      "new": "2 / (1 - s)"
+    },
+    {
+      "name": "r22_decay_zero_threshold",
+      "module": "BryantSymmetry.ScalarDecay",
+      "old": "→ metricScalarAt g y ≤ eps := by",
+      "new": "→ metricScalarAt g y ≤ 0 := by"
+    },
+    {
+      "name": "r22_wrong_tip_inequality",
+      "module": "BryantSymmetry.ConvexPotential",
+      "old": "(∀ q : M, q ≠ p → paperPotential f p < paperPotential f q)",
+      "new": "(∀ q : M, q ≠ p → paperPotential f q < paperPotential f p)"
+    },
+    {
+      "name": "r22_zero_capture_time",
+      "module": "BryantSymmetry.ProperPotential",
+      "old": "let T := 2 * |a - paperPotential f p| / C + 1",
+      "new": "let T := (0 : ℝ)"
+    },
+    {
+      "name": "r22_wrong_sphere_dimension",
+      "module": "BryantSymmetry.SphericalLevels",
+      "old": "EuclideanSpace ℝ (Fin 3)",
+      "new": "EuclideanSpace ℝ (Fin 2)"
+    },
+    {
+      "name": "r22_critical_regular_level",
+      "module": "BryantSymmetry.PotentialGeometry",
+      "old": "→ ¬ IsCriticalPointAt (model 3) (paperPotential f) x) ∧",
+      "new": "→ IsCriticalPointAt (model 3) (paperPotential f) x) ∧"
+    },
+    {
+      "name": "r23_wrong_cylinder_ricci",
+      "module": "BryantSymmetry.CylinderAxisAlgebra",
+      "old": "ricciTensor unitCylinderMetric p v v = unitCylinderMetric.inner p v v - v.2 ^ 2 := by",
+      "new": "ricciTensor unitCylinderMetric p v v = unitCylinderMetric.inner p v v + v.2 ^ 2 := by"
+    },
+    {
+      "name": "r23_zero_axis_sign",
+      "module": "BryantSymmetry.CylinderAxisAlgebra",
+      "old": "∃ σ : ℝ, (σ = 1 ∨ σ = -1) ∧ q + σ ^ 2 - 2 * σ * z ≤ a + 2 * b := by",
+      "new": "∃ σ : ℝ, (σ = 0 ∨ σ = 0) ∧ q + σ ^ 2 - 2 * σ * z ≤ a + 2 * b := by"
+    },
+    {
+      "name": "r23_wrong_gradient_energy",
+      "module": "BryantSymmetry.SpatialNeckGradient",
+      "old": "1 - metricScalarAt g (W.embedding x) / C := by",
+      "new": "1 + metricScalarAt g (W.embedding x) / C := by"
+    },
+    {
+      "name": "r23_wrong_scalar_scale",
+      "module": "BryantSymmetry.SpatialNeckGradient",
+      "old": "(metricScalarAt g p / 2)⁻¹ * metricScalarAt g (W.embedding x) := by",
+      "new": "(metricScalarAt g p / 2) * metricScalarAt g (W.embedding x) := by"
+    },
+    {
+      "name": "r23_negative_core_scalar",
+      "module": "BryantSymmetry.NeckGradientEstimate",
+      "old": "metricScalarAt g (W.embedding x) ≤ 2 * metricScalarAt g p := by",
+      "new": "metricScalarAt g (W.embedding x) ≤ -metricScalarAt g p := by"
+    },
+    {
+      "name": "r23_zero_field_error",
+      "module": "BryantSymmetry.CylindricalAsymptotics",
+      "old": "σ • restrictedCylinderAxis (spatialNeckBuffer ε) x) < δ := by",
+      "new": "σ • restrictedCylinderAxis (spatialNeckBuffer ε) x) < 0 := by"
+    },
+    {
+      "name": "r23_negative_level_error",
+      "module": "BryantSymmetry.CylindricalAsymptotics",
+      "old": "|2 * metricRm04StandardAt G x u v v u / metricScalarAt g x.1 - 1| ≤ δ := by",
+      "new": "|2 * metricRm04StandardAt G x u v v u / metricScalarAt g x.1 - 1| ≤ -δ := by"
+    },
+    {
+      "name": "r23_exact_level_roundness",
+      "module": "BryantSymmetry.LevelRoundness",
+      "old": "D * metricScalarAt g x.1 ^ 2 := by",
+      "new": "0 := by"
+    },
+    {
+      "name": "r23_wrong_ambient_sectional",
+      "module": "BryantSymmetry.ThreeLevelCurvature",
+      "old": "metricScalarAt g x / 2 - ricciTensor g x X X / g.inner x X X := by",
+      "new": "metricScalarAt g x / 2 + ricciTensor g x X X / g.inner x X X := by"
+    },
+    {
+      "name": "r23_omit_noncollapse",
+      "module": "R23Inputs",
+      "old": "(hcol : StaticNoncollapsed g kappa)",
+      "new": "(hcol : True)"
+    },
+    {
+      "name": "r24_metric_action_wrong_sign",
+      "module": "BryantSymmetry.Classification",
+      "old": "= g.inner x v w := by",
+      "new": "= -(g.inner x v w) := by",
+      "meaning": "The orthogonal action preserves the supplied metric tensor at every vector pair.",
+      "required_error": "Application type mismatch",
+      "required_log_fragment": "A.metric Q"
+    },
+    {
+      "name": "r24_kernel_deviation_one",
+      "module": "BryantSymmetry.KernelRigidityConsequences",
+      "old": "levelRicciDeviation g (shiftedPotential f p) A r = 0 := by",
+      "new": "levelRicciDeviation g (shiftedPotential f p) A r = 1 := by",
+      "meaning": "Subtracting the Ricci multiple gives zero deviation for a decaying kernel element on every level.",
+      "required_error": "could not unify",
+      "required_log_fragment": "levelRicciDeviation_nonneg"
+    }
+  ]
+}

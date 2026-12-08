@@ -1,0 +1,112 @@
+{
+  "receipt_version": 1,
+  "generator": "scripts/summarize_gate_log.py",
+  "label": "gate-2026-09-05-stage3",
+  "gate": {
+    "script": "run_verification.ps1",
+    "exit_code": 0,
+    "elapsed_ms": 5034444,
+    "elapsed_minutes": 83.9,
+    "started_local": "2026-09-05T01:30:29+03:00",
+    "finished_local": "2026-09-05T02:54:23+03:00",
+    "final_line_present": true,
+    "pass": true
+  },
+  "host": {
+    "name": "WIN-8II6M6CAPIS",
+    "platform": "Windows-2022Server-10.0.26100-SP0"
+  },
+  "toolchain": [
+    "Lean (version 4.34.0-rc1, x86_64-w64-windows-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+    "Lake version 5.0.0-src+3447a66 (Lean version 4.34.0-rc1)"
+  ],
+  "source_manifest_sha256_at_gate": "6ce9e9ab8a6d2d2af4708c3781e9cc2d074daddf6eba8226112fcd4702ddf253",
+  "log": {
+    "path": "[local execution detail omitted]",
+    "bytes": 11087476,
+    "lines": 73448,
+    "sha256": "b2116ec720663bf4383121c90654381194cf999ed2c5573ca1691f809c0209a1"
+  },
+  "sections": [
+    {
+      "line": 1,
+      "title": "Toolchain"
+    },
+    {
+      "line": 4,
+      "title": "External MPFI provenance audit"
+    },
+    {
+      "line": 196,
+      "title": "Fresh MPFI execution receipt"
+    },
+    {
+      "line": 202,
+      "title": "Kernel-reduced concrete MPFI chunks"
+    },
+    {
+      "line": 5483,
+      "title": "Dyadic scalar witness and hjump certificate families"
+    },
+    {
+      "line": 40579,
+      "title": "Fixed centered boundary-domain compatibility"
+    },
+    {
+      "line": 51730,
+      "title": "Physical row payload for positive invariant tube"
+    },
+    {
+      "line": 51816,
+      "title": "Bounded shared-SSA centered replay gate"
+    },
+    {
+      "line": 51917,
+      "title": "Shared-SSA production replay shard"
+    },
+    {
+      "line": 51942,
+      "title": "Lean/Mathlib kernel build"
+    },
+    {
+      "line": 72749,
+      "title": "Kernel axiom audit"
+    },
+    {
+      "line": 73303,
+      "title": "Interpreted smoke test"
+    },
+    {
+      "line": 73365,
+      "title": "Negative controls"
+    }
+  ],
+  "pass_lines": 32,
+  "warning_lines": 17556,
+  "error_lines": 0,
+  "axioms": {
+    "allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "check_files": [
+      "KERNEL_AXIOMS_CHECK.lean",
+      "SELECTOR_GEOMETRY_AXIOMS_CHECK.lean",
+      "CENTERED_BOUNDARY_COMPATIBILITY_AXIOMS_CHECK.lean",
+      "MPFISharedSSAMassPrimaryChunk000Axioms.lean",
+      "MPFISharedSSACoefficientReusePair008009Axioms.lean"
+    ],
+    "declared_in_check_files": 336,
+    "reported": 336,
+    "sets": {
+      "propext, Classical.choice, Quot.sound": 305,
+      "propext": 19,
+      "(none)": 4,
+      "propext, Quot.sound": 8
+    },
+    "outside_allowlist": [],
+    "declared_but_not_reported": []
+  },
+  "note": "Acceptance gate of stages 2 and 3 (docs/ROADMAP_RU.md) with -NegativeControls: claims registry, exact axiom allowlist, module coverage audit and 57 negative controls"
+}

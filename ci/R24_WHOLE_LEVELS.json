@@ -1,0 +1,227 @@
+{
+  "schema": "r24-whole-level-transfer-development-v1",
+  "status": "in_progress",
+  "checkpoint_pass": true,
+  "release_pass": false,
+  "r24_complete": false,
+  "user_objective_complete": false,
+  "actual_whole_level_capture_proved": true,
+  "whole_level_transfer_from_uniform_limit_proved": true,
+  "actual_normalized_vector_pullback_and_norm_proved": true,
+  "normalized_sublevel_amplitude_proved": true,
+  "normalized_C0_source_vanishing_on_entire_cores_proved": true,
+  "normalized_field_compactness_proved": false,
+  "source_operator_covariance_proved": false,
+  "vector_cylinder_pde_splitting_proved": false,
+  "full_vector_cylinder_estimate_proved": false,
+  "geometric_scale_improvement_proved": false,
+  "compact_vector_dirichlet_existence_proved": false,
+  "global_correctors_proved": false,
+  "baseline_commit": "3713e9f1cdb128090157c1f0931230fd406bc324",
+  "code_commit": "2d44f01ee02db91774810ee4696479dfceb2c693",
+  "branch": "main",
+  "proof_inputs": {
+    "schema": "project-proof-inputs-v1",
+    "sha256": "c408feb0cd7134834f2f51762a258caa47471d482c861df69204eda745d31604",
+    "files": 5163
+  },
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "DifferentialGeometry": "7a48598d35109aa99d1cc678e2724c213cdf4ff3",
+  "new_modules": [
+    {
+      "module": "BryantSymmetry.WholeLevelSlab",
+      "path": "src/BryantSymmetry/WholeLevelSlab.lean",
+      "origin": "r24-whole-level-transfer-20261108",
+      "sha256": "9635f814dd81903b9924419b579449c586705d9d872fe86cfe3fbdf93656342d"
+    },
+    {
+      "module": "BryantSymmetry.CylinderPotentialControl",
+      "path": "src/BryantSymmetry/CylinderPotentialControl.lean",
+      "origin": "r24-whole-level-transfer-20261108",
+      "sha256": "f38a2a5a0a4eeb037a01228cd6e283ac8bde6389ff095a3d5e42078285a8b95b"
+    },
+    {
+      "module": "BryantSymmetry.NeckPotentialDifferential",
+      "path": "src/BryantSymmetry/NeckPotentialDifferential.lean",
+      "origin": "r24-whole-level-transfer-20261108",
+      "sha256": "98374dffd9a077b1e47bdf2716342f9e8ab7282b5185301e3cfb49fd94d624ad"
+    },
+    {
+      "module": "BryantSymmetry.NeckWholeLevel",
+      "path": "src/BryantSymmetry/NeckWholeLevel.lean",
+      "origin": "r24-whole-level-transfer-20261108",
+      "sha256": "40cb4c1691e7599a99a765e366755256325a443aa9922a8c865b3d8106f1d385"
+    },
+    {
+      "module": "BryantSymmetry.SteadyWholeLevel",
+      "path": "src/BryantSymmetry/SteadyWholeLevel.lean",
+      "origin": "r24-whole-level-transfer-20261108",
+      "sha256": "21f206cec04f8e8beb28d827d1090f8ac0b5ba264814a704fe8ce2f3bded34b5"
+    },
+    {
+      "module": "BryantSymmetry.WholeLevelLimitTransfer",
+      "path": "src/BryantSymmetry/WholeLevelLimitTransfer.lean",
+      "origin": "r24-whole-level-transfer-20261108",
+      "sha256": "286fdf837a91250353861a7a78d3e59aad9192e27c3ca03fcad2f76fb0d89093"
+    },
+    {
+      "module": "BryantSymmetry.NormalizedFieldBounds",
+      "path": "src/BryantSymmetry/NormalizedFieldBounds.lean",
+      "origin": "r24-whole-level-transfer-20261108",
+      "sha256": "342121d9ec1445c0edf13f7b0d1c0b7e7652d1f24eb2391eab40203762c01d92"
+    },
+    {
+      "module": "BryantSymmetry.NeckVectorNormalization",
+      "path": "src/BryantSymmetry/NeckVectorNormalization.lean",
+      "origin": "r24-whole-level-transfer-20261108",
+      "sha256": "0d82d4ffda4efe9c917d1e4d4eeb5f8507ca30a6f722b145ebec4c056330686c"
+    },
+    {
+      "module": "BryantSymmetry.NeckSourceBounds",
+      "path": "src/BryantSymmetry/NeckSourceBounds.lean",
+      "origin": "r24-whole-level-transfer-20261108",
+      "sha256": "9377a2b8b69ff98b0fe47f35e45f0c9219713c6c65d083bd68a94cd20a35fde6"
+    }
+  ],
+  "public_declarations_by_kind": {
+    "theorem": 25,
+    "def": 4,
+    "abbrev": 0
+  },
+  "additional_axioms_or_changes_to_soliton_input": false,
+  "precise_scope": {
+    "whole_levels": "Every sufficiently high entire potential level lies inside every sufficiently accurate actual neck, in any prescribed positive axial slab.",
+    "limit_transfer": "Actual pulled scalar errors converging uniformly on S2 x [-1,1] to a continuous limit bounded on z=0 give the same bound plus any positive tolerance on all points of whole original levels.",
+    "convergence_is_an_input_to_transfer": true,
+    "vector": "Inverse differential of the genuine neck map; G=scale*W*g, |Vhat|_G=|V|_g/d and |Vhat|_cyl<=2|V|_g/d on the entire core.",
+    "amplitude": "Actual compact sublevel barrier gives |V-ell gradF|/(A+r^(15/32))<=1+B/((7/16)^2*C) from stated boundary amplitude and C0 source decay.",
+    "source": "Extra inverse metric scale times normalized pulled Q; with r=(R(p)/2)^-1, d>=r^(15/32), and |Q|<=B*u^-9/16, its reference norm is <=2B*kappa^-9/16*r^-1/32 on the entire neck core.",
+    "potential_lower_window": "u>=kappa*r is derived from the unchanged soliton input and actual neck curvature comparison.",
+    "source_operator_covariance_proved": false,
+    "normalized_field_compactness_proved": false,
+    "global_roundness_of_level_metrics_proved": false
+  },
+  "open_obligations": [
+    "Build actual normalized vector fields on common space-time windows and prove source/operator covariance under the soliton flow.",
+    "Derive interior equicontinuity from C0 field/source bounds for the actual varying-metric vector system; extract locally uniform limits and pass the PDE.",
+    "Derive axial invariance, actual vector cylinder splitting and identification with the angular heat semigroup.",
+    "Match potential, curvature and time scales, then apply whole-level transfer and the cylinder bound to obtain geometric A_m improvement.",
+    "Compact vector Dirichlet existence, exhaustion-independent regularity and global correctors.",
+    "Approximate rotations, tensor-kernel rigidity and original nonsymmetric classification."
+  ],
+  "primary_verification": {
+    "schema": "r24-whole-level-transfer-checkpoint-v1",
+    "pass": true,
+    "r24_complete": false,
+    "global_approximate_rotations_proved": false,
+    "global_correctors_proved": false,
+    "actual_uniform_quotient_estimate_proved": false,
+    "general_intertwiner_proved": false,
+    "compact_vector_dirichlet_existence_proved": false,
+    "whole_stage_cold_build": false,
+    "new_cold_modules": 9,
+    "byte_matched_parent_modules": 355,
+    "integrated_modules": 364,
+    "negative_controls": 4,
+    "official_empty_environment_replay": true,
+    "independent_kernel": false,
+    "kernel_roots": 3594,
+    "replayed_declarations": 138807,
+    "axioms": [
+      "Quot.sound",
+      "Classical.choice",
+      "propext"
+    ],
+    "inputs_sha256": "aacf5ea4a6863587f6ef1da484f3bc2a89290ceeecebe92c4f261cad8b85cf78",
+    "proof_audit_sha256": "f8e194c7a1bdd7c2d997353c244461eaad001d9997a76dbe19958c88e59270ac",
+    "checks_sha256": "295384749265b491c312a3cd1368ff4d25c9d079d2faa73c58bfa35dc2d70ab1",
+    "parent_unchanged": true,
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "unchanged_steady_soliton_input": true,
+    "actual_whole_level_capture_proved": true,
+    "every_sufficiently_accurate_neck_supported": true,
+    "whole_level_transfer_from_uniform_limit_proved": true,
+    "actual_normalized_vector_pullback_and_norm_proved": true,
+    "normalized_sublevel_amplitude_proved": true,
+    "actual_neck_potential_scale_lower_bound_proved": true,
+    "normalized_C0_source_vanishing_on_entire_cores_proved": true,
+    "normalized_field_compactness_proved": false,
+    "source_operator_covariance_proved": false,
+    "vector_cylinder_pde_splitting_proved": false,
+    "full_vector_cylinder_estimate_proved": false,
+    "geometric_scale_improvement_proved": false,
+    "original_nonsymmetric_classification_proved": false,
+    "user_objective_complete": false,
+    "receipt_sha256": "3326906e4c17a9ec456ec71401e40bc82b0d6e6f5fa065fb8225f26bab013a54",
+    "replay_milliseconds": 890781,
+    "elapsed_milliseconds": 1279600
+  },
+  "legacy_verification": {
+    "pass": true,
+    "proof_inputs": {
+      "schema": "project-proof-inputs-v1",
+      "sha256": "c408feb0cd7134834f2f51762a258caa47471d482c861df69204eda745d31604",
+      "files": 5163
+    },
+    "legacy_sources_unchanged": true,
+    "reused_legacy_objects": true,
+    "axiom_claims": 1278,
+    "negative_summary": {
+      "controls": 157,
+      "expect_error": 155,
+      "expect_ok": 2,
+      "pass": 157,
+      "fail": 0,
+      "invalid": 0,
+      "abort": 0,
+      "baselines": 91,
+      "baselines_pass": 91
+    },
+    "runtime": "Lean (version 4.34.0-rc1, x86_64-unknown-linux-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+    "axiom_receipt_sha256": "fa2ccb91d692792002eec4f45a7fd316915568369ef98b3ea2b59c30f7ab4db6",
+    "negative_receipt_sha256": "a9a1252081dacd01136609a4ace0028427b7f5da78ade5d3c5fdb81571734470"
+  },
+  "second_host_calculation": {
+    "checks": {
+      "barrier_exponent": true,
+      "barrier_exponent_below_denominator": true,
+      "neck_gradient_epsilon_quarter": true,
+      "normalized_source_extra_scale": true,
+      "normalized_vector_metric_scale": true,
+      "slab_error_quarter": true,
+      "slab_metric_error_quarter": true,
+      "source_decay_exponent": true,
+      "source_limit": true,
+      "source_power_identity": true
+    },
+    "fresh_rerun": true,
+    "model_only": true,
+    "pass": true,
+    "sympy": "1.14.0",
+    "utc": "2026-11-07T21:50:18.642019+00:00",
+    "exit_code": 0,
+    "mcp": "gpu2-ssh",
+    "execution_id": "9d9c6c2b-50e9-4bfc-8993-bbd5cd961f86",
+    "duration_ms": 4912,
+    "source_sha256": "81df238cff79f8dec53ebeb1bd3e44b742c8665be579156d5bdae971c0c64abb",
+    "exact_source_bytes_executed": true
+  },
+  "infrastructure_tests": {
+    "host": "Windows",
+    "pass": true,
+    "tests": 32
+  },
+  "production_operations_performed": false,
+  "earlier_acceptance_receipts_relabelled": false,
+  "checkpoint_archive": {
+    "path": ".lake/r24-whole-levels/R24_WHOLE_LEVELS.zip",
+    "sha256": "d088b4308a3d613b39250e33e4c60f47d7f7093a63f217c08e0ad5b45bd71d10",
+    "bytes": 3963769,
+    "files": 953,
+    "full_R24_acceptance": false,
+    "whole_stage_cold_build": false
+  },
+  "finished_utc": "2026-11-07T21:51:14.260638+00:00"
+}

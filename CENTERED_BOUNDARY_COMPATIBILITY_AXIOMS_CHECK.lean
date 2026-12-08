@@ -1,0 +1,12 @@
+import BryantVerification.ConcreteMPFICenteredBoundaryCompatibility
+
+/-! Kernel-assumption audit for the all-row fixed boundary-domain certificate
+and its explicit semantic handoff. -/
+
+#print axioms BryantVerification.Generated.MPFICenteredBoundaryCompatibilityChunks.certified
+#print axioms BryantVerification.Generated.MPFICenteredBoundaryCompatibilityChunks.row_count
+#print axioms BryantVerification.Generated.MPFICenteredBoundaryCompatibilityChunks.boundary_case_count
+#print axioms BryantVerification.MPFIKernel.MPFICenteredBoundaryCompatibility.centeredBoundaryCompatible_of_fixed_domains
+#print axioms BryantVerification.MPFIKernel.ConcreteCenteredBoundaryCompatibility.attachment_row_count
+#print axioms BryantVerification.MPFIKernel.ConcreteCenteredBoundaryCompatibility.all_rows_fixed_domain_valid
+#print axioms BryantVerification.MPFIKernel.ConcreteCenteredBoundaryCompatibility.all_rows_semantic_handoff

@@ -1,0 +1,65 @@
+{
+  "pass": true,
+  "minimum_precision_bits": 256,
+  "checks": {
+    "backend": true,
+    "precision": true,
+    "row_count": true,
+    "no_failed_boxes": true,
+    "exact_extrema_match": true,
+    "residual_threshold": true,
+    "invariant_threshold": true,
+    "positive_h": true,
+    "monotone_h": true,
+    "positive_K_rad": true,
+    "positive_K_orb": true,
+    "intended_domains_covered": true,
+    "exact_root_partition": true
+  },
+  "rows": 103016,
+  "extrema_exact": {
+    "sup_abs_residual": "7205661544391033/144115188075855872",
+    "sup_abs_invariant": "180124964704903/18014398509481984",
+    "inf_h": "5760958982407721/2305843009213693952",
+    "sup_h_xi": "-5527149327758133/1180591620717411303424",
+    "inf_K_rad": "2741578880560909/9444732965739290427392",
+    "inf_K_orb": "5738923102891367/36893488147419103232"
+  },
+  "chart_domains_exact": {
+    "0": {
+      "n_lo": "3/1",
+      "n_hi": "6/1",
+      "coord_lo": "0/1",
+      "coord_hi": "8/1"
+    },
+    "1": {
+      "n_lo": "3/1",
+      "n_hi": "6/1",
+      "coord_lo": "8/1",
+      "coord_hi": "12/1"
+    },
+    "2": {
+      "n_lo": "3/1",
+      "n_hi": "6/1",
+      "coord_lo": "2882303761517117/1152921504606846976",
+      "coord_hi": "3002399751580331/36028797018963968"
+    }
+  },
+  "coverage": {
+    "roots": 33963,
+    "leaf_roots": 33963,
+    "missing_roots": 0,
+    "outside_children": 0,
+    "interior_overlap_pairs": 0,
+    "exact_area_mismatches": 0,
+    "metadata_mismatches": 0,
+    "max_children": 64,
+    "pass": true
+  },
+  "sha256": {
+    "mpfi_box_certificate.csv.gz": "38b568dd8ceeb007883aa24d3a4b9a8f909c85679c8e92c4139d0ff5c62a5f41",
+    "atlas_data.bin": "6c0e3fcf4a072439e3fa8d2e185df1ee1e770c4366268bae1a6a69dcba049fb8",
+    "seed_boxes.bin": "b6b9a3a36b140f1f8c1a81249ba93b8298ef6120c8f9c44e2a09552c791ed02a",
+    "mpfi_spline_certificate.cpp": "c2acd15bc2f140d82b0cb17272c48a281f2de93f04d2e7a286f0c5fae94ab68b"
+  }
+}

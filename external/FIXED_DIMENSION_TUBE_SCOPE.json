@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "precision": 96,
+  "dimensions": {
+    "3": {
+      "cells": 532,
+      "charts": {
+        "tip": 45,
+        "blend": 449,
+        "tail": 38
+      },
+      "unique_pieces": 83,
+      "unique_n_cells": [
+        0
+      ],
+      "atlas_words_tip_family": 792,
+      "atlas_words_tail_family": 1176,
+      "clipped_coordinate_rows": 2,
+      "strict_cell_radius_lt_bootstrap": false,
+      "saturated_cells": [
+        2,
+        9,
+        10
+      ],
+      "strict_radius_at_entry_lt_bootstrap": true,
+      "fixed_n_1d_centered": {
+        "rows_fitting_invariant_h_hp": 532,
+        "coarser_variants_rows_fitting_invariant_h_hp": {
+          "natural": 2,
+          "first_order_centered": 11
+        },
+        "component_failures": {},
+        "component_failure_indices_head": {},
+        "median_width_ratio_1d_over_printed": {
+          "residual": 0.010454438207038654,
+          "invariant": 0.01671545726585947,
+          "h": 0.10023257380175545,
+          "hp": 0.10363969726612442,
+          "k_rad": 0.053718571841601434,
+          "k_orb": 0.03326885400308734
+        },
+        "max_width_ratio_1d_over_printed": {
+          "residual": 0.8545710798791737,
+          "invariant": 0.855831004251644,
+          "h": 0.999833444569189,
+          "hp": 0.9997705553100124,
+          "k_rad": 0.9867248892622937,
+          "k_orb": 0.9770775578064378
+        },
+        "interval_operations": 8507824
+      }
+    },
+    "4": {
+      "cells": 252,
+      "charts": {
+        "tip": 59,
+        "blend": 159,
+        "tail": 34
+      },
+      "unique_pieces": 83,
+      "unique_n_cells": [
+        141
+      ],
+      "atlas_words_tip_family": 792,
+      "atlas_words_tail_family": 1176,
+      "clipped_coordinate_rows": 2,
+      "strict_cell_radius_lt_bootstrap": false,
+      "saturated_cells": [
+        9
+      ],
+      "strict_radius_at_entry_lt_bootstrap": true,
+      "fixed_n_1d_centered": {
+        "rows_fitting_invariant_h_hp": 252,
+        "coarser_variants_rows_fitting_invariant_h_hp": {
+          "natural": 0,
+          "first_order_centered": 9
+        },
+        "component_failures": {},
+        "component_failure_indices_head": {},
+        "median_width_ratio_1d_over_printed": {
+          "residual": 0.19822839898448713,
+          "invariant": 0.12825412186852406,
+          "h": 0.7896163926681992,
+          "hp": 0.7199818514247617,
+          "k_rad": 0.3918989697639853,
+          "k_orb": 0.2531519136638736
+        },
+        "max_width_ratio_1d_over_printed": {
+          "residual": 0.9100124208453908,
+          "invariant": 0.7414105974115989,
+          "h": 0.9999592378742119,
+          "hp": 0.9999447568613141,
+          "k_rad": 0.9933721965569878,
+          "k_orb": 0.988389368234348
+        },
+        "interval_operations": 3583536
+      }
+    },
+    "5": {
+      "cells": 242,
+      "charts": {
+        "tip": 78,
+        "blend": 131,
+        "tail": 33
+      },
+      "unique_pieces": 83,
+      "unique_n_cells": [
+        277
+      ],
+      "atlas_words_tip_family": 792,
+      "atlas_words_tail_family": 1176,
+      "clipped_coordinate_rows": 2,
+      "strict_cell_radius_lt_bootstrap": false,
+      "saturated_cells": [
+        7
+      ],
+      "strict_radius_at_entry_lt_bootstrap": true,
+      "fixed_n_1d_centered": {
+        "rows_fitting_invariant_h_hp": 242,
+        "coarser_variants_rows_fitting_invariant_h_hp": {
+          "natural": 0,
+          "first_order_centered": 7
+        },
+        "component_failures": {},
+        "component_failure_indices_head": {},
+        "median_width_ratio_1d_over_printed": {
+          "residual": 0.3713482274991982,
+          "invariant": 0.1899770842718742,
+          "h": 0.9301561401363143,
+          "hp": 0.8844556464748605,
+          "k_rad": 0.582472498536822,
+          "k_orb": 0.41702436954958294
+        },
+        "max_width_ratio_1d_over_printed": {
+          "residual": 0.9494127684454343,
+          "invariant": 0.8624020125440534,
+          "h": 0.9999803539474214,
+          "hp": 0.999975740338493,
+          "k_rad": 0.99558296788822,
+          "k_orb": 0.9922256284247569
+        },
+        "interval_operations": 3253156
+      }
+    },
+    "6": {
+      "cells": 255,
+      "charts": {
+        "tip": 90,
+        "blend": 132,
+        "tail": 33
+      },
+      "unique_pieces": 83,
+      "unique_n_cells": [
+        407
+      ],
+      "atlas_words_tip_family": 792,
+      "atlas_words_tail_family": 1176,
+      "clipped_coordinate_rows": 2,
+      "strict_cell_radius_lt_bootstrap": true,
+      "saturated_cells": [],
+      "strict_radius_at_entry_lt_bootstrap": true,
+      "fixed_n_1d_centered": {
+        "rows_fitting_invariant_h_hp": 255,
+        "coarser_variants_rows_fitting_invariant_h_hp": {
+          "natural": 0,
+          "first_order_centered": 0
+        },
+        "component_failures": {},
+        "component_failure_indices_head": {},
+        "median_width_ratio_1d_over_printed": {
+          "residual": 0.4821631281818488,
+          "invariant": 0.2883078110398674,
+          "h": 0.9605671499176476,
+          "hp": 0.9272577362824442,
+          "k_rad": 0.6507376095830022,
+          "k_orb": 0.4885813174619826
+        },
+        "max_width_ratio_1d_over_printed": {
+          "residual": 0.9678863140904891,
+          "invariant": 0.9253649979502734,
+          "h": 0.9999785332755586,
+          "hp": 0.9999688212537658,
+          "k_rad": 0.9927700003736433,
+          "k_orb": 0.9902654800834862
+        },
+        "interval_operations": 3373158
+      }
+    }
+  },
+  "summary": {
+    "tube_cells": 1281,
+    "unique_source_rows": 1281,
+    "unique_spline_pieces": 332,
+    "rows_fitting_invariant_h_hp": 1281,
+    "rows_total": 1281,
+    "all_cells_strict_cell_radius_slack": false,
+    "all_cells_strict_entry_slack": true,
+    "atlas_knot_counts": {
+      "n": 409,
+      "xt": 35,
+      "z": 51
+    },
+    "projection_2d_shared_ssa_format": {
+      "seconds_per_row": 30.0,
+      "olean_bytes_per_row": 6238784,
+      "cpu_hours": 10.675,
+      "olean_gib": 7.443020403385162
+    },
+    "projection_all_rows_for_comparison": {
+      "cpu_hours": 858.4666666666667,
+      "olean_gib": 598.5559639930725
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "schema": "r24-exact-killing-downstream-development-v1",
+  "status": "in_progress",
+  "checkpoint_pass": true,
+  "release_pass": false,
+  "r24_complete": false,
+  "user_objective_complete": false,
+  "actual_corrected_rotation_triple_constructed": false,
+  "actual_end_frame_estimates_proved": false,
+  "actual_mutual_so3_brackets_proved": false,
+  "tensor_kernel_rigidity_proved": false,
+  "baseline_commit": "f9ab61b2eba4fdcda3929ee5638048ed27f45298",
+  "branch": "main",
+  "code_commit": "26a9120331eb10f957c013c32e5df451b5fc6807",
+  "proof_inputs": {
+    "schema": "project-proof-inputs-v1",
+    "sha256": "fef854b01015c6b907f14c80a5d074025ba4a76b8dc2ea1041b36cf03dd2a1a5",
+    "files": 5136
+  },
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "DifferentialGeometry": "7a48598d35109aa99d1cc678e2724c213cdf4ff3",
+  "new_modules": [
+    {
+      "module": "BryantSymmetry.ProperFirstIntegralFlow",
+      "path": "src/BryantSymmetry/ProperFirstIntegralFlow.lean",
+      "origin": "r24-exact-killing-20261105",
+      "sha256": "adf9369bef9e258334d5d227d404e97b598dcaf4cbf98f5872e52892c5ba5225"
+    },
+    {
+      "module": "BryantSymmetry.KillingPotentialCommutation",
+      "path": "src/BryantSymmetry/KillingPotentialCommutation.lean",
+      "origin": "r24-exact-killing-20261105",
+      "sha256": "1f75b7a5aa5a99c1c34d88ec667c6717fe2cbf56b1f0d9851dd9c56a7a11c6a2"
+    },
+    {
+      "module": "BryantSymmetry.KillingBochner",
+      "path": "src/BryantSymmetry/KillingBochner.lean",
+      "origin": "r24-exact-killing-20261105",
+      "sha256": "c1e07c70e892e3105eaa8e2bcc8d8e8d9ab492332a8bd9bc3530fba7934a5759"
+    },
+    {
+      "module": "BryantSymmetry.RotationFrameRank",
+      "path": "src/BryantSymmetry/RotationFrameRank.lean",
+      "origin": "r24-exact-killing-20261105",
+      "sha256": "7823e26711880f8f4658cf4a51d9684cea080b2f2ca6ccdcb04d516bbe947de1"
+    }
+  ],
+  "new_public_theorems": 19,
+  "new_public_definitions": 2,
+  "additional_axioms_or_changes_to_soliton_input": false,
+  "norm_conventions": {
+    "potential": "F=-f, X=grad_g F; u=F-Fmin+1>=1",
+    "corrected_field": "W=U-V-(lambda/2)X",
+    "killing_bochner": "g(roughLap W,Y)=-Ric(Y,W)",
+    "differential_identity": "d(WF)=g([W,X],.) for an actual Killing field; the sign is positive.",
+    "norm": "Actual metric g; frame errors are sums of g(U_i-W_i,U_i-W_i).",
+    "frame_transfer": "If sum_i g(U_i,v)^2>=a*g(v,v), a>0, and sum_i |U_i-W_i|^2<=a/4, then sum_i g(W_i,v)^2>=(a/4)*g(v,v)."
+  },
+  "proved": {
+    "actual_killing_bochner_from_covector_ricci_identity": true,
+    "homogeneous_killing_commutes_with_gradient": true,
+    "homogeneous_killing_preserves_potential": true,
+    "complete_field_from_proper_first_integral": true,
+    "corrected_field_exact_properties_from_source_and_defect": true,
+    "global_smooth_corrected_flow_from_source_and_defect": true,
+    "flow_preserves_potential_and_time_addition": true,
+    "quantitative_frame_stability_in_actual_metric": true,
+    "conditional_high_level_tangent_span_and_rank_two": true
+  },
+  "conditional_inputs": {
+    "field_construction": "Smooth actual U,V and one real lambda; PV=PU and L_U g-L_V g=lambda Ric. The analytic production of these data remains open.",
+    "derived_not_assumed": "L_W g=0, PW=0, [W,X]=0, WF=0 and completeness.",
+    "rank_on_end": "For the actual triple, a positive lower frame bound beta*F on ker dF and summed squared correction <=beta*F/4 on the end. Those actual end estimates remain open."
+  },
+  "open_obligations": [
+    "Construct three actual approximate rotations and global correctors from the original nonsymmetric soliton.",
+    "Prove general T/L/P intertwining and decaying tensor-kernel rigidity to produce the real source/defect data.",
+    "Derive the actual end frame/error estimates; the rank transfer theorem keeps them explicit.",
+    "Fix a compatible normalization and prove actual mutual so(3) bracket constants.",
+    "Derive the global O(3) action without assuming RotationalIsometryFamily."
+  ],
+  "reference": "https://arxiv.org/pdf/1202.1264, Section 7; the full original-soliton rotation construction remains open here.",
+  "primary_verification": {
+    "schema": "r24-exact-killing-downstream-checkpoint-v1",
+    "pass": true,
+    "r24_complete": false,
+    "global_approximate_rotations_proved": false,
+    "global_correctors_proved": false,
+    "actual_uniform_quotient_estimate_proved": false,
+    "general_intertwiner_proved": false,
+    "compact_vector_dirichlet_existence_proved": false,
+    "whole_stage_cold_build": false,
+    "new_cold_modules": 4,
+    "byte_matched_parent_modules": 333,
+    "integrated_modules": 337,
+    "negative_controls": 3,
+    "official_empty_environment_replay": true,
+    "independent_kernel": false,
+    "kernel_roots": 3307,
+    "replayed_declarations": 134296,
+    "axioms": [
+      "Quot.sound",
+      "Classical.choice",
+      "propext"
+    ],
+    "inputs_sha256": "82a82916ddf22124fdfbbde30ddd4f7bff3497d50d8c713c19d1268c2c15bba8",
+    "proof_audit_sha256": "ae109fa418695e201a5e1e7d56715f9e912c86b7062efd3bfee7c78e7d8f2877",
+    "checks_sha256": "b0f51819857df985803d3af5c4e7a4d24a3e9f61fd4488c0b706dd8ee9bcdbcc",
+    "parent_unchanged": true,
+    "version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "actual_corrected_rotation_triple_constructed": false,
+    "actual_end_frame_estimates_proved": false,
+    "actual_mutual_so3_brackets_proved": false,
+    "killing_bochner_identity_proved": true,
+    "homogeneous_killing_commutes_gradient_proved": true,
+    "homogeneous_killing_preserves_potential_proved": true,
+    "corrected_field_complete_from_source_and_defect_proved": true,
+    "global_smooth_corrected_flow_from_source_and_defect_proved": true,
+    "conditional_high_level_rank_two_transfer_proved": true,
+    "tensor_kernel_rigidity_proved": false,
+    "user_objective_complete": false,
+    "receipt_sha256": "ac33d61ee372f7a5eabb4b52c4ad26383a1e72e7b54f0b19d76c43822482b309",
+    "replay_milliseconds": 738616,
+    "elapsed_milliseconds": 1126996
+  },
+  "legacy_verification": {
+    "pass": true,
+    "proof_inputs": {
+      "schema": "project-proof-inputs-v1",
+      "sha256": "fef854b01015c6b907f14c80a5d074025ba4a76b8dc2ea1041b36cf03dd2a1a5",
+      "files": 5136
+    },
+    "legacy_sources_unchanged": true,
+    "reused_legacy_objects": true,
+    "axiom_claims": 1278,
+    "negative_summary": {
+      "controls": 157,
+      "expect_error": 155,
+      "expect_ok": 2,
+      "pass": 157,
+      "fail": 0,
+      "invalid": 0,
+      "abort": 0,
+      "baselines": 91,
+      "baselines_pass": 91
+    },
+    "runtime": "Lean (version 4.34.0-rc1, x86_64-unknown-linux-gnu, commit 3447a668783dbce1a8fdb97101dd067687b2b418, Release)",
+    "axiom_receipt_sha256": "f28ed7da4b27c1d460face6f88776009714cf38c656750ce610d1dbdb0105197",
+    "negative_receipt_sha256": "8d80caf86c9155b3f91e436eec2ba2b3b180aef13b38487aa24e0f60b552c8d7"
+  },
+  "second_host_calculation": {
+    "pass": true,
+    "purpose": "symbolic radial model only",
+    "actual_nonsymmetric_rotation_triple_constructed": false,
+    "actual_mutual_so3_brackets_proved": false,
+    "python": "3.12.8",
+    "sympy": "1.14.0",
+    "script_sha256": "9f83d28fcb4d770ae4e6ad197bf99e4ee54a662264459765478793149a19d407",
+    "checks": {
+      "radial_metric_lie": true,
+      "potential_actions": true,
+      "cyclic_bracket_plus_next": true,
+      "frame_identity": true
+    },
+    "bracket_convention": "[U,V]=DV U-DU V; cyclic [R_i,R_j]=-R_k",
+    "unequal_rescaling_structure_constants": [
+      "-6",
+      "-3/2",
+      "-2/3"
+    ],
+    "normalization_conclusion": "Exact Killing, conservation and rank two alone do not fix the numerical so(3) constants.",
+    "mcp": "gpu2-ssh",
+    "host": "DESKTOP-9CSTM9U",
+    "seconds": 7.383
+  },
+  "infrastructure_tests": {
+    "host": "Windows",
+    "pass": true,
+    "tests": 32,
+    "subtests": 13
+  },
+  "production_operations_performed": false,
+  "earlier_acceptance_receipts_relabelled": false,
+  "checkpoint_archive": {
+    "path": ".lake/r24-exact-killing/R24_EXACT_KILLING_PROPERTIES.zip",
+    "sha256": "cd87ce1e486e2bc30b692a96be6cd7479e112391aa33acde08f00a3a9e1856a9",
+    "bytes": 3072450,
+    "files": 658,
+    "full_R24_acceptance": false,
+    "whole_stage_cold_build": false
+  },
+  "finished_utc": "2026-11-05T12:49:21.781184+00:00"
+}

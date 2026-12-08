@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "execution_date": "2026-08-21",
+  "command": "external\\mpfi_reproducer\\reproduce.ps1 -Precision 256 -MinimumAuditPrecision 256",
+  "host": {
+    "os": "Windows Server 2022 Datacenter build 20348",
+    "wsl_distribution": "Ubuntu",
+    "wsl_version": 2
+  },
+  "backend": {
+    "mpfi": "1.5.4",
+    "mpfr": "4.2.2",
+    "precision_bits": 256,
+    "rounding": "MPFI directed arbitrary-precision interval arithmetic"
+  },
+  "result": {
+    "pass": true,
+    "seed_boxes": 33963,
+    "accepted_boxes": 103016,
+    "evaluations": 172069,
+    "subdivisions": 69053,
+    "failed_boxes": 0,
+    "max_depth": 6,
+    "generator_seconds": 229.54354445499999,
+    "exact_audit_checks_all_true": true,
+    "deterministic_reference_match": true
+  },
+  "artifacts": {
+    "mpfi_box_certificate.csv.gz": {
+      "bytes": 12966744,
+      "sha256": "38b568dd8ceeb007883aa24d3a4b9a8f909c85679c8e92c4139d0ff5c62a5f41"
+    },
+    "atlas_data.bin": {
+      "bytes": 6584232,
+      "sha256": "6c0e3fcf4a072439e3fa8d2e185df1ee1e770c4366268bae1a6a69dcba049fb8"
+    },
+    "seed_boxes_original.bin": {
+      "bytes": 1766092,
+      "sha256": "dc5816007ccb7f610ee83141c7de6a35f022073b873e5bb5cdeb6223eed47b91"
+    },
+    "seed_boxes.bin": {
+      "bytes": 1766092,
+      "sha256": "b6b9a3a36b140f1f8c1a81249ba93b8298ef6120c8f9c44e2a09552c791ed02a"
+    },
+    "mpfi_spline_certificate.cpp": {
+      "bytes": 20697,
+      "sha256": "c2acd15bc2f140d82b0cb17272c48a281f2de93f04d2e7a286f0c5fae94ab68b"
+    },
+    "mpfi_certificate_summary.json": {
+      "bytes": 966,
+      "sha256": "f1f4891b497a0bec51352c0458384c7e0966fea6766a77cea05cd2f0c50069e1"
+    },
+    "MPFI_FIXED_CERTIFICATE_AUDIT.json": {
+      "bytes": 1919,
+      "sha256": "cb4eedecb9f74075de11a2ccc3d5c4e21ea87abd7bb0505af921c53bfa6094a4"
+    }
+  },
+  "trust_note": "This receipt records an actually executed MPFI/MPFR/C++/Python run. Its hashes and exact external audit are reproducible evidence, but execution remains outside the Lean kernel."
+}

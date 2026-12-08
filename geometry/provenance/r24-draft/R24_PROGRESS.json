@@ -1,0 +1,109 @@
+{
+  "stage": "R24",
+  "status": "in_progress",
+  "accepted": false,
+  "user_objective_complete": false,
+  "workspace": "[local execution detail omitted]",
+  "native_workspace": "[local execution detail omitted]",
+  "input": "Unchanged SteadyNoncollapsed3 g f kappa; F=-f; Hamilton constant C>0",
+  "accepted_parent": {
+    "stage": "R23",
+    "acceptance_sha256": "b9000ac4bb4b5083f44cbe33d45dea2340a71c697131f0f6c96ce0a977690156"
+  },
+  "proved_development_results": [
+    {
+      "module": "KillingCorrection",
+      "result": "Actual Lie-metric deformation and exact U-V-lambda/2 grad(F) defect formula. The Killing conclusion here is conditional on the defect being lambda Ric."
+    },
+    {
+      "module": "TensorDriftOperator",
+      "result": "Actual weighted rough Laplacian plus curvature reaction; linearity, T(Ric)=0 and span(Ric) <= ker(T). Reverse inclusion is not proved."
+    },
+    {
+      "module": "VectorDriftOperator",
+      "result": "Actual P=trace(nabla^2)+nabla_grad(F), linearity and homogeneous difference identity."
+    },
+    {
+      "module": "PotentialDrift",
+      "result": "Delta(F)=R and P(grad(F))=0 from the steady soliton equation. Subtracting a constant multiple of grad(F) preserves P=0."
+    },
+    {
+      "module": "PowerBarrier",
+      "result": "u=F-Fmin+1>=1, weighted Delta(u)=C, energy <=C and weighted Delta(u^a)>=a^2 C u^(a-1), 0<=a<=1."
+    },
+    {
+      "module": "VectorBochner",
+      "result": "Weighted Bochner identity for arbitrary smooth vector fields and the actual metric gradient norm bound."
+    },
+    {
+      "module": "VectorKato",
+      "result": "For every delta>0, weighted Delta(sqrt(|U|^2+delta))>=-|P U|."
+    },
+    {
+      "module": "DriftMaximum",
+      "result": "Local, strict compact and weak compact weighted maximum principles with a positive drift exhaustion."
+    },
+    {
+      "module": "VectorBoundaryEstimate",
+      "result": "Compact vector boundary comparison and uniqueness of smooth solutions with the same drift and boundary values. No existence theorem is asserted."
+    },
+    {
+      "module": "VectorSublevelEstimate",
+      "result": "From original soliton input: |U|(x)<=A+B/(a^2 C)*(r^a-u(x)^a) on u<=r, if |P U|<=B u^(a-1) and boundary |U|<=A, for r>=1, 0<a<=1, B>=0."
+    }
+  ],
+  "required_remaining_order": [
+    {
+      "step": 1,
+      "result": "Derive global smooth gradient-flow identifications of levels, C-infinity round limiting metric with integrable rates, and the necessary scalar/potential power estimates. Accepted R23 gives C0 normalized gradient and intrinsic curvature roundness, not all these stronger results."
+    },
+    {
+      "step": 2,
+      "result": "Construct three actual global approximate rotations U_a with |Lie_Ua g|=O(u^(-1/8)), |P U_a|=O(u^(-9/16)) and rank two tangentially far out."
+    },
+    {
+      "step": 3,
+      "result": "Prove the actual intertwining identity T(Lie_W g)=Lie_(P W) g, including tensor smoothness and equivalence of T with Delta_L+Lie_grad(F)."
+    },
+    {
+      "step": 4,
+      "result": "Solve P V=Q globally for Q=O(u^(-1/2-2 epsilon)) with V=O(u^(1/2-epsilon)) and nabla V=O(u^(-epsilon)), using compact Dirichlet existence, cylindrical spectral analysis and uniform estimates modulo constant multiples of grad(F). The current sublevel bound depends on r and does not supply this limit."
+    },
+    {
+      "step": 5,
+      "result": "In the symmetric tensor class |h|=O(u^(-epsilon)), prove T h=0 implies h=lambda Ric for a single real constant lambda. This is not a claim about the unrestricted tensorDriftKernel defined in the draft."
+    },
+    {
+      "step": 6,
+      "result": "Use Uhat_a=U_a-V_a-lambda_a/2 grad(F); prove exact Killing, commutation with grad(F), preservation of F, and nontrivial rank two."
+    },
+    {
+      "step": 7,
+      "result": "Run the complete source-bound R24 cold gate, negative controls, axiom and dependency audits, empty-environment proof replay, preservation checks, package and acceptance receipt."
+    }
+  ],
+  "verification_scope": "Development checkpoint only: ten new modules rebuilt without prior R24 objects, reusing accepted R23 and pinned upstream objects. DRAFT_CHECKPOINT.json records the actual result. A full R24 gate, replay and acceptance have not been performed.",
+  "last_verified_checkpoint": {
+    "native_directory": "checkpoint-a4",
+    "local_report": "checks/DRAFT_CHECKPOINT.json",
+    "report_sha256": "deafcffa553713bedd5344d889eee4f71ee435d2966f4ba7b2a29cad7c59ce20",
+    "new_modules": 10,
+    "public_declarations": 52,
+    "theorems": 37,
+    "dependency_declarations": 128700,
+    "defining_modules": 5939,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "new_source_and_native_sha_equal": true,
+    "generated_modules": 0,
+    "forbidden_rotational_model_dependency_hits": 0,
+    "warnings": 0,
+    "whole_stage_cold_build": false,
+    "fresh_empty_environment_replay": false,
+    "r24_acceptance": false
+  },
+  "proof_reference": "https://arxiv.org/pdf/1202.1264"
+}

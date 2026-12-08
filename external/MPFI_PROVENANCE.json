@@ -1,0 +1,117 @@
+{
+  "schema": "bryant-mpfi-provenance-v2",
+  "pass": true,
+  "checks": {
+    "gzip_header_crc_isize": true,
+    "gzip_csv_exact_header": true,
+    "gzip_csv_schema_22_fields": true,
+    "gzip_csv_103016_records": true,
+    "compressed_and_uncompressed_digests": true,
+    "fresh_execution_receipt": true,
+    "certificate_audit_cross_links": true,
+    "centered_primary_and_boundary_cross_links": true,
+    "selector_cartesian_filter_counts": true,
+    "invariant_tube_cross_links": true,
+    "invariant_tube_counts_jumps_positive_margins": true,
+    "precision_transcript_cross_link": true,
+    "generated_lean_tree_commitments": true,
+    "generated_lean_tree_file_counts": true,
+    "bounded_shared_ssa_file_commitments": true,
+    "fixed_boundary_domain_tree_commitment": true,
+    "physical_tube_payload_tree_commitment": true,
+    "selected_physical_source_tree_commitment": true
+  },
+  "physical_csv": {
+    "gzip_header_bytes": [
+      31,
+      139,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      3
+    ],
+    "gzip_crc32": 599523361,
+    "gzip_isize": 35124069,
+    "compressed_bytes": 12966744,
+    "compressed_sha256": "38b568dd8ceeb007883aa24d3a4b9a8f909c85679c8e92c4139d0ff5c62a5f41",
+    "uncompressed_bytes": 35124069,
+    "uncompressed_sha256": "c1bcb578a790679621a70561cc0ed3b1eeedd2df368912a4d4d493665b58331e",
+    "header": [
+      "root_id",
+      "chart",
+      "n_index",
+      "coord_index",
+      "coord_index_2",
+      "n_lo",
+      "n_hi",
+      "coord_lo",
+      "coord_hi",
+      "depth",
+      "res_lo",
+      "res_hi",
+      "invariant_lo",
+      "invariant_hi",
+      "h_lo",
+      "h_hi",
+      "hp_lo",
+      "hp_hi",
+      "k_rad_lo",
+      "k_rad_hi",
+      "k_orb_lo",
+      "k_orb_hi"
+    ],
+    "fields": 22,
+    "records": 103016
+  },
+  "selector_geometry_summary": {
+    "rows": 103016,
+    "cartesian_candidates": 170328,
+    "filtered_empty_blend_pairs": 815,
+    "boundary_addresses": 169513
+  },
+  "invariant_segments": {
+    "3": 532,
+    "4": 252,
+    "5": 242,
+    "6": 255,
+    "total": 1281
+  },
+  "invariant_tube_summary": {
+    "3": {
+      "segments": 532,
+      "jumps": 82,
+      "minimum_h_margin": "1666922524981498040030681113252851/664613997892457936451903530140172288",
+      "minimum_p_margin": "33681526302907879079289930595688117871567695449579959024979157385042019424934205635956610061979804501068686241999667/10041771923782787846256266254892045701666724730709894414654594796551525650874522916385811862892752789489110968465759404032"
+    },
+    "4": {
+      "segments": 252,
+      "jumps": 82,
+      "minimum_h_margin": "1662968562610673421957915948723025/664613997892457936451903530140172288",
+      "minimum_p_margin": "5651086191941878191496019839597111534488654247200990487621318133690208301337331055461979727637397510603355934366413283/1283106630149844564221794701288936235558242638708723745499772393669574550247993960482712030061867009139009396168477483466752"
+    },
+    "5": {
+      "segments": 242,
+      "jumps": 82,
+      "minimum_h_margin": "1661488099855884066878731604528811/664613997892457936451903530140172288",
+      "minimum_p_margin": "49441824844802192099917169108393332659243150228851075110882652906228448823277525449148773024481915094954775481041031981/10814909547901890406551821832072005667630911902473476667143420323616035085676624100284642796541749747282248890766208974979072"
+    },
+    "6": {
+      "segments": 255,
+      "jumps": 82,
+      "minimum_h_margin": "3320943692215086588278268770518025/1329227995784915872903807060280344576",
+      "minimum_p_margin": "50312007161808126798080714570935340797641002006931922149445703281959737077831209218582726299826697730593951760556570309/10978067636745510488308980463285510861629811543074942831241881423836250884634543269949426856424487954488633642493733014339584"
+    }
+  },
+  "ledger": {
+    "path": "external/MPFI_PROVENANCE.csv",
+    "rows": 69,
+    "bytes": 14639,
+    "sha256": "3c05430b05b188bbca4d62f87885226275667687a17a920e3b69c3ff9a958493",
+    "tree_hash_algorithm": "SHA256(path_utf8 NUL decimal_bytes NUL file_sha256_lc LF)"
+  },
+  "trust_boundary": "Filesystem I/O, gzip/DEFLATE, CSV/JSON parsing and SHA-256 execute outside Lean; generated exact claims are checked separately by the Lean build and --trust=0 axiom gate."
+}
